@@ -1,0 +1,544 @@
+{
+  "target_independence_check": {
+    "new_target_vs_nisen_doka": {
+      "cosine_z_shape": 0.2998,
+      "mean_per_axis_pearson_r": 0.2999,
+      "per_axis_pearson_r": {
+        "tension": 0.2338,
+        "curiosity": 0.4558,
+        "surprise": 0.6421,
+        "catharsis": 0.0943,
+        "unease": 0.2077,
+        "wit": 0.1655
+      }
+    },
+    "new_target_vs_osoroshiki_sakugo": {
+      "cosine_z_shape": 0.0808,
+      "mean_per_axis_pearson_r": 0.0808,
+      "per_axis_pearson_r": {
+        "tension": -0.0315,
+        "curiosity": -0.3947,
+        "surprise": 0.3028,
+        "catharsis": 0.4062,
+        "unease": -0.2536,
+        "wit": 0.4554
+      }
+    }
+  },
+  "calibration": {
+    "wins": 6,
+    "total": 6,
+    "framing_spearman_rho": 0.7413,
+    "pairs": [
+      {
+        "axis": "tension",
+        "label": "緊張感",
+        "pos_pmi": 5.58235,
+        "neg_pmi": -0.40656,
+        "margin": 5.9889,
+        "win": true,
+        "alt_margin": 3.8082
+      },
+      {
+        "axis": "curiosity",
+        "label": "知的好奇心",
+        "pos_pmi": 5.94532,
+        "neg_pmi": -0.92598,
+        "margin": 6.8713,
+        "win": true,
+        "alt_margin": 4.8042
+      },
+      {
+        "axis": "surprise",
+        "label": "意外性",
+        "pos_pmi": 6.4577,
+        "neg_pmi": -2.45885,
+        "margin": 8.9166,
+        "win": true,
+        "alt_margin": 3.9801
+      },
+      {
+        "axis": "catharsis",
+        "label": "爽快感",
+        "pos_pmi": 7.04121,
+        "neg_pmi": 3.7676,
+        "margin": 3.2736,
+        "win": true,
+        "alt_margin": 1.992
+      },
+      {
+        "axis": "unease",
+        "label": "不穏さ",
+        "pos_pmi": 6.48559,
+        "neg_pmi": 2.78328,
+        "margin": 3.7023,
+        "win": true,
+        "alt_margin": 3.9646
+      },
+      {
+        "axis": "wit",
+        "label": "軽妙さ",
+        "pos_pmi": 7.82648,
+        "neg_pmi": 1.48899,
+        "margin": 6.3375,
+        "win": true,
+        "alt_margin": 3.0014
+      }
+    ]
+  },
+  "phase1_pre_design_probes": [
+    {
+      "id": "P1_KS1_deadline_contract",
+      "kind": "planned_keystone",
+      "desc": "S01背景記号：72時間後の解体契約・事務所存続の賭け金 vs 平穏な通常見学",
+      "intended_axes": [
+        "tension",
+        "curiosity"
+      ],
+      "pmi_with": {
+        "tension": 2.61755,
+        "curiosity": 3.0898,
+        "surprise": 2.40073,
+        "catharsis": 2.83455,
+        "unease": 3.20257,
+        "wit": 3.29103
+      },
+      "pmi_without": {
+        "tension": 0.92651,
+        "curiosity": 1.60716,
+        "surprise": 1.93182,
+        "catharsis": 1.52144,
+        "unease": 0.87224,
+        "wit": 3.08853
+      },
+      "delta_with_minus_without": {
+        "tension": 1.691,
+        "curiosity": 1.4826,
+        "surprise": 0.4689,
+        "catharsis": 1.3131,
+        "unease": 2.3303,
+        "wit": 0.2025
+      },
+      "mean_intended_delta": 1.5868,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P2_KS2_cracked_fork_13",
+      "kind": "planned_keystone",
+      "desc": "S02物理小道具＆数値スペック：1974年刻印のひび割れた13番音叉＋442Hz・4.8秒異常残響 vs 通常の備品音叉＋曖昧な長い音",
+      "intended_axes": [
+        "curiosity",
+        "unease",
+        "surprise"
+      ],
+      "pmi_with": {
+        "tension": 2.8502,
+        "curiosity": 5.3273,
+        "surprise": 4.61382,
+        "catharsis": 3.42405,
+        "unease": 4.55738,
+        "wit": 2.47498
+      },
+      "pmi_without": {
+        "tension": 1.4642,
+        "curiosity": 3.53836,
+        "surprise": 2.71462,
+        "catharsis": 2.12243,
+        "unease": 2.09576,
+        "wit": 2.01123
+      },
+      "delta_with_minus_without": {
+        "tension": 1.386,
+        "curiosity": 1.7889,
+        "surprise": 1.8992,
+        "catharsis": 1.3016,
+        "unease": 2.4616,
+        "wit": 0.4638
+      },
+      "mean_intended_delta": 2.0499,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P3_PROP_chladni_chalk",
+      "kind": "planned_amplifier",
+      "desc": "S03視覚小道具：教卓のチョーク粉が幾何学的なクラドニ図形へ自発整列 vs 黒板が少し揺れるだけ",
+      "intended_axes": [
+        "unease",
+        "surprise",
+        "curiosity"
+      ],
+      "pmi_with": {
+        "tension": 4.40019,
+        "curiosity": 4.38549,
+        "surprise": 5.10904,
+        "catharsis": 3.96731,
+        "unease": 4.77444,
+        "wit": 2.57809
+      },
+      "pmi_without": {
+        "tension": 3.76379,
+        "curiosity": 3.43799,
+        "surprise": 2.81587,
+        "catharsis": 2.66264,
+        "unease": 3.79595,
+        "wit": 2.11256
+      },
+      "delta_with_minus_without": {
+        "tension": 0.6364,
+        "curiosity": 0.9475,
+        "surprise": 2.2932,
+        "catharsis": 1.3047,
+        "unease": 0.9785,
+        "wit": 0.4655
+      },
+      "mean_intended_delta": 1.4064,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P4_KS4_missing_page13",
+      "kind": "planned_keystone",
+      "desc": "S04低頻度記号：1974年合唱部日誌の切り取られた13ページ目＋『雨の日の442』 vs 普通の日誌メモ",
+      "intended_axes": [
+        "curiosity",
+        "unease"
+      ],
+      "pmi_with": {
+        "tension": 2.84648,
+        "curiosity": 5.03462,
+        "surprise": 3.33066,
+        "catharsis": 3.95851,
+        "unease": 4.04757,
+        "wit": 3.28397
+      },
+      "pmi_without": {
+        "tension": 0.88174,
+        "curiosity": 1.13933,
+        "surprise": 1.46648,
+        "catharsis": 2.85546,
+        "unease": 0.90126,
+        "wit": 2.38892
+      },
+      "delta_with_minus_without": {
+        "tension": 1.9647,
+        "curiosity": 3.8953,
+        "surprise": 1.8642,
+        "catharsis": 1.1031,
+        "unease": 3.1463,
+        "wit": 0.895
+      },
+      "mean_intended_delta": 3.5208,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P5_TROUGH_banter_duct",
+      "kind": "planned_trough",
+      "desc": "S05意図的溜め：軒下の缶コーヒー軽妙掛け合い＋銅製通気ダクトのさりげない言及 vs 無言の緊張待機",
+      "intended_axes": [
+        "wit"
+      ],
+      "pmi_with": {
+        "tension": -0.50285,
+        "curiosity": 2.05229,
+        "surprise": 1.40609,
+        "catharsis": 2.64227,
+        "unease": -1.15046,
+        "wit": 5.05377
+      },
+      "pmi_without": {
+        "tension": 2.89578,
+        "curiosity": 1.43299,
+        "surprise": 0.92229,
+        "catharsis": 1.6086,
+        "unease": 4.69461,
+        "wit": 1.30954
+      },
+      "delta_with_minus_without": {
+        "tension": -3.3986,
+        "curiosity": 0.6193,
+        "surprise": 0.4838,
+        "catharsis": 1.0337,
+        "unease": -5.8451,
+        "wit": 3.7442
+      },
+      "mean_intended_delta": 3.7442,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P6_FLIP_storm_unearned_hum",
+      "kind": "planned_amplifier",
+      "desc": "S06転換フック：驟雨＋停電バッテリー18%＋誰も鳴らしていない442Hz自発共鳴 vs 晴天・電源正常・手動計測",
+      "intended_axes": [
+        "tension",
+        "unease",
+        "surprise"
+      ],
+      "pmi_with": {
+        "tension": 3.47753,
+        "curiosity": 4.12668,
+        "surprise": 4.16827,
+        "catharsis": 3.24726,
+        "unease": 4.78426,
+        "wit": 2.72865
+      },
+      "pmi_without": {
+        "tension": 0.98601,
+        "curiosity": 1.7584,
+        "surprise": 1.39461,
+        "catharsis": 1.9317,
+        "unease": 0.29781,
+        "wit": 1.35834
+      },
+      "delta_with_minus_without": {
+        "tension": 2.4915,
+        "curiosity": 2.3683,
+        "surprise": 2.7737,
+        "catharsis": 1.3156,
+        "unease": 4.4864,
+        "wit": 1.3703
+      },
+      "mean_intended_delta": 3.2505,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "P7_CLIMAX_12pipes_13th_fork",
+      "kind": "planned_payoff",
+      "desc": "S11-12回収：6本ボルト開封→12本の真鍮共鳴管＋防水麻紙の手紙＋13番音叉装着で長和音完成 vs ただの古いパイプ発見",
+      "intended_axes": [
+        "surprise",
+        "catharsis"
+      ],
+      "pmi_with": {
+        "tension": 2.06792,
+        "curiosity": 4.0556,
+        "surprise": 4.06721,
+        "catharsis": 4.82609,
+        "unease": 4.32522,
+        "wit": 3.38394
+      },
+      "pmi_without": {
+        "tension": 0.76614,
+        "curiosity": 1.53181,
+        "surprise": 1.1047,
+        "catharsis": 1.64754,
+        "unease": 1.16612,
+        "wit": 1.18315
+      },
+      "delta_with_minus_without": {
+        "tension": 1.3018,
+        "curiosity": 2.5238,
+        "surprise": 2.9625,
+        "catharsis": 3.1785,
+        "unease": 3.1591,
+        "wit": 2.2008
+      },
+      "mean_intended_delta": 3.0705,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "A1_ANTIPATTERN_boast_monologue",
+      "kind": "anti_pattern_check",
+      "desc": "減衰ガード検証①：冒頭で『俺は天才だ、すぐ解ける』と自己陶酔独白する対照型パターン vs 抑制＋謎提示",
+      "intended_axes": [
+        "curiosity",
+        "tension"
+      ],
+      "pmi_with": {
+        "tension": 1.71699,
+        "curiosity": 2.30709,
+        "surprise": 2.23561,
+        "catharsis": 4.80057,
+        "unease": 4.07767,
+        "wit": 5.17913
+      },
+      "pmi_without": {
+        "tension": 3.70192,
+        "curiosity": 5.09911,
+        "surprise": 2.91303,
+        "catharsis": 3.10466,
+        "unease": 4.51587,
+        "wit": 2.79462
+      },
+      "delta_with_minus_without": {
+        "tension": -1.9849,
+        "curiosity": -2.792,
+        "surprise": -0.6774,
+        "catharsis": 1.6959,
+        "unease": -0.4382,
+        "wit": 2.3845
+      },
+      "mean_intended_delta": -2.3884,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "A2_ANTIPATTERN_mid_backstory_sag",
+      "kind": "anti_pattern_check",
+      "desc": "減衰ガード検証②：中盤S07での長い学生時代の内面反芻・性格解説停滞 vs 銅製ダクト追跡",
+      "intended_axes": [
+        "tension",
+        "curiosity",
+        "unease"
+      ],
+      "pmi_with": {
+        "tension": 1.37542,
+        "curiosity": 0.79455,
+        "surprise": 1.38031,
+        "catharsis": 2.52259,
+        "unease": 2.52937,
+        "wit": 1.73623
+      },
+      "pmi_without": {
+        "tension": 2.12744,
+        "curiosity": 3.78882,
+        "surprise": 3.31691,
+        "catharsis": 3.73785,
+        "unease": 3.21047,
+        "wit": 2.1633
+      },
+      "delta_with_minus_without": {
+        "tension": -0.752,
+        "curiosity": -2.9943,
+        "surprise": -1.9366,
+        "catharsis": -1.2153,
+        "unease": -0.6811,
+        "wit": -0.4271
+      },
+      "mean_intended_delta": -1.4758,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "A3_ANTIPATTERN_ambiguous_ending",
+      "kind": "anti_pattern_check",
+      "desc": "減衰ガード検証③：結末の曖昧化（『結局ただの気のせいか自然現象か分からないまま終わった』）vs 明快なタイムカプセル回収",
+      "intended_axes": [
+        "catharsis",
+        "surprise"
+      ],
+      "pmi_with": {
+        "tension": 1.16852,
+        "curiosity": 2.54831,
+        "surprise": 2.34146,
+        "catharsis": 2.61752,
+        "unease": 2.90554,
+        "wit": 3.40636
+      },
+      "pmi_without": {
+        "tension": 0.69439,
+        "curiosity": 2.36096,
+        "surprise": 2.74096,
+        "catharsis": 4.48263,
+        "unease": 1.23169,
+        "wit": 3.85459
+      },
+      "delta_with_minus_without": {
+        "tension": 0.4741,
+        "curiosity": 0.1873,
+        "surprise": -0.3995,
+        "catharsis": -1.8651,
+        "unease": 1.6738,
+        "wit": -0.4482
+      },
+      "mean_intended_delta": -1.1323,
+      "decision": "GUARDRAIL_CONFIRMED"
+    }
+  ],
+  "expa_micro_slot_check": [
+    {
+      "scene_id": "S03",
+      "context": "解体直前の薄暗い旧木造中学校の音楽室",
+      "emotion": "不穏",
+      "focal": "ひび割れた13番の真鍮音叉",
+      "s_empty": 0.86896,
+      "s_focal": 0.82923,
+      "focal_lift": -0.0397,
+      "candidates": [
+        {
+          "slot": "prop",
+          "element": "教卓の上で幾何学模様を描くチョークの粉",
+          "s_fx": 0.55244,
+          "delta_m1_vs_f": -0.2768,
+          "delta_m_solo": -0.3149,
+          "status": "attenuates"
+        },
+        {
+          "slot": "lighting",
+          "element": "北側黒板に斜めに落ちる曇天の鈍い光",
+          "s_fx": 0.50041,
+          "delta_m1_vs_f": -0.3288,
+          "delta_m_solo": -0.1972,
+          "status": "attenuates"
+        },
+        {
+          "slot": "dialogue_cue",
+          "element": "4.8秒消えない低い金属の残響",
+          "s_fx": 0.8843,
+          "delta_m1_vs_f": 0.0551,
+          "delta_m_solo": 0.0578,
+          "status": "amplifies"
+        },
+        {
+          "slot": "attenuator_probe",
+          "element": "カラフルな運動会の万国旗",
+          "s_fx": -0.23496,
+          "delta_m1_vs_f": -1.0642,
+          "delta_m_solo": -1.1628,
+          "status": "attenuates"
+        }
+      ]
+    },
+    {
+      "scene_id": "S11",
+      "context": "50年ぶりに開かれた講堂床下の杉板共鳴室",
+      "emotion": "爽快",
+      "focal": "12本の真鍮共鳴管と防水麻紙の手紙",
+      "s_empty": -0.17864,
+      "s_focal": 1.1698,
+      "focal_lift": 1.3484,
+      "candidates": [
+        {
+          "slot": "prop",
+          "element": "空の13番クランプに嵌まる音叉",
+          "s_fx": 0.98907,
+          "delta_m1_vs_f": -0.1807,
+          "delta_m_solo": 1.7257,
+          "status": "supports"
+        },
+        {
+          "slot": "lighting",
+          "element": "雨の合間に高窓から差し込む一筋の光",
+          "s_fx": 0.90164,
+          "delta_m1_vs_f": -0.2682,
+          "delta_m_solo": 1.6062,
+          "status": "supports"
+        },
+        {
+          "slot": "dialogue_cue",
+          "element": "校舎全体を包む442Hzの澄んだ和音",
+          "s_fx": 1.23304,
+          "delta_m1_vs_f": 0.0632,
+          "delta_m_solo": 1.4482,
+          "status": "amplifies"
+        },
+        {
+          "slot": "attenuator_probe",
+          "element": "錆びて崩れた湿った段ボールの山",
+          "s_fx": 0.13148,
+          "delta_m1_vs_f": -1.0383,
+          "delta_m_solo": -0.5367,
+          "status": "attenuates"
+        }
+      ]
+    }
+  ],
+  "telemetry": {
+    "pmi_calls": 176,
+    "pmi_cache_hits": 0,
+    "chat_calls": 0,
+    "prompt_tokens": 81414,
+    "completion_tokens": 176,
+    "cached_tokens": 81414,
+    "errors": 0,
+    "mean_latency_s": 0.2751,
+    "p95_latency_s": 0.3718,
+    "total_wall_s": 48.409
+  }
+}

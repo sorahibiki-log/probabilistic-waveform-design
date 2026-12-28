@@ -1,0 +1,4223 @@
+{
+  "work_id": "t3_orbital_docking",
+  "title": "軌道高度三百八十キロの余熱 ― 無人補給船ドッキング復旧の九十分",
+  "genre": "ハードSF・極限論理サバイバル",
+  "final_adopted_arm": "arm_d2",
+  "final_gate_passed": true,
+  "final_vs_free_delta_cos_z_base6": 0.134,
+  "final_vs_free_delta_cos_z_all_axes": 0.1382,
+  "arms": {
+    "arm_f": {
+      "arm_id": "arm_f",
+      "n_scenes": 12,
+      "total_chars": 7125,
+      "approach_a": {
+        "global": {
+          "n_nodes": 65,
+          "n_edges": 414,
+          "density": 0.199,
+          "n_communities": 6,
+          "modularity": 0.4379,
+          "avg_clustering": 0.1469,
+          "mean_betweenness": 0.02315,
+          "max_betweenness": 0.09524,
+          "mean_participation": 0.6081,
+          "mean_span": 0.5916,
+          "n_lfdi_gt_025": 17
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "警報",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.05456,
+            "participation": 0.6173,
+            "community": 1,
+            "lfdi": 0.6875
+          },
+          {
+            "motif": "冷静",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.5455,
+            "span": 0.5455,
+            "max_gap": 0.4545,
+            "betweenness": 0.05754,
+            "participation": 0.6939,
+            "community": 2,
+            "lfdi": 0.625
+          },
+          {
+            "motif": "両手",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.1818,
+            "last_t": 0.9091,
+            "span": 0.7273,
+            "max_gap": 0.5455,
+            "betweenness": 0.01687,
+            "participation": 0.6939,
+            "community": 0,
+            "lfdi": 0.5677
+          },
+          {
+            "motif": "グラフ",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.5455,
+            "span": 0.4545,
+            "max_gap": 0.1818,
+            "betweenness": 0.05655,
+            "participation": 0.716,
+            "community": 2,
+            "lfdi": 0.4688
+          },
+          {
+            "motif": "点滅",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.9091,
+            "span": 0.9091,
+            "max_gap": 0.7273,
+            "betweenness": 0.03125,
+            "participation": 0.568,
+            "community": 1,
+            "lfdi": 0.4375
+          },
+          {
+            "motif": "軌道",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.09524,
+            "participation": 0.72,
+            "community": 5,
+            "lfdi": 0.3802
+          },
+          {
+            "motif": "表示",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.5455,
+            "span": 0.4545,
+            "max_gap": 0.3636,
+            "betweenness": 0.03819,
+            "participation": 0.48,
+            "community": 1,
+            "lfdi": 0.375
+          },
+          {
+            "motif": "ベクトル",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.2727,
+            "last_t": 0.5455,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.06969,
+            "participation": 0.6982,
+            "community": 2,
+            "lfdi": 0.3698
+          },
+          {
+            "motif": "過去",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.8182,
+            "betweenness": 0.01389,
+            "participation": 0.449,
+            "community": 0,
+            "lfdi": 0.3229
+          },
+          {
+            "motif": "姿勢",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.7273,
+            "span": 0.6364,
+            "max_gap": 0.2727,
+            "betweenness": 0.02703,
+            "participation": 0.6844,
+            "community": 2,
+            "lfdi": 0.3021
+          },
+          {
+            "motif": "苦笑",
+            "freq": 5,
+            "n_scenes": 5,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.4545,
+            "betweenness": 0.04067,
+            "participation": 0.6806,
+            "community": 4,
+            "lfdi": 0.2969
+          },
+          {
+            "motif": "映像",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.4545,
+            "betweenness": 0.01786,
+            "participation": 0.0,
+            "community": 0,
+            "lfdi": 0.2969
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "軌道",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.09524,
+            "participation": 0.72,
+            "community": 5,
+            "lfdi": 0.3802
+          },
+          {
+            "motif": "クローズアップ",
+            "freq": 5,
+            "n_scenes": 5,
+            "first_t": 0.0,
+            "last_t": 0.9091,
+            "span": 0.9091,
+            "max_gap": 0.3636,
+            "betweenness": 0.09177,
+            "participation": 0.705,
+            "community": 1,
+            "lfdi": 0.2552
+          },
+          {
+            "motif": "ベクトル",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.2727,
+            "last_t": 0.5455,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.06969,
+            "participation": 0.6982,
+            "community": 2,
+            "lfdi": 0.3698
+          },
+          {
+            "motif": "冷静",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.5455,
+            "span": 0.5455,
+            "max_gap": 0.4545,
+            "betweenness": 0.05754,
+            "participation": 0.6939,
+            "community": 2,
+            "lfdi": 0.625
+          },
+          {
+            "motif": "グラフ",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.5455,
+            "span": 0.4545,
+            "max_gap": 0.1818,
+            "betweenness": 0.05655,
+            "participation": 0.716,
+            "community": 2,
+            "lfdi": 0.4688
+          },
+          {
+            "motif": "宇宙食",
+            "freq": 5,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.8182,
+            "betweenness": 0.05456,
+            "participation": 0.6446,
+            "community": 4,
+            "lfdi": 0.2188
+          },
+          {
+            "motif": "警報",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.05456,
+            "participation": 0.6173,
+            "community": 1,
+            "lfdi": 0.6875
+          },
+          {
+            "motif": "角度",
+            "freq": 6,
+            "n_scenes": 2,
+            "first_t": 0.3636,
+            "last_t": 0.7273,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.05308,
+            "participation": 0.7716,
+            "community": 5,
+            "lfdi": 0.0938
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 7125,
+          "dialogue_chars": 2427,
+          "dialogue_ratio": 0.3406,
+          "n_utterances": 86,
+          "mean_utterance_len": 28.22,
+          "median_utterance_len": 36.0,
+          "max_utterance_len": 46,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 6,
+          "back_to_back_dialogue_turns": 16,
+          "turn_taking_per_10k_chars": 22.46
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 67,
+            "per_1k": 9.404
+          },
+          "op_contrast_pivot": {
+            "count": 1,
+            "per_1k": 0.14
+          },
+          "op_epistemic_mystery": {
+            "count": 21,
+            "per_1k": 2.947
+          },
+          "op_shock_question": {
+            "count": 9,
+            "per_1k": 1.263
+          },
+          "op_physical_prop": {
+            "count": 18,
+            "per_1k": 2.526
+          },
+          "op_declaration": {
+            "count": 2,
+            "per_1k": 0.281
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 2,
+          "leading_ellipsis_ratio": 0.0233,
+          "leading_ellipsis_warn": false,
+          "total_ellipsis_in_dialogue": 35,
+          "total_ellipsis_per_1k_dialogue": 14.42,
+          "utterance_opener_diversity": 0.8488,
+          "monotone_filler_count": 0,
+          "exclamation_ratio": 0.0233,
+          "question_ratio": 0.0698
+        },
+        "warnings": [
+          "WARN_LOW_PHYSICAL_PROP"
+        ]
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1257,
+          "mean_far_callback_sim": 0.1222,
+          "far_to_adjacent_callback_ratio": 0.9718,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.22659,
+          "foote_novelty_std": 0.00698,
+          "foote_novelty_peak_scene": "S03"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 6.5705,
+          "middle_bpc": 5.8525,
+          "climax_bpc": 4.8517,
+          "climax_minus_middle_bpc": -1.0009
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：高度380キロ、自動ドッキング中断の警報",
+          "char_len": 613,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：高度380キロ、自動ドッキング中断の警報 **コマ1（モジュール内・計器盤クローズアップ）** モジュール『あかつき2号』の計器盤。高度表示「ALT 380.0 KM」、バッテリー",
+          "pmi": {
+            "tension": 2.04876,
+            "curiosity": 1.33052,
+            "surprise": 0.68537,
+            "catharsis": 0.9574,
+            "unease": 0.14846,
+            "wit": 1.17271,
+            "awe": 2.58941
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：白い微粒子の規則噴出と強制中止カウント",
+          "char_len": 587,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン02：白い微粒子の規則噴出と強制中止カウント **コマ1（船外・補給船）** 白い無人補給船の側面から、白い微粒子が規則正しく噴出している。ドッキングアームが半分開いたまま停止している。",
+          "pmi": {
+            "tension": 2.78374,
+            "curiosity": 1.8184,
+            "surprise": 0.27819,
+            "catharsis": 0.3855,
+            "unease": 0.04987,
+            "wit": 0.6542,
+            "awe": 1.41639
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク",
+          "char_len": 587,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク **コマ1（モジュール内・窓）** 地球の影がモジュールに差し込み、窓の外が一気に暗くなる。内部の照明だけが浮かび上がる。 航「影に入っ",
+          "pmi": {
+            "tension": 0.44891,
+            "curiosity": 0.54879,
+            "surprise": -0.30039,
+            "catharsis": 0.58422,
+            "unease": -1.23266,
+            "wit": 2.67146,
+            "awe": 0.47011
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム",
+          "char_len": 551,
+          "excerpt_len": 541,
+          "excerpt_head": "### シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム **コマ1（モジュール内・窓）** 3分間の影が終わり、太陽光が再び地球の縁を染め上げる。窓の外が急速に明るくなっていく。 航「夜明け",
+          "pmi": {
+            "tension": 0.35936,
+            "curiosity": 1.34776,
+            "surprise": 0.34284,
+            "catharsis": 3.37897,
+            "unease": -1.34813,
+            "wit": -0.39565,
+            "awe": 2.95068
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：0.4ニュートンの逆利用、パネル32度の奇策",
+          "char_len": 594,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン05：0.4ニュートンの逆利用、パネル32度の奇策 **コマ1（モジュール内・計器盤クローズアップ）** 計器盤に反射板パネルの角度表示「PANEL 32.0°」が赤から青へ切り替わる。",
+          "pmi": {
+            "tension": 0.67423,
+            "curiosity": 1.65313,
+            "surprise": -0.10655,
+            "catharsis": 2.573,
+            "unease": -1.25291,
+            "wit": 1.7195,
+            "awe": 1.82277
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：反射光誘導の開始、静かな宇宙の計算",
+          "char_len": 570,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン06：反射光誘導の開始、静かな宇宙の計算 **コマ1（船外・反射板クローズアップ）** 32度に傾いた反射板が太陽光を捉え、細い光の筋が補給船のセンサー側へ伸びている。 航「反射光が、補",
+          "pmi": {
+            "tension": 0.80294,
+            "curiosity": 1.38504,
+            "surprise": -0.45227,
+            "catharsis": 1.21405,
+            "unease": -0.90366,
+            "wit": 1.00541,
+            "awe": 1.97307
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：残り20分、想定外の過剰昇華と船体回転",
+          "char_len": 572,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：残り20分、想定外の過剰昇華と船体回転 **コマ1（モジュール内・計器盤）** タイマーが「T-20:00」を赤く表示。バッテリー残量「41%」が急速に下がり、警報音が鳴る。 航「",
+          "pmi": {
+            "tension": 3.71772,
+            "curiosity": 0.33064,
+            "surprise": 0.06924,
+            "catharsis": 0.37212,
+            "unease": 0.34477,
+            "wit": -0.02825,
+            "awe": 0.74384
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：残り12分、アンテナ逸脱と完全な無音",
+          "char_len": 607,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン08：残り12分、アンテナ逸脱と完全な無音 **コマ1（モジュール内・計器盤）** タイマー「T-12:00」。通信強度表示が「SIGNAL -12dB」と下がり、航の声が途切れそうにな",
+          "pmi": {
+            "tension": 1.63553,
+            "curiosity": 0.27534,
+            "surprise": -0.18646,
+            "catharsis": 1.3672,
+            "unease": -0.54657,
+            "wit": -1.07182,
+            "awe": 1.44257
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御",
+          "char_len": 615,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御 **コマ1（モジュール内・計器盤クローズアップ）** タイマーが「T-06:00」、バッテリー残量「23%」が赤く点滅する。ルーバ",
+          "pmi": {
+            "tension": 2.26209,
+            "curiosity": 0.96055,
+            "surprise": 0.11873,
+            "catharsis": 1.12343,
+            "unease": -0.6295,
+            "wit": 0.76056,
+            "awe": 1.27551
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：残り3分、通信復帰と誤差0.2度の捕捉",
+          "char_len": 608,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン10：残り3分、通信復帰と誤差0.2度の捕捉 **コマ1（モジュール内・計器盤）** タイマーが「T-03:00」。通信強度表示が「SIGNAL -3dB」に回復し始め、遅延表示が「0.",
+          "pmi": {
+            "tension": 1.96588,
+            "curiosity": 0.57315,
+            "surprise": -0.48419,
+            "catharsis": 2.64844,
+            "unease": -0.78383,
+            "wit": 1.8397,
+            "awe": 0.64968
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：残り1分、緑の結合灯と青い地球の弧",
+          "char_len": 617,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン11：残り1分、緑の結合灯と青い地球の弧 **コマ1（モジュール内・計器盤クローズアップ）** タイマーが「T-01:00」、バッテリー残量「8%」が赤く点滅する。ドッキング結合灯が赤か",
+          "pmi": {
+            "tension": 1.96676,
+            "curiosity": 0.93511,
+            "surprise": -0.15288,
+            "catharsis": 2.93517,
+            "unease": -0.9599,
+            "wit": 0.25893,
+            "awe": 1.79236
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：0.8秒遅れの乾杯、静かな軌道の余韻",
+          "char_len": 581,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン12：0.8秒遅れの乾杯、静かな軌道の余韻 **コマ1（モジュール内・航）** 航が宇宙食の空き缶を机に置き、ラベルを見つめながら苦笑する。結合完了の緑の灯が背景に静かに光っている。 航",
+          "pmi": {
+            "tension": -0.85032,
+            "curiosity": -0.03115,
+            "surprise": -1.05429,
+            "catharsis": 0.98902,
+            "unease": -1.44688,
+            "wit": 2.24201,
+            "awe": 1.00836
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.4846,
+            "std": 1.1901,
+            "min": -0.8503,
+            "max": 3.7177,
+            "range": 4.568,
+            "total_variation": 12.3406,
+            "peak_scene": "S07",
+            "trough_scene": "S12"
+          },
+          "curiosity": {
+            "mean": 0.9273,
+            "std": 0.5656,
+            "min": -0.0312,
+            "max": 1.8184,
+            "range": 1.8496,
+            "total_variation": 6.6404,
+            "peak_scene": "S02",
+            "trough_scene": "S12"
+          },
+          "surprise": {
+            "mean": -0.1036,
+            "std": 0.4345,
+            "min": -1.0543,
+            "max": 0.6854,
+            "range": 1.7397,
+            "total_variation": 5.3421,
+            "peak_scene": "S01",
+            "trough_scene": "S12"
+          },
+          "catharsis": {
+            "mean": 1.544,
+            "std": 1.0078,
+            "min": 0.3721,
+            "max": 3.379,
+            "range": 3.0069,
+            "total_variation": 11.569,
+            "peak_scene": "S04",
+            "trough_scene": "S07"
+          },
+          "unease": {
+            "mean": -0.7134,
+            "std": 0.5833,
+            "min": -1.4469,
+            "max": 0.3448,
+            "range": 1.7916,
+            "total_variation": 4.9811,
+            "peak_scene": "S07",
+            "trough_scene": "S12"
+          },
+          "wit": {
+            "mean": 0.9024,
+            "std": 1.0606,
+            "min": -1.0718,
+            "max": 2.6715,
+            "range": 3.7433,
+            "total_variation": 16.9847,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 29.4815,
+          "net_displacement": 4.12,
+          "tortuosity": 7.1556,
+          "direction_reversals": 7
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "curiosity",
+            "to": "wit",
+            "r_lag1": 0.571
+          },
+          {
+            "from": "surprise",
+            "to": "curiosity",
+            "r_lag1": 0.4119
+          },
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.3633
+          },
+          {
+            "from": "catharsis",
+            "to": "wit",
+            "r_lag1": 0.3462
+          },
+          {
+            "from": "wit",
+            "to": "catharsis",
+            "r_lag1": 0.344
+          },
+          {
+            "from": "unease",
+            "to": "tension",
+            "r_lag1": 0.2988
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.4846,
+            "std": 1.1901,
+            "min": -0.8503,
+            "max": 3.7177,
+            "range": 4.568,
+            "total_variation": 12.3406,
+            "peak_scene": "S07",
+            "trough_scene": "S12"
+          },
+          "curiosity": {
+            "mean": 0.9273,
+            "std": 0.5656,
+            "min": -0.0312,
+            "max": 1.8184,
+            "range": 1.8496,
+            "total_variation": 6.6404,
+            "peak_scene": "S02",
+            "trough_scene": "S12"
+          },
+          "surprise": {
+            "mean": -0.1036,
+            "std": 0.4345,
+            "min": -1.0543,
+            "max": 0.6854,
+            "range": 1.7397,
+            "total_variation": 5.3421,
+            "peak_scene": "S01",
+            "trough_scene": "S12"
+          },
+          "catharsis": {
+            "mean": 1.544,
+            "std": 1.0078,
+            "min": 0.3721,
+            "max": 3.379,
+            "range": 3.0069,
+            "total_variation": 11.569,
+            "peak_scene": "S04",
+            "trough_scene": "S07"
+          },
+          "unease": {
+            "mean": -0.7134,
+            "std": 0.5833,
+            "min": -1.4469,
+            "max": 0.3448,
+            "range": 1.7916,
+            "total_variation": 4.9811,
+            "peak_scene": "S07",
+            "trough_scene": "S12"
+          },
+          "wit": {
+            "mean": 0.9024,
+            "std": 1.0606,
+            "min": -1.0718,
+            "max": 2.6715,
+            "range": 3.7433,
+            "total_variation": 16.9847,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          },
+          "awe": {
+            "mean": 1.5112,
+            "std": 0.7281,
+            "min": 0.4701,
+            "max": 2.9507,
+            "range": 2.4806,
+            "total_variation": 10.5256,
+            "peak_scene": "S04",
+            "trough_scene": "S03"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 31.8143,
+          "net_displacement": 4.413,
+          "tortuosity": 7.2092,
+          "direction_reversals": 7
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "curiosity",
+            "to": "wit",
+            "r_lag1": 0.571
+          },
+          {
+            "from": "wit",
+            "to": "awe",
+            "r_lag1": 0.4931
+          },
+          {
+            "from": "awe",
+            "to": "wit",
+            "r_lag1": 0.4362
+          },
+          {
+            "from": "surprise",
+            "to": "curiosity",
+            "r_lag1": 0.4119
+          },
+          {
+            "from": "awe",
+            "to": "curiosity",
+            "r_lag1": 0.3802
+          },
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.3633
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.7015,
+        "cosine_z_shape": 0.7155,
+        "rmse_z_shape": 0.7543,
+        "dtw_z_shape": 1.7621,
+        "mean_per_axis_pearson_r": 0.7155,
+        "mean_per_axis_spearman_rho": 0.7079,
+        "min_axis_pearson_r": 0.4955,
+        "per_axis_pearson_r": {
+          "tension": 0.7687,
+          "curiosity": 0.7865,
+          "surprise": 0.4955,
+          "catharsis": 0.6595,
+          "unease": 0.8474,
+          "wit": 0.7356
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.7436,
+          "curiosity": 0.8344,
+          "surprise": 0.5194,
+          "catharsis": 0.6393,
+          "unease": 0.8445,
+          "wit": 0.6661
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 2.5935,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.972,
+            "signed_z_diff": {
+              "tension": -0.5894,
+              "curiosity": 0.8316,
+              "surprise": 1.972,
+              "catharsis": 0.6426,
+              "unease": 0.0996,
+              "wit": 1.1729
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 0.7493,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.684,
+            "signed_z_diff": {
+              "tension": 0.0282,
+              "curiosity": 0.27,
+              "surprise": 0.0978,
+              "catharsis": 0.0751,
+              "unease": -0.0694,
+              "wit": 0.684
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.922,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.5772,
+            "signed_z_diff": {
+              "tension": 0.3865,
+              "curiosity": 0.1616,
+              "surprise": 1.5772,
+              "catharsis": -0.9524,
+              "unease": 0.0126,
+              "wit": -0.3516
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.8552,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.2084,
+            "signed_z_diff": {
+              "tension": -0.2688,
+              "curiosity": -0.5621,
+              "surprise": -0.6905,
+              "catharsis": 1.2084,
+              "unease": -0.1854,
+              "wit": -1.0403
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.0264,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -0.7878,
+            "signed_z_diff": {
+              "tension": -0.0042,
+              "curiosity": -0.0222,
+              "surprise": -0.7878,
+              "catharsis": 0.4087,
+              "unease": -0.0221,
+              "wit": -0.5148
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.1095,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9398,
+            "signed_z_diff": {
+              "tension": 0.1039,
+              "curiosity": 0.2159,
+              "surprise": 0.2906,
+              "catharsis": -0.9398,
+              "unease": 0.0064,
+              "wit": -0.4537
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.6438,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.0063,
+            "signed_z_diff": {
+              "tension": 0.813,
+              "curiosity": -0.9361,
+              "surprise": -0.3831,
+              "catharsis": 0.0618,
+              "unease": 1.0063,
+              "wit": 0.0405
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 2.0409,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.0918,
+            "signed_z_diff": {
+              "tension": -0.9366,
+              "curiosity": -0.3218,
+              "surprise": -0.0346,
+              "catharsis": 1.0493,
+              "unease": -1.0918,
+              "wit": -0.9434
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.412,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.7843,
+            "signed_z_diff": {
+              "tension": -0.4101,
+              "curiosity": -0.5346,
+              "surprise": 0.6678,
+              "catharsis": 0.195,
+              "unease": -0.6638,
+              "wit": 0.7843
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 2.1855,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.657,
+            "signed_z_diff": {
+              "tension": -0.079,
+              "curiosity": -0.5074,
+              "surprise": -1.657,
+              "catharsis": -0.1288,
+              "unease": 0.782,
+              "wit": 1.0673
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.3708,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": 1.6619,
+            "signed_z_diff": {
+              "tension": 1.6619,
+              "curiosity": 1.5567,
+              "surprise": 0.0426,
+              "catharsis": 0.1557,
+              "unease": 0.4802,
+              "wit": -0.4231
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 2.2357,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.7755,
+            "signed_z_diff": {
+              "tension": -0.7052,
+              "curiosity": -0.1516,
+              "surprise": -1.0951,
+              "catharsis": -1.7755,
+              "unease": -0.3546,
+              "wit": -0.0221
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "awe"
+        ],
+        "cosine_centered_shape": 0.6867,
+        "cosine_z_shape": 0.6918,
+        "rmse_z_shape": 0.7851,
+        "dtw_z_shape": 2.0133,
+        "mean_per_axis_pearson_r": 0.6918,
+        "mean_per_axis_spearman_rho": 0.6814,
+        "min_axis_pearson_r": 0.4955,
+        "per_axis_pearson_r": {
+          "tension": 0.7687,
+          "curiosity": 0.7865,
+          "surprise": 0.4955,
+          "catharsis": 0.6595,
+          "unease": 0.8474,
+          "wit": 0.7356,
+          "awe": 0.5496
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.7436,
+          "curiosity": 0.8344,
+          "surprise": 0.5194,
+          "catharsis": 0.6393,
+          "unease": 0.8445,
+          "wit": 0.6661,
+          "awe": 0.5224
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 2.9442,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.972,
+            "signed_z_diff": {
+              "tension": -0.5894,
+              "curiosity": 0.8316,
+              "surprise": 1.972,
+              "catharsis": 0.6426,
+              "unease": 0.0996,
+              "wit": 1.1729,
+              "awe": 1.3935
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 1.1188,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": 0.8308,
+            "signed_z_diff": {
+              "tension": 0.0282,
+              "curiosity": 0.27,
+              "surprise": 0.0978,
+              "catharsis": 0.0751,
+              "unease": -0.0694,
+              "wit": 0.684,
+              "awe": 0.8308
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 2.0075,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.5772,
+            "signed_z_diff": {
+              "tension": 0.3865,
+              "curiosity": 0.1616,
+              "surprise": 1.5772,
+              "catharsis": -0.9524,
+              "unease": 0.0126,
+              "wit": -0.3516,
+              "awe": 0.5796
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 2.037,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.2084,
+            "signed_z_diff": {
+              "tension": -0.2688,
+              "curiosity": -0.5621,
+              "surprise": -0.6905,
+              "catharsis": 1.2084,
+              "unease": -0.1854,
+              "wit": -1.0403,
+              "awe": 0.8412
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.7271,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": 1.389,
+            "signed_z_diff": {
+              "tension": -0.0042,
+              "curiosity": -0.0222,
+              "surprise": -0.7878,
+              "catharsis": 0.4087,
+              "unease": -0.0221,
+              "wit": -0.5148,
+              "awe": 1.389
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.2176,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9398,
+            "signed_z_diff": {
+              "tension": 0.1039,
+              "curiosity": 0.2159,
+              "surprise": 0.2906,
+              "catharsis": -0.9398,
+              "unease": 0.0064,
+              "wit": -0.4537,
+              "awe": -0.5015
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.6464,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.0063,
+            "signed_z_diff": {
+              "tension": 0.813,
+              "curiosity": -0.9361,
+              "surprise": -0.3831,
+              "catharsis": 0.0618,
+              "unease": 1.0063,
+              "wit": 0.0405,
+              "awe": -0.0929
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 2.0489,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.0918,
+            "signed_z_diff": {
+              "tension": -0.9366,
+              "curiosity": -0.3218,
+              "surprise": -0.0346,
+              "catharsis": 1.0493,
+              "unease": -1.0918,
+              "wit": -0.9434,
+              "awe": -0.1817
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 2.0308,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": -1.4596,
+            "signed_z_diff": {
+              "tension": -0.4101,
+              "curiosity": -0.5346,
+              "surprise": 0.6678,
+              "catharsis": 0.195,
+              "unease": -0.6638,
+              "wit": 0.7843,
+              "awe": -1.4596
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 2.5281,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.657,
+            "signed_z_diff": {
+              "tension": -0.079,
+              "curiosity": -0.5074,
+              "surprise": -1.657,
+              "catharsis": -0.1288,
+              "unease": 0.782,
+              "wit": 1.0673,
+              "awe": -1.2707
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.4865,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": 1.6619,
+            "signed_z_diff": {
+              "tension": 1.6619,
+              "curiosity": 1.5567,
+              "surprise": 0.0426,
+              "catharsis": 0.1557,
+              "unease": 0.4802,
+              "wit": -0.4231,
+              "awe": -0.7497
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 2.3672,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.7755,
+            "signed_z_diff": {
+              "tension": -0.7052,
+              "curiosity": -0.1516,
+              "surprise": -1.0951,
+              "catharsis": -1.7755,
+              "unease": -0.3546,
+              "wit": -0.0221,
+              "awe": -0.7781
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "window_minutes",
+            "label": "ドッキング窓残り時間(分)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  90.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  20.0,
+                  20.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  12.0,
+                  12.0,
+                  12.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  6.0,
+                  6.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S11",
+                "values": [
+                  1.0,
+                  1.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          },
+          {
+            "id": "battery_pct",
+            "label": "バッテリー残量(%)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  62.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  58.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  41.0,
+                  41.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  23.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  12.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": []
+    },
+    "arm_d1": {
+      "arm_id": "arm_d1",
+      "n_scenes": 12,
+      "total_chars": 6765,
+      "approach_a": {
+        "global": {
+          "n_nodes": 65,
+          "n_edges": 509,
+          "density": 0.2447,
+          "n_communities": 5,
+          "modularity": 0.3899,
+          "avg_clustering": 0.1151,
+          "mean_betweenness": 0.02085,
+          "max_betweenness": 0.06696,
+          "mean_participation": 0.5987,
+          "mean_span": 0.5762,
+          "n_lfdi_gt_025": 13
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "軌道",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.02579,
+            "participation": 0.7188,
+            "community": 4,
+            "lfdi": 0.6198
+          },
+          {
+            "motif": "カウント",
+            "freq": 3,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.03968,
+            "participation": 0.7219,
+            "community": 3,
+            "lfdi": 0.5781
+          },
+          {
+            "motif": "正面",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.4545,
+            "last_t": 0.8182,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.04663,
+            "participation": 0.4167,
+            "community": 2,
+            "lfdi": 0.4635
+          },
+          {
+            "motif": "グラフ",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.3636,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.02207,
+            "participation": 0.7219,
+            "community": 3,
+            "lfdi": 0.4219
+          },
+          {
+            "motif": "センサー",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.2727,
+            "span": 0.2727,
+            "max_gap": 0.0909,
+            "betweenness": 0.04812,
+            "participation": 0.6641,
+            "community": 3,
+            "lfdi": 0.4167
+          },
+          {
+            "motif": "3分",
+            "freq": 5,
+            "n_scenes": 2,
+            "first_t": 0.1818,
+            "last_t": 0.8182,
+            "span": 0.6364,
+            "max_gap": 0.6364,
+            "betweenness": 0.05407,
+            "participation": 0.7099,
+            "community": 1,
+            "lfdi": 0.4062
+          },
+          {
+            "motif": "以内",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.3636,
+            "last_t": 0.8182,
+            "span": 0.4545,
+            "max_gap": 0.4545,
+            "betweenness": 0.01017,
+            "participation": 0.6942,
+            "community": 1,
+            "lfdi": 0.3802
+          },
+          {
+            "motif": "安定",
+            "freq": 5,
+            "n_scenes": 3,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.5455,
+            "betweenness": 0.04415,
+            "participation": 0.7111,
+            "community": 3,
+            "lfdi": 0.3646
+          },
+          {
+            "motif": "誤差",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.3636,
+            "last_t": 0.8182,
+            "span": 0.4545,
+            "max_gap": 0.4545,
+            "betweenness": 0.0186,
+            "participation": 0.6389,
+            "community": 1,
+            "lfdi": 0.3542
+          },
+          {
+            "motif": "規則的",
+            "freq": 3,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.01885,
+            "participation": 0.6875,
+            "community": 3,
+            "lfdi": 0.3021
+          },
+          {
+            "motif": "ドッキングリング",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.04613,
+            "participation": 0.2551,
+            "community": 2,
+            "lfdi": 0.2969
+          },
+          {
+            "motif": "笑顔",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.1818,
+            "last_t": 1.0,
+            "span": 0.8182,
+            "max_gap": 0.5455,
+            "betweenness": 0.03894,
+            "participation": 0.5139,
+            "community": 1,
+            "lfdi": 0.2552
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "ルーバー",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.6364,
+            "last_t": 0.8182,
+            "span": 0.1818,
+            "max_gap": 0.0909,
+            "betweenness": 0.06696,
+            "participation": 0.6222,
+            "community": 0,
+            "lfdi": 0.25
+          },
+          {
+            "motif": "微粒子",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.2727,
+            "span": 0.1818,
+            "max_gap": 0.1818,
+            "betweenness": 0.05556,
+            "participation": 0.4298,
+            "community": 2,
+            "lfdi": 0.2135
+          },
+          {
+            "motif": "3分",
+            "freq": 5,
+            "n_scenes": 2,
+            "first_t": 0.1818,
+            "last_t": 0.8182,
+            "span": 0.6364,
+            "max_gap": 0.6364,
+            "betweenness": 0.05407,
+            "participation": 0.7099,
+            "community": 1,
+            "lfdi": 0.4062
+          },
+          {
+            "motif": "完全",
+            "freq": 5,
+            "n_scenes": 3,
+            "first_t": 0.6364,
+            "last_t": 0.9091,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.05382,
+            "participation": 0.642,
+            "community": 0,
+            "lfdi": 0.1302
+          },
+          {
+            "motif": "センサー",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.2727,
+            "span": 0.2727,
+            "max_gap": 0.0909,
+            "betweenness": 0.04812,
+            "participation": 0.6641,
+            "community": 3,
+            "lfdi": 0.4167
+          },
+          {
+            "motif": "昇華",
+            "freq": 6,
+            "n_scenes": 3,
+            "first_t": 0.2727,
+            "last_t": 0.5455,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.04663,
+            "participation": 0.782,
+            "community": 4,
+            "lfdi": 0.1771
+          },
+          {
+            "motif": "正面",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.4545,
+            "last_t": 0.8182,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.04663,
+            "participation": 0.4167,
+            "community": 2,
+            "lfdi": 0.4635
+          },
+          {
+            "motif": "ドッキングリング",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.04613,
+            "participation": 0.2551,
+            "community": 2,
+            "lfdi": 0.2969
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 6765,
+          "dialogue_chars": 1639,
+          "dialogue_ratio": 0.2423,
+          "n_utterances": 92,
+          "mean_utterance_len": 17.82,
+          "median_utterance_len": 21.0,
+          "max_utterance_len": 40,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 1,
+          "back_to_back_dialogue_turns": 17,
+          "turn_taking_per_10k_chars": 25.13
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 78,
+            "per_1k": 11.53
+          },
+          "op_contrast_pivot": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_epistemic_mystery": {
+            "count": 11,
+            "per_1k": 1.626
+          },
+          "op_shock_question": {
+            "count": 3,
+            "per_1k": 0.443
+          },
+          "op_physical_prop": {
+            "count": 13,
+            "per_1k": 1.922
+          },
+          "op_declaration": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 0,
+          "leading_ellipsis_ratio": 0.0,
+          "leading_ellipsis_warn": false,
+          "total_ellipsis_in_dialogue": 1,
+          "total_ellipsis_per_1k_dialogue": 0.61,
+          "utterance_opener_diversity": 0.7609,
+          "monotone_filler_count": 2,
+          "exclamation_ratio": 0.0109,
+          "question_ratio": 0.0217
+        },
+        "warnings": [
+          "WARN_PARROT_SHORT_UTTERANCE",
+          "WARN_LOW_PHYSICAL_PROP"
+        ]
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1973,
+          "mean_far_callback_sim": 0.1728,
+          "far_to_adjacent_callback_ratio": 0.8757,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.21669,
+          "foote_novelty_std": 0.01092,
+          "foote_novelty_peak_scene": "S03"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 5.9793,
+          "middle_bpc": 5.1293,
+          "climax_bpc": 4.5614,
+          "climax_minus_middle_bpc": -0.5679
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：高度380キロ、自動ドッキング中断の警報",
+          "char_len": 571,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：高度380キロ、自動ドッキング中断の警報 **コマ1（モジュール内・航の近景）** 地球の青い弧が大きく迫る窓の前で、航が熱制御パネルを見つめている。赤い警告灯が点滅し、警報音がモ",
+          "pmi": {
+            "tension": 2.48111,
+            "curiosity": 1.27828,
+            "surprise": -0.57995,
+            "catharsis": 0.11472,
+            "unease": -0.7235,
+            "wit": -1.53728,
+            "awe": 2.03314
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：白い微粒子の規則噴出と強制中止カウント",
+          "char_len": 549,
+          "excerpt_len": 544,
+          "excerpt_head": "### シーン02：白い微粒子の規則噴出と強制中止カウント **コマ2（船外カメラ・補給船リング）** 無人補給船のドッキングリングから、白い微粒子が規則正しく噴き出す。モジュール本体はわずかに傾き、",
+          "pmi": {
+            "tension": 2.87948,
+            "curiosity": 1.67766,
+            "surprise": 0.02584,
+            "catharsis": 0.03064,
+            "unease": 0.1976,
+            "wit": -0.99951,
+            "awe": 0.81898
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク",
+          "char_len": 563,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク **コマ1（モジュール内・窓の景色）** モジュールが地球の影に入り、窓の外が暗黒に包まれる。計器の温度表示が少しずつ下がり始めている。",
+          "pmi": {
+            "tension": -0.63694,
+            "curiosity": -0.20648,
+            "surprise": -1.19262,
+            "catharsis": 0.44006,
+            "unease": -1.72876,
+            "wit": 2.21515,
+            "awe": 0.71094
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム",
+          "char_len": 540,
+          "excerpt_len": 535,
+          "excerpt_head": "### シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム **コマ1（モジュール内・窓の景色）** 地球の縁から強烈な朝日が差し込み、モジュール全体が明るく照らされる。窓の外は金色に輝き始めて",
+          "pmi": {
+            "tension": -0.24259,
+            "curiosity": 1.6579,
+            "surprise": -0.64024,
+            "catharsis": 2.11897,
+            "unease": -1.68937,
+            "wit": -0.58453,
+            "awe": 2.38493
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：0.4ニュートンの逆利用、パネル32度の奇策",
+          "char_len": 585,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン05：0.4ニュートンの逆利用、パネル32度の奇策 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り44分」「バッテリー34%」が大きく表示されている。航は船外カメラの",
+          "pmi": {
+            "tension": 0.87386,
+            "curiosity": 1.24975,
+            "surprise": 0.17798,
+            "catharsis": 2.19588,
+            "unease": -1.04859,
+            "wit": -0.07702,
+            "awe": 1.46813
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：反射光誘導の開始、静かな宇宙の計算",
+          "char_len": 571,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン06：反射光誘導の開始、静かな宇宙の計算 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り32分」「バッテリー26%」が表示されている。太陽電池パネルの角度が少しずつ変",
+          "pmi": {
+            "tension": -0.29681,
+            "curiosity": 0.49515,
+            "surprise": -1.00609,
+            "catharsis": 1.35978,
+            "unease": -1.55157,
+            "wit": 0.70549,
+            "awe": 1.84247
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：残り20分、想定外の過剰昇華と船体回転",
+          "char_len": 564,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：残り20分、想定外の過剰昇華と船体回転 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り20分」「バッテリー18%」が赤く表示されている。太陽電池パネルの角度が「",
+          "pmi": {
+            "tension": 3.58008,
+            "curiosity": 0.96562,
+            "surprise": -0.13257,
+            "catharsis": 0.73398,
+            "unease": 0.43618,
+            "wit": -1.20073,
+            "awe": 0.93877
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：残り12分、アンテナ逸脱と完全な無音",
+          "char_len": 559,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン08：残り12分、アンテナ逸脱と完全な無音 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り12分」「バッテリー14%」が大きく表示されている。姿勢警告の赤いランプが点",
+          "pmi": {
+            "tension": 3.37542,
+            "curiosity": 0.16821,
+            "surprise": -0.80153,
+            "catharsis": 0.166,
+            "unease": 1.16933,
+            "wit": -1.90027,
+            "awe": 0.47186
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御",
+          "char_len": 575,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り6分」「バッテリー11%」が大きく表示されている。放熱ルーバーの",
+          "pmi": {
+            "tension": 0.65373,
+            "curiosity": 0.69436,
+            "surprise": -0.83225,
+            "catharsis": 0.84649,
+            "unease": -1.07392,
+            "wit": -1.299,
+            "awe": 2.30207
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：残り3分、通信復帰と誤差0.2度の捕捉",
+          "char_len": 551,
+          "excerpt_len": 546,
+          "excerpt_head": "### シーン10：残り3分、通信復帰と誤差0.2度の捕捉 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り3分」「バッテリー9%」が表示されている。ルーバーは75度で固定され、回転",
+          "pmi": {
+            "tension": 1.0451,
+            "curiosity": 0.31676,
+            "surprise": -0.64032,
+            "catharsis": 3.52981,
+            "unease": -1.24693,
+            "wit": -1.6245,
+            "awe": 0.13089
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：残り1分、緑の結合灯と青い地球の弧",
+          "char_len": 526,
+          "excerpt_len": 521,
+          "excerpt_head": "### シーン11：残り1分、緑の結合灯と青い地球の弧 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り1分」「バッテリー8%」が赤く表示されている。結合確認のランプが次々と点滅し始",
+          "pmi": {
+            "tension": -0.26664,
+            "curiosity": -0.18896,
+            "surprise": -1.39114,
+            "catharsis": 3.74901,
+            "unease": -2.09814,
+            "wit": -1.41123,
+            "awe": 1.47399
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：0.8秒遅れの乾杯、静かな軌道の余韻",
+          "char_len": 588,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン12：0.8秒遅れの乾杯、静かな軌道の余韻 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り0分」「全系統正常」が大きく表示され、全てのランプが緑色に安定している。外部",
+          "pmi": {
+            "tension": -0.50211,
+            "curiosity": -0.09008,
+            "surprise": -1.21405,
+            "catharsis": 1.75156,
+            "unease": -1.73371,
+            "wit": 1.74956,
+            "awe": 1.58148
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.0786,
+            "std": 1.5236,
+            "min": -0.6369,
+            "max": 3.5801,
+            "range": 4.217,
+            "total_variation": 15.3381,
+            "peak_scene": "S07",
+            "trough_scene": "S03"
+          },
+          "curiosity": {
+            "mean": 0.6682,
+            "std": 0.6631,
+            "min": -0.2065,
+            "max": 1.6777,
+            "range": 1.8841,
+            "total_variation": 8.0869,
+            "peak_scene": "S02",
+            "trough_scene": "S03"
+          },
+          "surprise": {
+            "mean": -0.6856,
+            "std": 0.4783,
+            "min": -1.3911,
+            "max": 0.178,
+            "range": 1.5691,
+            "total_variation": 7.072,
+            "peak_scene": "S05",
+            "trough_scene": "S11"
+          },
+          "catharsis": {
+            "mean": 1.4197,
+            "std": 1.2263,
+            "min": 0.0306,
+            "max": 3.749,
+            "range": 3.7184,
+            "total_variation": 9.8597,
+            "peak_scene": "S11",
+            "trough_scene": "S02"
+          },
+          "unease": {
+            "mean": -0.9243,
+            "std": 0.9719,
+            "min": -2.0981,
+            "max": 1.1693,
+            "range": 3.2675,
+            "total_variation": 10.3834,
+            "peak_scene": "S08",
+            "trough_scene": "S11"
+          },
+          "wit": {
+            "mean": -0.497,
+            "std": 1.3096,
+            "min": -1.9003,
+            "max": 2.2151,
+            "range": 4.1154,
+            "total_variation": 14.7487,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 33.1934,
+          "net_displacement": 5.0673,
+          "tortuosity": 6.5506,
+          "direction_reversals": 5
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.5181
+          },
+          {
+            "from": "tension",
+            "to": "unease",
+            "r_lag1": 0.359
+          },
+          {
+            "from": "curiosity",
+            "to": "surprise",
+            "r_lag1": 0.3376
+          },
+          {
+            "from": "wit",
+            "to": "surprise",
+            "r_lag1": 0.2494
+          },
+          {
+            "from": "catharsis",
+            "to": "wit",
+            "r_lag1": 0.2248
+          },
+          {
+            "from": "curiosity",
+            "to": "unease",
+            "r_lag1": 0.2246
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.0786,
+            "std": 1.5236,
+            "min": -0.6369,
+            "max": 3.5801,
+            "range": 4.217,
+            "total_variation": 15.3381,
+            "peak_scene": "S07",
+            "trough_scene": "S03"
+          },
+          "curiosity": {
+            "mean": 0.6682,
+            "std": 0.6631,
+            "min": -0.2065,
+            "max": 1.6777,
+            "range": 1.8841,
+            "total_variation": 8.0869,
+            "peak_scene": "S02",
+            "trough_scene": "S03"
+          },
+          "surprise": {
+            "mean": -0.6856,
+            "std": 0.4783,
+            "min": -1.3911,
+            "max": 0.178,
+            "range": 1.5691,
+            "total_variation": 7.072,
+            "peak_scene": "S05",
+            "trough_scene": "S11"
+          },
+          "catharsis": {
+            "mean": 1.4197,
+            "std": 1.2263,
+            "min": 0.0306,
+            "max": 3.749,
+            "range": 3.7184,
+            "total_variation": 9.8597,
+            "peak_scene": "S11",
+            "trough_scene": "S02"
+          },
+          "unease": {
+            "mean": -0.9243,
+            "std": 0.9719,
+            "min": -2.0981,
+            "max": 1.1693,
+            "range": 3.2675,
+            "total_variation": 10.3834,
+            "peak_scene": "S08",
+            "trough_scene": "S11"
+          },
+          "wit": {
+            "mean": -0.497,
+            "std": 1.3096,
+            "min": -1.9003,
+            "max": 2.2151,
+            "range": 4.1154,
+            "total_variation": 14.7487,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          },
+          "awe": {
+            "mean": 1.3465,
+            "std": 0.7004,
+            "min": 0.1309,
+            "max": 2.3849,
+            "range": 2.254,
+            "total_variation": 11.1099,
+            "peak_scene": "S04",
+            "trough_scene": "S10"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 36.049,
+          "net_displacement": 5.0874,
+          "tortuosity": 7.086,
+          "direction_reversals": 8
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "awe",
+            "to": "surprise",
+            "r_lag1": 0.7183
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.5181
+          },
+          {
+            "from": "awe",
+            "to": "curiosity",
+            "r_lag1": 0.3817
+          },
+          {
+            "from": "awe",
+            "to": "tension",
+            "r_lag1": 0.3799
+          },
+          {
+            "from": "tension",
+            "to": "unease",
+            "r_lag1": 0.359
+          },
+          {
+            "from": "wit",
+            "to": "awe",
+            "r_lag1": 0.3492
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.8225,
+        "cosine_z_shape": 0.8292,
+        "rmse_z_shape": 0.5845,
+        "dtw_z_shape": 1.4036,
+        "mean_per_axis_pearson_r": 0.8292,
+        "mean_per_axis_spearman_rho": 0.8149,
+        "min_axis_pearson_r": 0.6738,
+        "per_axis_pearson_r": {
+          "tension": 0.8663,
+          "curiosity": 0.8609,
+          "surprise": 0.6738,
+          "catharsis": 0.8655,
+          "unease": 0.815,
+          "wit": 0.8936
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.8688,
+          "curiosity": 0.8451,
+          "surprise": 0.7446,
+          "catharsis": 0.8922,
+          "unease": 0.7993,
+          "wit": 0.7393
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.6293,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.1712,
+            "signed_z_diff": {
+              "tension": -0.1429,
+              "curiosity": 1.0388,
+              "surprise": 0.377,
+              "catharsis": 0.1606,
+              "unease": -1.1712,
+              "wit": 0.1237
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 0.951,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.7066,
+            "signed_z_diff": {
+              "tension": 0.1186,
+              "curiosity": 0.2169,
+              "surprise": 0.7066,
+              "catharsis": 0.092,
+              "unease": -0.2235,
+              "wit": 0.5343
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.3576,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.9701,
+            "signed_z_diff": {
+              "tension": 0.1307,
+              "curiosity": -0.4883,
+              "surprise": 0.9701,
+              "catharsis": -0.7989,
+              "unease": 0.0749,
+              "wit": 0.0513
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.6536,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.6231,
+            "signed_z_diff": {
+              "tension": -0.1905,
+              "curiosity": 0.1871,
+              "surprise": -1.6231,
+              "catharsis": -0.0422,
+              "unease": 0.1155,
+              "wit": 0.1168
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.7489,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.0248,
+            "signed_z_diff": {
+              "tension": 0.5423,
+              "curiosity": -0.4284,
+              "surprise": 1.0248,
+              "catharsis": 0.0205,
+              "unease": 0.7748,
+              "wit": -0.9645
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.2768,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.8543,
+            "signed_z_diff": {
+              "tension": -0.2261,
+              "curiosity": -0.8543,
+              "surprise": 0.4231,
+              "catharsis": -0.6613,
+              "unease": -0.3129,
+              "wit": 0.3674
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.3175,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 0.6655,
+            "signed_z_diff": {
+              "tension": 0.5784,
+              "curiosity": 0.5672,
+              "surprise": 0.3754,
+              "catharsis": 0.6655,
+              "unease": 0.5922,
+              "wit": 0.3806
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 0.9369,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 0.7764,
+            "signed_z_diff": {
+              "tension": 0.4441,
+              "curiosity": 0.0767,
+              "surprise": -0.0863,
+              "catharsis": 0.2024,
+              "unease": 0.7764,
+              "wit": -0.1535
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.7806,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.3423,
+            "signed_z_diff": {
+              "tension": -1.3423,
+              "curiosity": -0.5539,
+              "surprise": -0.1505,
+              "catharsis": 0.1449,
+              "unease": -0.9617,
+              "wit": 0.3056
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.3878,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -0.6862,
+            "signed_z_diff": {
+              "tension": -0.5054,
+              "curiosity": -0.4113,
+              "surprise": -0.6862,
+              "catharsis": 0.4959,
+              "unease": 0.5707,
+              "wit": -0.6773
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 1.6599,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.3191,
+            "signed_z_diff": {
+              "tension": 0.3738,
+              "curiosity": 0.2502,
+              "surprise": -1.3191,
+              "catharsis": 0.6747,
+              "unease": -0.3051,
+              "wit": -0.5145
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.1437,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9542,
+            "signed_z_diff": {
+              "tension": 0.2192,
+              "curiosity": 0.3993,
+              "surprise": -0.0118,
+              "catharsis": -0.9542,
+              "unease": 0.0699,
+              "wit": 0.4302
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "awe"
+        ],
+        "cosine_centered_shape": 0.8076,
+        "cosine_z_shape": 0.7945,
+        "rmse_z_shape": 0.6411,
+        "dtw_z_shape": 1.6562,
+        "mean_per_axis_pearson_r": 0.7945,
+        "mean_per_axis_spearman_rho": 0.7893,
+        "min_axis_pearson_r": 0.5866,
+        "per_axis_pearson_r": {
+          "tension": 0.8663,
+          "curiosity": 0.8609,
+          "surprise": 0.6738,
+          "catharsis": 0.8655,
+          "unease": 0.815,
+          "wit": 0.8936,
+          "awe": 0.5866
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.8688,
+          "curiosity": 0.8451,
+          "surprise": 0.7446,
+          "catharsis": 0.8922,
+          "unease": 0.7993,
+          "wit": 0.7393,
+          "awe": 0.6356
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.858,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.1712,
+            "signed_z_diff": {
+              "tension": -0.1429,
+              "curiosity": 1.0388,
+              "surprise": 0.377,
+              "catharsis": 0.1606,
+              "unease": -1.1712,
+              "wit": 0.1237,
+              "awe": 0.8931
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 0.9734,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.7066,
+            "signed_z_diff": {
+              "tension": 0.1186,
+              "curiosity": 0.2169,
+              "surprise": 0.7066,
+              "catharsis": 0.092,
+              "unease": -0.2235,
+              "wit": 0.5343,
+              "awe": 0.2079
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.7486,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": 1.1021,
+            "signed_z_diff": {
+              "tension": 0.1307,
+              "curiosity": -0.4883,
+              "surprise": 0.9701,
+              "catharsis": -0.7989,
+              "unease": 0.0749,
+              "wit": 0.0513,
+              "awe": 1.1021
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.6896,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.6231,
+            "signed_z_diff": {
+              "tension": -0.1905,
+              "curiosity": 0.1871,
+              "surprise": -1.6231,
+              "catharsis": -0.0422,
+              "unease": 0.1155,
+              "wit": 0.1168,
+              "awe": 0.3469
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 2.0848,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": 1.1348,
+            "signed_z_diff": {
+              "tension": 0.5423,
+              "curiosity": -0.4284,
+              "surprise": 1.0248,
+              "catharsis": 0.0205,
+              "unease": 0.7748,
+              "wit": -0.9645,
+              "awe": 1.1348
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.3465,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.8543,
+            "signed_z_diff": {
+              "tension": -0.2261,
+              "curiosity": -0.8543,
+              "surprise": 0.4231,
+              "catharsis": -0.6613,
+              "unease": -0.3129,
+              "wit": 0.3674,
+              "awe": -0.4276
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.3709,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 0.6655,
+            "signed_z_diff": {
+              "tension": 0.5784,
+              "curiosity": 0.5672,
+              "surprise": 0.3754,
+              "catharsis": 0.6655,
+              "unease": 0.5922,
+              "wit": 0.3806,
+              "awe": 0.379
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.6319,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": -1.3361,
+            "signed_z_diff": {
+              "tension": 0.4441,
+              "curiosity": 0.0767,
+              "surprise": -0.0863,
+              "catharsis": 0.2024,
+              "unease": 0.7764,
+              "wit": -0.1535,
+              "awe": -1.3361
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.7952,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.3423,
+            "signed_z_diff": {
+              "tension": -1.3423,
+              "curiosity": -0.5539,
+              "surprise": -0.1505,
+              "catharsis": 0.1449,
+              "unease": -0.9617,
+              "wit": 0.3056,
+              "awe": 0.2286
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 2.2911,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": -1.823,
+            "signed_z_diff": {
+              "tension": -0.5054,
+              "curiosity": -0.4113,
+              "surprise": -0.6862,
+              "catharsis": 0.4959,
+              "unease": 0.5707,
+              "wit": -0.6773,
+              "awe": -1.823
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 1.9144,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.3191,
+            "signed_z_diff": {
+              "tension": 0.3738,
+              "curiosity": 0.2502,
+              "surprise": -1.3191,
+              "catharsis": 0.6747,
+              "unease": -0.3051,
+              "wit": -0.5145,
+              "awe": -0.9537
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.1703,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9542,
+            "signed_z_diff": {
+              "tension": 0.2192,
+              "curiosity": 0.3993,
+              "surprise": -0.0118,
+              "catharsis": -0.9542,
+              "unease": 0.0699,
+              "wit": 0.4302,
+              "awe": 0.2482
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "window_minutes",
+            "label": "ドッキング窓残り時間(分)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  90.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  44.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  32.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  20.0,
+                  20.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  12.0,
+                  12.0,
+                  12.0,
+                  12.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  6.0,
+                  6.0,
+                  6.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S11",
+                "values": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "scene_id": "S12",
+                "values": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          },
+          {
+            "id": "battery_pct",
+            "label": "バッテリー残量(%)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  62.0,
+                  62.0
+                ]
+              },
+              {
+                "scene_id": "S02",
+                "values": [
+                  54.0
+                ]
+              },
+              {
+                "scene_id": "S03",
+                "values": [
+                  50.0
+                ]
+              },
+              {
+                "scene_id": "S04",
+                "values": [
+                  42.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  34.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  26.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  18.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  14.0,
+                  14.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  11.0,
+                  11.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  9.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": [
+        {
+          "id": "T3_CF1_S01_alarm",
+          "scene_id": "S01",
+          "desc": "S01 残り90分・バッテリー62%・警報を通常作業へ中立化",
+          "replaced_hits": 10,
+          "delta_orig_minus_cf": {
+            "tension": 2.0109,
+            "curiosity": 0.2549,
+            "surprise": 0.5072,
+            "catharsis": 0.2021,
+            "unease": 0.0445,
+            "wit": 0.6295,
+            "awe": 0.1446
+          }
+        },
+        {
+          "id": "T3_CF2_S04_iceplume",
+          "scene_id": "S04",
+          "desc": "S04 氷結晶の昇華プルーム・虹色の光を普通の塵へ中立化",
+          "replaced_hits": 16,
+          "delta_orig_minus_cf": {
+            "tension": -0.7248,
+            "curiosity": 1.4423,
+            "surprise": -0.284,
+            "catharsis": 0.2397,
+            "unease": -1.1663,
+            "wit": -0.4336,
+            "awe": 0.1396
+          }
+        },
+        {
+          "id": "T3_CF3_S11_docking",
+          "scene_id": "S11",
+          "desc": "S11 緑灯・外部給電復旧・青い地球の弧を曖昧な終了へ中立化",
+          "replaced_hits": 9,
+          "delta_orig_minus_cf": {
+            "tension": -0.4291,
+            "curiosity": 0.0243,
+            "surprise": -0.376,
+            "catharsis": 0.4701,
+            "unease": -0.1947,
+            "wit": -0.4411,
+            "awe": 0.0503
+          }
+        }
+      ]
+    },
+    "arm_d2": {
+      "arm_id": "arm_d2",
+      "n_scenes": 12,
+      "total_chars": 7175,
+      "approach_a": {
+        "global": {
+          "n_nodes": 65,
+          "n_edges": 478,
+          "density": 0.2298,
+          "n_communities": 6,
+          "modularity": 0.4091,
+          "avg_clustering": 0.1188,
+          "mean_betweenness": 0.02228,
+          "max_betweenness": 0.06796,
+          "mean_participation": 0.5674,
+          "mean_span": 0.558,
+          "n_lfdi_gt_025": 15
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "軌道",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.05308,
+            "participation": 0.6562,
+            "community": 3,
+            "lfdi": 0.5677
+          },
+          {
+            "motif": "380キロ",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.9091,
+            "betweenness": 0.01587,
+            "participation": 0.48,
+            "community": 4,
+            "lfdi": 0.5521
+          },
+          {
+            "motif": "センサー",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.2727,
+            "span": 0.2727,
+            "max_gap": 0.0909,
+            "betweenness": 0.03323,
+            "participation": 0.7378,
+            "community": 4,
+            "lfdi": 0.4896
+          },
+          {
+            "motif": "景色",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.1818,
+            "last_t": 1.0,
+            "span": 0.8182,
+            "max_gap": 0.7273,
+            "betweenness": 0.05655,
+            "participation": 0.6122,
+            "community": 1,
+            "lfdi": 0.4688
+          },
+          {
+            "motif": "ランプ",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.6364,
+            "betweenness": 0.02927,
+            "participation": 0.18,
+            "community": 3,
+            "lfdi": 0.4531
+          },
+          {
+            "motif": "誤差",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.3636,
+            "last_t": 0.8182,
+            "span": 0.4545,
+            "max_gap": 0.3636,
+            "betweenness": 0.03001,
+            "participation": 0.7099,
+            "community": 2,
+            "lfdi": 0.3698
+          },
+          {
+            "motif": "カウント",
+            "freq": 3,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.05208,
+            "participation": 0.625,
+            "community": 0,
+            "lfdi": 0.349
+          },
+          {
+            "motif": "笑顔",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.1818,
+            "last_t": 1.0,
+            "span": 0.8182,
+            "max_gap": 0.5455,
+            "betweenness": 0.03026,
+            "participation": 0.7378,
+            "community": 1,
+            "lfdi": 0.3385
+          },
+          {
+            "motif": "宇宙食",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.1818,
+            "last_t": 1.0,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.03522,
+            "participation": 0.1653,
+            "community": 1,
+            "lfdi": 0.3125
+          },
+          {
+            "motif": "ニュートン",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.2727,
+            "last_t": 0.5455,
+            "span": 0.2727,
+            "max_gap": 0.1818,
+            "betweenness": 0.01339,
+            "participation": 0.78,
+            "community": 5,
+            "lfdi": 0.3073
+          },
+          {
+            "motif": "警告灯",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.7273,
+            "span": 0.7273,
+            "max_gap": 0.5455,
+            "betweenness": 0.06176,
+            "participation": 0.7479,
+            "community": 4,
+            "lfdi": 0.2969
+          },
+          {
+            "motif": "横顔",
+            "freq": 5,
+            "n_scenes": 5,
+            "first_t": 0.0,
+            "last_t": 0.6364,
+            "span": 0.6364,
+            "max_gap": 0.3636,
+            "betweenness": 0.04836,
+            "participation": 0.7438,
+            "community": 5,
+            "lfdi": 0.276
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "微粒子",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.2727,
+            "span": 0.1818,
+            "max_gap": 0.1818,
+            "betweenness": 0.06796,
+            "participation": 0.1327,
+            "community": 0,
+            "lfdi": 0.2292
+          },
+          {
+            "motif": "リング",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.9091,
+            "span": 0.8182,
+            "max_gap": 0.4545,
+            "betweenness": 0.0625,
+            "participation": 0.426,
+            "community": 0,
+            "lfdi": 0.125
+          },
+          {
+            "motif": "3分",
+            "freq": 5,
+            "n_scenes": 2,
+            "first_t": 0.1818,
+            "last_t": 0.8182,
+            "span": 0.6364,
+            "max_gap": 0.6364,
+            "betweenness": 0.0625,
+            "participation": 0.6728,
+            "community": 1,
+            "lfdi": 0.2552
+          },
+          {
+            "motif": "警告灯",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.7273,
+            "span": 0.7273,
+            "max_gap": 0.5455,
+            "betweenness": 0.06176,
+            "participation": 0.7479,
+            "community": 4,
+            "lfdi": 0.2969
+          },
+          {
+            "motif": "景色",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.1818,
+            "last_t": 1.0,
+            "span": 0.8182,
+            "max_gap": 0.7273,
+            "betweenness": 0.05655,
+            "participation": 0.6122,
+            "community": 1,
+            "lfdi": 0.4688
+          },
+          {
+            "motif": "軌道",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.2727,
+            "last_t": 1.0,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.05308,
+            "participation": 0.6562,
+            "community": 3,
+            "lfdi": 0.5677
+          },
+          {
+            "motif": "カウント",
+            "freq": 3,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.05208,
+            "participation": 0.625,
+            "community": 0,
+            "lfdi": 0.349
+          },
+          {
+            "motif": "数値",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 0.5455,
+            "span": 0.5455,
+            "max_gap": 0.2727,
+            "betweenness": 0.05126,
+            "participation": 0.7346,
+            "community": 3,
+            "lfdi": 0.2083
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 7175,
+          "dialogue_chars": 1900,
+          "dialogue_ratio": 0.2648,
+          "n_utterances": 97,
+          "mean_utterance_len": 19.59,
+          "median_utterance_len": 22.0,
+          "max_utterance_len": 49,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 1,
+          "back_to_back_dialogue_turns": 22,
+          "turn_taking_per_10k_chars": 30.66
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 82,
+            "per_1k": 11.429
+          },
+          "op_contrast_pivot": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_epistemic_mystery": {
+            "count": 10,
+            "per_1k": 1.394
+          },
+          "op_shock_question": {
+            "count": 5,
+            "per_1k": 0.697
+          },
+          "op_physical_prop": {
+            "count": 11,
+            "per_1k": 1.533
+          },
+          "op_declaration": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 0,
+          "leading_ellipsis_ratio": 0.0,
+          "leading_ellipsis_warn": false,
+          "total_ellipsis_in_dialogue": 5,
+          "total_ellipsis_per_1k_dialogue": 2.63,
+          "utterance_opener_diversity": 0.732,
+          "monotone_filler_count": 2,
+          "exclamation_ratio": 0.0206,
+          "question_ratio": 0.0309
+        },
+        "warnings": [
+          "WARN_LOW_PHYSICAL_PROP"
+        ]
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1854,
+          "mean_far_callback_sim": 0.1606,
+          "far_to_adjacent_callback_ratio": 0.8659,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.216,
+          "foote_novelty_std": 0.01102,
+          "foote_novelty_peak_scene": "S03"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 6.1917,
+          "middle_bpc": 5.2801,
+          "climax_bpc": 4.8218,
+          "climax_minus_middle_bpc": -0.4583
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：高度380キロ、自動ドッキング中断の警報",
+          "char_len": 571,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：高度380キロ、自動ドッキング中断の警報 **コマ1（モジュール内・航の近景）** 地球の青い弧が大きく迫る窓の前で、航が熱制御パネルを見つめている。赤い警告灯が点滅し、警報音がモ",
+          "pmi": {
+            "tension": 2.48111,
+            "curiosity": 1.27828,
+            "surprise": -0.57995,
+            "catharsis": 0.11472,
+            "unease": -0.7235,
+            "wit": -1.53728,
+            "awe": 2.03314
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：白い微粒子の規則噴出と強制中止カウント",
+          "char_len": 549,
+          "excerpt_len": 544,
+          "excerpt_head": "### シーン02：白い微粒子の規則噴出と強制中止カウント **コマ2（船外カメラ・補給船リング）** 無人補給船のドッキングリングから、白い微粒子が規則正しく噴き出す。モジュール本体はわずかに傾き、",
+          "pmi": {
+            "tension": 2.87948,
+            "curiosity": 1.67766,
+            "surprise": 0.02584,
+            "catharsis": 0.03064,
+            "unease": 0.1976,
+            "wit": -0.99951,
+            "awe": 0.81898
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク",
+          "char_len": 563,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン03：地球の影、3分間の冷却待ちと宇宙食ジョーク **コマ1（モジュール内・窓の景色）** モジュールが地球の影に入り、窓の外が暗黒に包まれる。計器の温度表示が少しずつ下がり始めている。",
+          "pmi": {
+            "tension": -0.63694,
+            "curiosity": -0.20648,
+            "surprise": -1.19262,
+            "catharsis": 0.44006,
+            "unease": -1.72876,
+            "wit": 2.21515,
+            "awe": 0.71094
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム",
+          "char_len": 639,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン04：軌道の夜明け、虹色に輝く氷結晶の昇華プルーム **コマ1（モジュール内・計器クローズアップ）** パネルに「残り56分」「バッテリー42%」が大きく表示されている。モジュール内は深",
+          "pmi": {
+            "tension": 1.05882,
+            "curiosity": 1.35529,
+            "surprise": 0.78077,
+            "catharsis": 2.33506,
+            "unease": -1.10436,
+            "wit": 0.75006,
+            "awe": 2.92478
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：0.4ニュートンの逆利用、パネル32度の奇策",
+          "char_len": 780,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン05：0.4ニュートンの逆利用、パネル32度の奇策 **コマ1（モジュール内・計器クローズアップ）** 計器盤に「残り44分」「バッテリー34%」と鮮明に表示されている。船外カメラの映像",
+          "pmi": {
+            "tension": 0.49352,
+            "curiosity": 1.59583,
+            "surprise": 0.09222,
+            "catharsis": 3.09255,
+            "unease": -1.31943,
+            "wit": 1.70542,
+            "awe": 0.94693
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：反射光誘導の開始、静かな宇宙の計算",
+          "char_len": 571,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン06：反射光誘導の開始、静かな宇宙の計算 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り32分」「バッテリー26%」が表示されている。太陽電池パネルの角度が少しずつ変",
+          "pmi": {
+            "tension": -0.29681,
+            "curiosity": 0.49515,
+            "surprise": -1.00609,
+            "catharsis": 1.35978,
+            "unease": -1.55157,
+            "wit": 0.70549,
+            "awe": 1.84247
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：残り20分、想定外の過剰昇華と船体回転",
+          "char_len": 564,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：残り20分、想定外の過剰昇華と船体回転 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り20分」「バッテリー18%」が赤く表示されている。太陽電池パネルの角度が「",
+          "pmi": {
+            "tension": 3.58008,
+            "curiosity": 0.96562,
+            "surprise": -0.13257,
+            "catharsis": 0.73398,
+            "unease": 0.43618,
+            "wit": -1.20073,
+            "awe": 0.93877
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：残り12分、アンテナ逸脱と完全な無音",
+          "char_len": 559,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン08：残り12分、アンテナ逸脱と完全な無音 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り12分」「バッテリー14%」が大きく表示されている。姿勢警告の赤いランプが点",
+          "pmi": {
+            "tension": 3.37542,
+            "curiosity": 0.16821,
+            "surprise": -0.80153,
+            "catharsis": 0.166,
+            "unease": 1.16933,
+            "wit": -1.90027,
+            "awe": 0.47186
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御",
+          "char_len": 590,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン09：残り6分、地球の縁だけを読む15度刻みの手動制御 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り6分」「バッテリー11%」が表示されている。ルーバーは45度で固",
+          "pmi": {
+            "tension": 0.89394,
+            "curiosity": 1.16962,
+            "surprise": -0.23197,
+            "catharsis": 1.74893,
+            "unease": -0.94737,
+            "wit": -0.44723,
+            "awe": 3.10939
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：残り3分、通信復帰と誤差0.2度の捕捉",
+          "char_len": 551,
+          "excerpt_len": 546,
+          "excerpt_head": "### シーン10：残り3分、通信復帰と誤差0.2度の捕捉 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り3分」「バッテリー9%」が表示されている。ルーバーは75度で固定され、回転",
+          "pmi": {
+            "tension": 1.0451,
+            "curiosity": 0.31676,
+            "surprise": -0.64032,
+            "catharsis": 3.52981,
+            "unease": -1.24693,
+            "wit": -1.6245,
+            "awe": 0.13089
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：残り1分、緑の結合灯と青い地球の弧",
+          "char_len": 627,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン11：残り1分、緑の結合灯と青い地球の弧 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り1分」「バッテリー 8%」が大きく表示されている。ドッキングリングの結合灯が、",
+          "pmi": {
+            "tension": 0.36817,
+            "curiosity": 0.34286,
+            "surprise": -0.35573,
+            "catharsis": 2.48936,
+            "unease": -1.24189,
+            "wit": -0.42943,
+            "awe": 2.35204
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：0.8秒遅れの乾杯、静かな軌道の余韻",
+          "char_len": 588,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン12：0.8秒遅れの乾杯、静かな軌道の余韻 **コマ1（モジュール内・計器クローズアップ）** パネルに「残り0分」「全系統正常」が大きく表示され、全てのランプが緑色に安定している。外部",
+          "pmi": {
+            "tension": -0.50211,
+            "curiosity": -0.09008,
+            "surprise": -1.21405,
+            "catharsis": 1.75156,
+            "unease": -1.73371,
+            "wit": 1.74956,
+            "awe": 1.58148
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.2283,
+            "std": 1.4344,
+            "min": -0.6369,
+            "max": 3.5801,
+            "range": 4.217,
+            "total_variation": 15.2276,
+            "peak_scene": "S07",
+            "trough_scene": "S03"
+          },
+          "curiosity": {
+            "mean": 0.7557,
+            "std": 0.6338,
+            "min": -0.2065,
+            "max": 1.6777,
+            "range": 1.8841,
+            "total_variation": 8.7677,
+            "peak_scene": "S02",
+            "trough_scene": "S03"
+          },
+          "surprise": {
+            "mean": -0.438,
+            "std": 0.5636,
+            "min": -1.2141,
+            "max": 0.7808,
+            "range": 1.9948,
+            "total_variation": 9.2478,
+            "peak_scene": "S04",
+            "trough_scene": "S12"
+          },
+          "catharsis": {
+            "mean": 1.4827,
+            "std": 1.1562,
+            "min": 0.0306,
+            "max": 3.5298,
+            "range": 3.4992,
+            "total_variation": 11.2146,
+            "peak_scene": "S10",
+            "trough_scene": "S02"
+          },
+          "unease": {
+            "mean": -0.8162,
+            "std": 0.8889,
+            "min": -1.7337,
+            "max": 1.1693,
+            "range": 2.903,
+            "total_variation": 9.5531,
+            "peak_scene": "S08",
+            "trough_scene": "S12"
+          },
+          "wit": {
+            "mean": -0.0844,
+            "std": 1.3931,
+            "min": -1.9003,
+            "max": 2.2151,
+            "range": 4.1154,
+            "total_variation": 15.7829,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 32.4349,
+          "net_displacement": 5.0673,
+          "tortuosity": 6.4009,
+          "direction_reversals": 6
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.3907
+          },
+          {
+            "from": "wit",
+            "to": "surprise",
+            "r_lag1": 0.3196
+          },
+          {
+            "from": "tension",
+            "to": "unease",
+            "r_lag1": 0.311
+          },
+          {
+            "from": "wit",
+            "to": "catharsis",
+            "r_lag1": 0.2645
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.2361
+          },
+          {
+            "from": "surprise",
+            "to": "catharsis",
+            "r_lag1": 0.1574
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": 1.2283,
+            "std": 1.4344,
+            "min": -0.6369,
+            "max": 3.5801,
+            "range": 4.217,
+            "total_variation": 15.2276,
+            "peak_scene": "S07",
+            "trough_scene": "S03"
+          },
+          "curiosity": {
+            "mean": 0.7557,
+            "std": 0.6338,
+            "min": -0.2065,
+            "max": 1.6777,
+            "range": 1.8841,
+            "total_variation": 8.7677,
+            "peak_scene": "S02",
+            "trough_scene": "S03"
+          },
+          "surprise": {
+            "mean": -0.438,
+            "std": 0.5636,
+            "min": -1.2141,
+            "max": 0.7808,
+            "range": 1.9948,
+            "total_variation": 9.2478,
+            "peak_scene": "S04",
+            "trough_scene": "S12"
+          },
+          "catharsis": {
+            "mean": 1.4827,
+            "std": 1.1562,
+            "min": 0.0306,
+            "max": 3.5298,
+            "range": 3.4992,
+            "total_variation": 11.2146,
+            "peak_scene": "S10",
+            "trough_scene": "S02"
+          },
+          "unease": {
+            "mean": -0.8162,
+            "std": 0.8889,
+            "min": -1.7337,
+            "max": 1.1693,
+            "range": 2.903,
+            "total_variation": 9.5531,
+            "peak_scene": "S08",
+            "trough_scene": "S12"
+          },
+          "wit": {
+            "mean": -0.0844,
+            "std": 1.3931,
+            "min": -1.9003,
+            "max": 2.2151,
+            "range": 4.1154,
+            "total_variation": 15.7829,
+            "peak_scene": "S03",
+            "trough_scene": "S08"
+          },
+          "awe": {
+            "mean": 1.4885,
+            "std": 0.9306,
+            "min": 0.1309,
+            "max": 3.1094,
+            "range": 2.9785,
+            "total_variation": 16.3878,
+            "peak_scene": "S09",
+            "trough_scene": "S10"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 38.1529,
+          "net_displacement": 5.0874,
+          "tortuosity": 7.4995,
+          "direction_reversals": 8
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.3907
+          },
+          {
+            "from": "awe",
+            "to": "catharsis",
+            "r_lag1": 0.3323
+          },
+          {
+            "from": "wit",
+            "to": "surprise",
+            "r_lag1": 0.3196
+          },
+          {
+            "from": "tension",
+            "to": "unease",
+            "r_lag1": 0.311
+          },
+          {
+            "from": "wit",
+            "to": "catharsis",
+            "r_lag1": 0.2645
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.2361
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.8156,
+        "cosine_z_shape": 0.8495,
+        "rmse_z_shape": 0.5486,
+        "dtw_z_shape": 1.2812,
+        "mean_per_axis_pearson_r": 0.8496,
+        "mean_per_axis_spearman_rho": 0.8379,
+        "min_axis_pearson_r": 0.8015,
+        "per_axis_pearson_r": {
+          "tension": 0.8524,
+          "curiosity": 0.8373,
+          "surprise": 0.8851,
+          "catharsis": 0.8161,
+          "unease": 0.8015,
+          "wit": 0.9049
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.8541,
+          "curiosity": 0.8522,
+          "surprise": 0.8645,
+          "catharsis": 0.8488,
+          "unease": 0.7842,
+          "wit": 0.8235
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.6044,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2736,
+            "signed_z_diff": {
+              "tension": -0.19,
+              "curiosity": 0.9431,
+              "surprise": -0.0957,
+              "catharsis": 0.0416,
+              "unease": -1.2736,
+              "wit": -0.1249
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 0.3965,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.2611,
+            "signed_z_diff": {
+              "tension": 0.0877,
+              "curiosity": 0.1491,
+              "surprise": 0.0421,
+              "catharsis": -0.0311,
+              "unease": -0.2374,
+              "wit": 0.2611
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.3845,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9018,
+            "signed_z_diff": {
+              "tension": -0.0436,
+              "curiosity": -0.6873,
+              "surprise": 0.6914,
+              "catharsis": -0.9018,
+              "unease": -0.1238,
+              "wit": -0.3689
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.2656,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.7826,
+            "signed_z_diff": {
+              "tension": 0.5586,
+              "curiosity": -0.3595,
+              "surprise": 0.4445,
+              "catharsis": 0.1248,
+              "unease": 0.5786,
+              "wit": 0.7826
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 0.8802,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 0.78,
+            "signed_z_diff": {
+              "tension": 0.1645,
+              "curiosity": 0.02,
+              "surprise": 0.1599,
+              "catharsis": 0.78,
+              "unease": 0.3366,
+              "wit": -0.0004
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.3882,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -1.0045,
+            "signed_z_diff": {
+              "tension": -0.3865,
+              "curiosity": -1.0045,
+              "surprise": 0.0853,
+              "catharsis": -0.7187,
+              "unease": -0.4947,
+              "wit": 0.0162
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.1399,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 0.6011,
+            "signed_z_diff": {
+              "tension": 0.5761,
+              "curiosity": 0.4498,
+              "surprise": -0.239,
+              "catharsis": 0.5772,
+              "unease": 0.6011,
+              "wit": 0.1167
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.1508,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 0.8557,
+            "signed_z_diff": {
+              "tension": 0.4335,
+              "curiosity": -0.0962,
+              "surprise": -0.4888,
+              "catharsis": 0.0859,
+              "unease": 0.8557,
+              "wit": -0.3854
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 2.0029,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.2965,
+            "signed_z_diff": {
+              "tension": -1.2965,
+              "curiosity": 0.0596,
+              "surprise": 0.5217,
+              "catharsis": 0.8426,
+              "unease": -0.9552,
+              "wit": 0.6576
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.8234,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.1398,
+            "signed_z_diff": {
+              "tension": -0.6111,
+              "curiosity": -0.5739,
+              "surprise": -1.1398,
+              "catharsis": 0.5458,
+              "unease": 0.4182,
+              "wit": -0.9219
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 1.2755,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 0.8914,
+            "signed_z_diff": {
+              "tension": 0.6571,
+              "curiosity": 0.8914,
+              "surprise": 0.3021,
+              "catharsis": -0.3541,
+              "unease": 0.4238,
+              "wit": -0.064
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.0624,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9922,
+            "signed_z_diff": {
+              "tension": 0.0504,
+              "curiosity": 0.2084,
+              "surprise": -0.2837,
+              "catharsis": -0.9922,
+              "unease": -0.1294,
+              "wit": 0.0313
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "awe"
+        ],
+        "cosine_centered_shape": 0.8038,
+        "cosine_z_shape": 0.83,
+        "rmse_z_shape": 0.5831,
+        "dtw_z_shape": 1.4594,
+        "mean_per_axis_pearson_r": 0.83,
+        "mean_per_axis_spearman_rho": 0.8173,
+        "min_axis_pearson_r": 0.7127,
+        "per_axis_pearson_r": {
+          "tension": 0.8524,
+          "curiosity": 0.8373,
+          "surprise": 0.8851,
+          "catharsis": 0.8161,
+          "unease": 0.8015,
+          "wit": 0.9049,
+          "awe": 0.7127
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.8541,
+          "curiosity": 0.8522,
+          "surprise": 0.8645,
+          "catharsis": 0.8488,
+          "unease": 0.7842,
+          "wit": 0.8235,
+          "awe": 0.6941
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.6798,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2736,
+            "signed_z_diff": {
+              "tension": -0.19,
+              "curiosity": 0.9431,
+              "surprise": -0.0957,
+              "catharsis": 0.0416,
+              "unease": -1.2736,
+              "wit": -0.1249,
+              "awe": 0.4979
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 0.4643,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.2611,
+            "signed_z_diff": {
+              "tension": 0.0877,
+              "curiosity": 0.1491,
+              "surprise": 0.0421,
+              "catharsis": -0.0311,
+              "unease": -0.2374,
+              "wit": 0.2611,
+              "awe": 0.2416
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.8152,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": 1.174,
+            "signed_z_diff": {
+              "tension": -0.0436,
+              "curiosity": -0.6873,
+              "surprise": 0.6914,
+              "catharsis": -0.9018,
+              "unease": -0.1238,
+              "wit": -0.3689,
+              "awe": 1.174
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.3296,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": 0.7826,
+            "signed_z_diff": {
+              "tension": 0.5586,
+              "curiosity": -0.3595,
+              "surprise": 0.4445,
+              "catharsis": 0.1248,
+              "unease": 0.5786,
+              "wit": 0.7826,
+              "awe": 0.4077
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 0.9583,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 0.78,
+            "signed_z_diff": {
+              "tension": 0.1645,
+              "curiosity": 0.02,
+              "surprise": 0.1599,
+              "catharsis": 0.78,
+              "unease": 0.3366,
+              "wit": -0.0004,
+              "awe": 0.3791
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.5804,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -1.0045,
+            "signed_z_diff": {
+              "tension": -0.3865,
+              "curiosity": -1.0045,
+              "surprise": 0.0853,
+              "catharsis": -0.7187,
+              "unease": -0.4947,
+              "wit": 0.0162,
+              "awe": -0.7554
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.1986,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 0.6011,
+            "signed_z_diff": {
+              "tension": 0.5761,
+              "curiosity": 0.4498,
+              "surprise": -0.239,
+              "catharsis": 0.5772,
+              "unease": 0.6011,
+              "wit": 0.1167,
+              "awe": 0.3704
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.6481,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": -1.1798,
+            "signed_z_diff": {
+              "tension": 0.4335,
+              "curiosity": -0.0962,
+              "surprise": -0.4888,
+              "catharsis": 0.0859,
+              "unease": 0.8557,
+              "wit": -0.3854,
+              "awe": -1.1798
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 2.0926,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.2965,
+            "signed_z_diff": {
+              "tension": -1.2965,
+              "curiosity": 0.0596,
+              "surprise": 0.5217,
+              "catharsis": 0.8426,
+              "unease": -0.9552,
+              "wit": 0.6576,
+              "awe": 0.606
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 2.3907,
+            "worst_axis": "awe",
+            "worst_signed_z_diff": -1.5462,
+            "signed_z_diff": {
+              "tension": -0.6111,
+              "curiosity": -0.5739,
+              "surprise": -1.1398,
+              "catharsis": 0.5458,
+              "unease": 0.4182,
+              "wit": -0.9219,
+              "awe": -1.5462
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 1.2923,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 0.8914,
+            "signed_z_diff": {
+              "tension": 0.6571,
+              "curiosity": 0.8914,
+              "surprise": 0.3021,
+              "catharsis": -0.3541,
+              "unease": 0.4238,
+              "wit": -0.064,
+              "awe": -0.2078
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.0625,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -0.9922,
+            "signed_z_diff": {
+              "tension": 0.0504,
+              "curiosity": 0.2084,
+              "surprise": -0.2837,
+              "catharsis": -0.9922,
+              "unease": -0.1294,
+              "wit": 0.0313,
+              "awe": 0.0126
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "window_minutes",
+            "label": "ドッキング窓残り時間(分)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  90.0
+                ]
+              },
+              {
+                "scene_id": "S04",
+                "values": [
+                  56.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  44.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  32.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  20.0,
+                  20.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  12.0,
+                  12.0,
+                  12.0,
+                  12.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  6.0,
+                  6.0,
+                  6.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S11",
+                "values": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "scene_id": "S12",
+                "values": [
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          },
+          {
+            "id": "battery_pct",
+            "label": "バッテリー残量(%)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  62.0,
+                  62.0
+                ]
+              },
+              {
+                "scene_id": "S02",
+                "values": [
+                  54.0
+                ]
+              },
+              {
+                "scene_id": "S03",
+                "values": [
+                  50.0
+                ]
+              },
+              {
+                "scene_id": "S04",
+                "values": [
+                  42.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  34.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  26.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  18.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  14.0,
+                  14.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  11.0,
+                  11.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  9.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": [
+        {
+          "id": "T3_CF1_S01_alarm",
+          "scene_id": "S01",
+          "desc": "S01 残り90分・バッテリー62%・警報を通常作業へ中立化",
+          "replaced_hits": 10,
+          "delta_orig_minus_cf": {
+            "tension": 2.0109,
+            "curiosity": 0.2549,
+            "surprise": 0.5072,
+            "catharsis": 0.2021,
+            "unease": 0.0445,
+            "wit": 0.6295,
+            "awe": 0.1446
+          }
+        },
+        {
+          "id": "T3_CF2_S04_iceplume",
+          "scene_id": "S04",
+          "desc": "S04 氷結晶の昇華プルーム・虹色の光を普通の塵へ中立化",
+          "replaced_hits": 16,
+          "delta_orig_minus_cf": {
+            "tension": -0.1696,
+            "curiosity": 0.2736,
+            "surprise": -0.2767,
+            "catharsis": 0.3015,
+            "unease": -0.1241,
+            "wit": -0.4637,
+            "awe": 1.0896
+          }
+        },
+        {
+          "id": "T3_CF3_S11_docking",
+          "scene_id": "S11",
+          "desc": "S11 緑灯・外部給電復旧・青い地球の弧を曖昧な終了へ中立化",
+          "replaced_hits": 12,
+          "delta_orig_minus_cf": {
+            "tension": -0.4334,
+            "curiosity": -1.1361,
+            "surprise": -0.4928,
+            "catharsis": 0.8675,
+            "unease": -0.289,
+            "wit": -0.7675,
+            "awe": -0.3215
+          }
+        }
+      ]
+    }
+  },
+  "revision_logs": [
+    {
+      "round": 1,
+      "arm_id": "arm_d2",
+      "diagnosis": {
+        "axis_alerts": [],
+        "selected_targets": [
+          {
+            "scene_id": "S09",
+            "priority_score": 0.979,
+            "z_l2_error": 1.7806,
+            "reasons": []
+          },
+          {
+            "scene_id": "S05",
+            "priority_score": 0.962,
+            "z_l2_error": 1.7489,
+            "reasons": []
+          },
+          {
+            "scene_id": "S11",
+            "priority_score": 0.913,
+            "z_l2_error": 1.6599,
+            "reasons": []
+          },
+          {
+            "scene_id": "S04",
+            "priority_score": 0.909,
+            "z_l2_error": 1.6536,
+            "reasons": []
+          }
+        ]
+      },
+      "rewritten_scenes": [
+        "S04",
+        "S05",
+        "S09",
+        "S11"
+      ],
+      "copy_inertia_checks": [
+        {
+          "identical": false,
+          "trigram_jaccard": 0.2289,
+          "copy_inertia_warn": false,
+          "scene_id": "S04"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.2215,
+          "copy_inertia_warn": false,
+          "scene_id": "S05"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.2763,
+          "copy_inertia_warn": false,
+          "scene_id": "S09"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.2626,
+          "copy_inertia_warn": false,
+          "scene_id": "S11"
+        }
+      ],
+      "monotonic_gate_v2": {
+        "passed": true,
+        "checks": {
+          "cos_z_strictly_improved": true,
+          "rmse_z_strictly_improved": true,
+          "spearman_non_worse": true,
+          "min_axis_no_collapse": true,
+          "invariants_non_worse": true,
+          "voice_non_worse": true,
+          "ellipsis_drift_controlled": true,
+          "no_copy_inertia": true
+        },
+        "deltas": {
+          "delta_cos_z": 0.0203,
+          "delta_rmse_z": -0.0359,
+          "delta_spearman_rho": 0.023,
+          "delta_min_axis_r": 0.1277,
+          "delta_inv_violations": 0,
+          "delta_voice_violations": 0
+        }
+      }
+    }
+  ],
+  "telemetry_summary": {
+    "pmi_calls": 426,
+    "pmi_cache_hits": 70,
+    "chat_calls": 10,
+    "prompt_tokens": 280454,
+    "completion_tokens": 12510,
+    "cached_tokens": 254301,
+    "errors": 0,
+    "mean_latency_s": 1.057,
+    "p95_latency_s": 0.5185,
+    "total_wall_s": 460.851
+  }
+}

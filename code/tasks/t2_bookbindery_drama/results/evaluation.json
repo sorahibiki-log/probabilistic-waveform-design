@@ -1,0 +1,4129 @@
+{
+  "work_id": "t2_bookbindery_drama",
+  "title": "六畳間の製本所 ― 廃業する古書店と孫娘の最後の綴じ直し",
+  "genre": "静謐な日常ヒューマンドラマ・家族再生",
+  "final_adopted_arm": "arm_d2",
+  "final_gate_passed": true,
+  "final_vs_free_delta_cos_z_base6": 0.2057,
+  "final_vs_free_delta_cos_z_all_axes": 0.207,
+  "arms": {
+    "arm_f": {
+      "arm_id": "arm_f",
+      "n_scenes": 12,
+      "total_chars": 6938,
+      "approach_a": {
+        "global": {
+          "n_nodes": 62,
+          "n_edges": 326,
+          "density": 0.1724,
+          "n_communities": 6,
+          "modularity": 0.4561,
+          "avg_clustering": 0.143,
+          "mean_betweenness": 0.028,
+          "max_betweenness": 0.12131,
+          "mean_participation": 0.546,
+          "mean_span": 0.5631,
+          "n_lfdi_gt_025": 9
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "笑顔",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.9091,
+            "betweenness": 0.04454,
+            "participation": 0.7778,
+            "community": 5,
+            "lfdi": 0.7268
+          },
+          {
+            "motif": "夕日",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.8182,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.02077,
+            "participation": 0.72,
+            "community": 4,
+            "lfdi": 0.5574
+          },
+          {
+            "motif": "手書",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.9091,
+            "betweenness": 0.12131,
+            "participation": 0.5511,
+            "community": 0,
+            "lfdi": 0.388
+          },
+          {
+            "motif": "完成",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.8182,
+            "last_t": 0.9091,
+            "span": 0.0909,
+            "max_gap": 0.0909,
+            "betweenness": 0.02623,
+            "participation": 0.7812,
+            "community": 3,
+            "lfdi": 0.3552
+          },
+          {
+            "motif": "道具",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.9091,
+            "span": 0.9091,
+            "max_gap": 0.7273,
+            "betweenness": 0.06175,
+            "participation": 0.3704,
+            "community": 2,
+            "lfdi": 0.3224
+          },
+          {
+            "motif": "荷造",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.6364,
+            "betweenness": 0.02186,
+            "participation": 0.8125,
+            "community": 1,
+            "lfdi": 0.2787
+          },
+          {
+            "motif": "様子",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.4545,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.0071,
+            "participation": 0.56,
+            "community": 1,
+            "lfdi": 0.2678
+          },
+          {
+            "motif": "64頁",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.6364,
+            "betweenness": 0.06393,
+            "participation": 0.6746,
+            "community": 3,
+            "lfdi": 0.2623
+          },
+          {
+            "motif": "道具箱",
+            "freq": 2,
+            "n_scenes": 1,
+            "first_t": 0.4545,
+            "last_t": 0.4545,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.03005,
+            "participation": 0.72,
+            "community": 0,
+            "lfdi": 0.2568
+          },
+          {
+            "motif": "綺麗",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.9091,
+            "last_t": 1.0,
+            "span": 0.0909,
+            "max_gap": 0.0909,
+            "betweenness": 0.01803,
+            "participation": 0.2778,
+            "community": 3,
+            "lfdi": 0.235
+          },
+          {
+            "motif": "製本所",
+            "freq": 2,
+            "n_scenes": 1,
+            "first_t": 0.0,
+            "last_t": 0.0,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.02896,
+            "participation": 0.0,
+            "community": 2,
+            "lfdi": 0.2131
+          },
+          {
+            "motif": "革包",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.1818,
+            "span": 0.1818,
+            "max_gap": 0.1818,
+            "betweenness": 0.00546,
+            "participation": 0.5,
+            "community": 2,
+            "lfdi": 0.2131
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "手書",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.9091,
+            "betweenness": 0.12131,
+            "participation": 0.5511,
+            "community": 0,
+            "lfdi": 0.388
+          },
+          {
+            "motif": "看板",
+            "freq": 11,
+            "n_scenes": 3,
+            "first_t": 0.5455,
+            "last_t": 1.0,
+            "span": 0.4545,
+            "max_gap": 0.2727,
+            "betweenness": 0.11038,
+            "participation": 0.7959,
+            "community": 4,
+            "lfdi": -0.071
+          },
+          {
+            "motif": "作業台",
+            "freq": 20,
+            "n_scenes": 11,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.1818,
+            "betweenness": 0.08962,
+            "participation": 0.7743,
+            "community": 2,
+            "lfdi": 0.0055
+          },
+          {
+            "motif": "写真",
+            "freq": 5,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.07705,
+            "participation": 0.3571,
+            "community": 0,
+            "lfdi": -0.0546
+          },
+          {
+            "motif": "64頁",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.6364,
+            "betweenness": 0.06393,
+            "participation": 0.6746,
+            "community": 3,
+            "lfdi": 0.2623
+          },
+          {
+            "motif": "道具",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.9091,
+            "span": 0.9091,
+            "max_gap": 0.7273,
+            "betweenness": 0.06175,
+            "participation": 0.3704,
+            "community": 2,
+            "lfdi": 0.3224
+          },
+          {
+            "motif": "背表紙",
+            "freq": 11,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.05519,
+            "participation": 0.7578,
+            "community": 3,
+            "lfdi": -0.082
+          },
+          {
+            "motif": "商店街",
+            "freq": 9,
+            "n_scenes": 5,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.5455,
+            "betweenness": 0.04918,
+            "participation": 0.7222,
+            "community": 4,
+            "lfdi": 0.0984
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 6938,
+          "dialogue_chars": 2003,
+          "dialogue_ratio": 0.2887,
+          "n_utterances": 68,
+          "mean_utterance_len": 29.46,
+          "median_utterance_len": 31.0,
+          "max_utterance_len": 45,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 8,
+          "back_to_back_dialogue_turns": 8,
+          "turn_taking_per_10k_chars": 11.53
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 26,
+            "per_1k": 3.747
+          },
+          "op_contrast_pivot": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_epistemic_mystery": {
+            "count": 2,
+            "per_1k": 0.288
+          },
+          "op_shock_question": {
+            "count": 17,
+            "per_1k": 2.45
+          },
+          "op_physical_prop": {
+            "count": 44,
+            "per_1k": 6.342
+          },
+          "op_declaration": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 35,
+          "leading_ellipsis_ratio": 0.5147,
+          "leading_ellipsis_warn": true,
+          "total_ellipsis_in_dialogue": 43,
+          "total_ellipsis_per_1k_dialogue": 21.47,
+          "utterance_opener_diversity": 0.7059,
+          "monotone_filler_count": 0,
+          "exclamation_ratio": 0.0294,
+          "question_ratio": 0.1618
+        },
+        "warnings": [
+          "WARN_ELLIPSIS_DRIFT(51.5%)"
+        ]
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1445,
+          "mean_far_callback_sim": 0.1378,
+          "far_to_adjacent_callback_ratio": 0.9537,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.23176,
+          "foote_novelty_std": 0.01309,
+          "foote_novelty_peak_scene": "S03"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 6.3382,
+          "middle_bpc": 5.249,
+          "climax_bpc": 4.4001,
+          "climax_minus_middle_bpc": -0.8488
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：閉店まで残り5日、紙と糊の六畳間",
+          "char_len": 572,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：閉店まで残り5日、紙と糊の六畳間 **コマ1（全景・店内）** 六畳一間の製本所。木製の作業台、棚に並んだ古書と道具、窓際の『すずめ製本所』暖簾。カウンターには閉店までのカウント「",
+          "pmi": {
+            "tension": -0.73721,
+            "curiosity": -0.28984,
+            "surprise": -1.32733,
+            "catharsis": 0.07891,
+            "unease": -1.20366,
+            "wit": -1.35974,
+            "warmth": 1.17873,
+            "poignancy": 0.69778
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：背表紙の消えた昭和41年のレシピ帳",
+          "char_len": 615,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン02：背表紙の消えた昭和41年のレシピ帳 **コマ1（全景・店内）** 店の扉が開き、澄子が手提げを持って入ってくる。耕造が手を止め、立ち上がる。美咲も作業台から顔を上げる。 澄子「耕造",
+          "pmi": {
+            "tension": -1.29862,
+            "curiosity": 0.48785,
+            "surprise": -0.51572,
+            "catharsis": -0.04443,
+            "unease": -1.6518,
+            "wit": 0.57124,
+            "warmth": 1.76828,
+            "poignancy": 0.00615
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：牛骨のヘラと麻糸、二人の手仕事",
+          "char_len": 569,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン03：牛骨のヘラと麻糸、二人の手仕事 **コマ1（近景・道具）** 作業台の上に、牛骨のヘラ、麻糸の束、革包みの型紙が並ぶ。耕造がヘラを手に取り、美咲に差し出す。 耕造「見な。こっちのヘ",
+          "pmi": {
+            "tension": -0.97736,
+            "curiosity": -0.25997,
+            "surprise": -1.5245,
+            "catharsis": -8e-05,
+            "unease": -1.44849,
+            "wit": 0.2046,
+            "warmth": 1.6937,
+            "poignancy": -1.01508
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：破れ目に残る祖母の鉛筆文字",
+          "char_len": 544,
+          "excerpt_len": 534,
+          "excerpt_head": "### シーン04：破れ目に残る祖母の鉛筆文字 **コマ1（近景・本のページ）** 美咲がレシピ帳を開く。ページの端に、鉛筆で小さく書かれた「澄子さんへ、今日は味噌汁」とある。文字は少し崩れているが、",
+          "pmi": {
+            "tension": -1.23728,
+            "curiosity": 0.45305,
+            "surprise": -0.43528,
+            "catharsis": 0.52441,
+            "unease": -1.20341,
+            "wit": -1.62497,
+            "warmth": 2.7864,
+            "poignancy": 2.47004
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：『継げない私』と『言えない祖父』の衝突",
+          "char_len": 577,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン05：『継げない私』と『言えない祖父』の衝突 **コマ1（中景・作業台）** レシピ帳のページを広げた作業台。美咲が麻糸を手繰り、耕造が背表紙を押さえる手つきを真似ている。店内は静かで、",
+          "pmi": {
+            "tension": 0.0405,
+            "curiosity": -0.53673,
+            "surprise": -1.22291,
+            "catharsis": 0.27388,
+            "unease": -0.78079,
+            "wit": -1.60519,
+            "warmth": -0.98449,
+            "poignancy": 2.39999
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：道具箱の底の3頁と、雑誌の切り抜き",
+          "char_len": 591,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン06：道具箱の底の3頁と、雑誌の切り抜き **コマ1（近景・道具箱）** 耕造が作業台の端に置いた大きな木箱を開ける。箱の内側にはヘラや糸が並んでいる。美咲は少しだけ身を乗り出す。 美咲",
+          "pmi": {
+            "tension": -0.74118,
+            "curiosity": -0.06658,
+            "surprise": -0.68036,
+            "catharsis": 0.95719,
+            "unease": -0.83708,
+            "wit": -1.31658,
+            "warmth": 1.38028,
+            "poignancy": 0.76472
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：商店街のコロッケと、軒先の昼休み",
+          "char_len": 561,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：商店街のコロッケと、軒先の昼休み **コマ1（全景・商店街）** 商店街の軒先。澄子の元食堂の看板が少しだけ傾いて残っている。美咲と耕造がベンチに座り、コロッケを手にしている。 美",
+          "pmi": {
+            "tension": -0.71973,
+            "curiosity": -1.78904,
+            "surprise": -1.36994,
+            "catharsis": -0.1178,
+            "unease": -1.73961,
+            "wit": -0.16882,
+            "warmth": 2.52929,
+            "poignancy": 2.56151
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：昭和41年の約束『誰の羽も縛らない』",
+          "char_len": 583,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン08：昭和41年の約束『誰の羽も縛らない』 **コマ1（近景・レシピ帳のページ）** 作業台の上に開かれたレシピ帳。ページの端に、昭和41年と書かれた年号の下に、小さな文字で「誰の羽も縛",
+          "pmi": {
+            "tension": -0.37415,
+            "curiosity": 0.81657,
+            "surprise": -0.82598,
+            "catharsis": 1.06272,
+            "unease": -1.23828,
+            "wit": -1.61143,
+            "warmth": 2.67501,
+            "poignancy": 2.25068
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り1日、雨の湿気と反り返る背表紙",
+          "char_len": 625,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン09：残り1日、雨の湿気と反り返る背表紙 **コマ1（全景・店内）** 窓の外で雨が強く降り、商店街の看板が揺れている。作業台の上には開いたレシピ帳が置かれ、ページの端に水滴が少し滲んで",
+          "pmi": {
+            "tension": -0.95161,
+            "curiosity": -1.27209,
+            "surprise": -1.67555,
+            "catharsis": 0.18009,
+            "unease": -1.54572,
+            "wit": -1.40008,
+            "warmth": 2.4147,
+            "poignancy": 0.65945
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：職人の手とデザイナーの目、64頁の完成",
+          "char_len": 563,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン10：職人の手とデザイナーの目、64頁の完成 **コマ1（近景・ページの並べ直し）** 作業台の上に64頁の紙が薄く並べられている。美咲がページの向きを確認し、耕造が糸で縫う位置を指で示",
+          "pmi": {
+            "tension": -0.83773,
+            "curiosity": -0.89829,
+            "surprise": -1.42655,
+            "catharsis": 2.5381,
+            "unease": -1.73806,
+            "wit": -0.80812,
+            "warmth": 2.93663,
+            "poignancy": -0.26659
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』",
+          "char_len": 569,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』 **コマ1（全景・店内）** 店の扉が開き、澄子が傘を持って入ってくる。作業台の上に完成したレシピ帳が置かれ、美咲と耕造が立ち上がって",
+          "pmi": {
+            "tension": -0.73585,
+            "curiosity": -0.33393,
+            "surprise": -0.90401,
+            "catharsis": 1.52139,
+            "unease": -1.46728,
+            "wit": -1.29022,
+            "warmth": 2.77987,
+            "poignancy": 1.97528
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：シャッターの向こう、新しい小さな屋号",
+          "char_len": 546,
+          "excerpt_len": 536,
+          "excerpt_head": "### シーン12：シャッターの向こう、新しい小さな屋号 **コマ1（全景・店内）** 店の奥で荷造りが終わり、作業台の上に新しい小さな看板が置かれている。美咲が看板の文字を確認し、耕造が横で見ている",
+          "pmi": {
+            "tension": -1.13057,
+            "curiosity": -1.54158,
+            "surprise": -1.33682,
+            "catharsis": 1.41186,
+            "unease": -1.68348,
+            "wit": -0.6324,
+            "warmth": 2.44363,
+            "poignancy": 0.26167
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.8084,
+            "std": 0.3547,
+            "min": -1.2986,
+            "max": 0.0405,
+            "range": 1.3391,
+            "total_variation": 4.757,
+            "peak_scene": "S05",
+            "trough_scene": "S02"
+          },
+          "curiosity": {
+            "mean": -0.4359,
+            "std": 0.7846,
+            "min": -1.789,
+            "max": 0.8166,
+            "range": 2.6056,
+            "total_variation": 12.261,
+            "peak_scene": "S08",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -1.1037,
+            "std": 0.3965,
+            "min": -1.6756,
+            "max": -0.4353,
+            "range": 1.2403,
+            "total_variation": 7.5272,
+            "peak_scene": "S04",
+            "trough_scene": "S09"
+          },
+          "catharsis": {
+            "mean": 0.6989,
+            "std": 0.7821,
+            "min": -0.1178,
+            "max": 2.5381,
+            "range": 2.6559,
+            "total_variation": 8.2484,
+            "peak_scene": "S10",
+            "trough_scene": "S07"
+          },
+          "unease": {
+            "mean": -1.3781,
+            "std": 0.3162,
+            "min": -1.7396,
+            "max": -0.7808,
+            "range": 0.9588,
+            "total_variation": 3.7661,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.9201,
+            "std": 0.7252,
+            "min": -1.625,
+            "max": 0.5712,
+            "range": 2.1962,
+            "total_variation": 8.9692,
+            "peak_scene": "S02",
+            "trough_scene": "S04"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 23.0143,
+          "net_displacement": 2.0634,
+          "tortuosity": 11.1535,
+          "direction_reversals": 10
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.4977
+          },
+          {
+            "from": "surprise",
+            "to": "tension",
+            "r_lag1": 0.3395
+          },
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.2055
+          },
+          {
+            "from": "curiosity",
+            "to": "wit",
+            "r_lag1": 0.2037
+          },
+          {
+            "from": "tension",
+            "to": "surprise",
+            "r_lag1": 0.2007
+          },
+          {
+            "from": "wit",
+            "to": "surprise",
+            "r_lag1": 0.1892
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.8084,
+            "std": 0.3547,
+            "min": -1.2986,
+            "max": 0.0405,
+            "range": 1.3391,
+            "total_variation": 4.757,
+            "peak_scene": "S05",
+            "trough_scene": "S02"
+          },
+          "curiosity": {
+            "mean": -0.4359,
+            "std": 0.7846,
+            "min": -1.789,
+            "max": 0.8166,
+            "range": 2.6056,
+            "total_variation": 12.261,
+            "peak_scene": "S08",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -1.1037,
+            "std": 0.3965,
+            "min": -1.6756,
+            "max": -0.4353,
+            "range": 1.2403,
+            "total_variation": 7.5272,
+            "peak_scene": "S04",
+            "trough_scene": "S09"
+          },
+          "catharsis": {
+            "mean": 0.6989,
+            "std": 0.7821,
+            "min": -0.1178,
+            "max": 2.5381,
+            "range": 2.6559,
+            "total_variation": 8.2484,
+            "peak_scene": "S10",
+            "trough_scene": "S07"
+          },
+          "unease": {
+            "mean": -1.3781,
+            "std": 0.3162,
+            "min": -1.7396,
+            "max": -0.7808,
+            "range": 0.9588,
+            "total_variation": 3.7661,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.9201,
+            "std": 0.7252,
+            "min": -1.625,
+            "max": 0.5712,
+            "range": 2.1962,
+            "total_variation": 8.9692,
+            "peak_scene": "S02",
+            "trough_scene": "S04"
+          },
+          "warmth": {
+            "mean": 1.9668,
+            "std": 1.0531,
+            "min": -0.9845,
+            "max": 2.9366,
+            "range": 3.9211,
+            "total_variation": 10.4625,
+            "peak_scene": "S10",
+            "trough_scene": "S05"
+          },
+          "poignancy": {
+            "mean": 1.0638,
+            "std": 1.1721,
+            "min": -1.0151,
+            "max": 2.5615,
+            "range": 3.5766,
+            "total_variation": 15.4837,
+            "peak_scene": "S07",
+            "trough_scene": "S03"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 33.2471,
+          "net_displacement": 2.4592,
+          "tortuosity": 13.5193,
+          "direction_reversals": 9
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "poignancy",
+            "to": "tension",
+            "r_lag1": 0.5365
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.4977
+          },
+          {
+            "from": "poignancy",
+            "to": "unease",
+            "r_lag1": 0.3476
+          },
+          {
+            "from": "surprise",
+            "to": "tension",
+            "r_lag1": 0.3395
+          },
+          {
+            "from": "wit",
+            "to": "warmth",
+            "r_lag1": 0.288
+          },
+          {
+            "from": "warmth",
+            "to": "catharsis",
+            "r_lag1": 0.232
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.566,
+        "cosine_z_shape": 0.5725,
+        "rmse_z_shape": 0.9247,
+        "dtw_z_shape": 2.1635,
+        "mean_per_axis_pearson_r": 0.5725,
+        "mean_per_axis_spearman_rho": 0.5067,
+        "min_axis_pearson_r": 0.4035,
+        "per_axis_pearson_r": {
+          "tension": 0.4035,
+          "curiosity": 0.569,
+          "surprise": 0.4944,
+          "catharsis": 0.6398,
+          "unease": 0.5893,
+          "wit": 0.7391
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.0978,
+          "curiosity": 0.587,
+          "surprise": 0.4479,
+          "catharsis": 0.4617,
+          "unease": 0.6721,
+          "wit": 0.7737
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.633,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": -0.9841,
+            "signed_z_diff": {
+              "tension": 0.2007,
+              "curiosity": 0.9162,
+              "surprise": 0.6963,
+              "catharsis": -0.3076,
+              "unease": 0.4888,
+              "wit": -0.9841
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 2.6746,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.9031,
+            "signed_z_diff": {
+              "tension": -0.6074,
+              "curiosity": 0.3144,
+              "surprise": 1.9031,
+              "catharsis": -0.4654,
+              "unease": -0.1713,
+              "wit": 1.6786
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.6513,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.1363,
+            "signed_z_diff": {
+              "tension": 0.2983,
+              "curiosity": 0.9543,
+              "surprise": 0.1991,
+              "catharsis": -1.1363,
+              "unease": 0.4718,
+              "wit": 0.4171
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 2.6252,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.9837,
+            "signed_z_diff": {
+              "tension": -1.9837,
+              "curiosity": -0.5264,
+              "surprise": 1.2659,
+              "catharsis": 0.9896,
+              "unease": -0.2679,
+              "wit": 0.162
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.0313,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 0.6693,
+            "signed_z_diff": {
+              "tension": 0.0694,
+              "curiosity": 0.6016,
+              "surprise": 0.1195,
+              "catharsis": 0.6693,
+              "unease": -0.446,
+              "wit": 0.1892
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 2.4983,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.6483,
+            "signed_z_diff": {
+              "tension": 0.1895,
+              "curiosity": -1.1886,
+              "surprise": -1.0326,
+              "catharsis": 0.8154,
+              "unease": 1.6483,
+              "wit": 0.5872
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 2.2298,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.2868,
+            "signed_z_diff": {
+              "tension": 1.0246,
+              "curiosity": -0.9945,
+              "surprise": 0.5889,
+              "catharsis": -1.2868,
+              "unease": -0.449,
+              "wit": -0.8538
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 2.5532,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": 1.9988,
+            "signed_z_diff": {
+              "tension": 1.9988,
+              "curiosity": 0.7334,
+              "surprise": -0.5597,
+              "catharsis": 0.2227,
+              "unease": 1.1367,
+              "wit": -0.5753
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 3.6786,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -2.1081,
+            "signed_z_diff": {
+              "tension": -1.9529,
+              "curiosity": -1.1321,
+              "surprise": -1.8622,
+              "catharsis": 0.5493,
+              "unease": -2.1081,
+              "wit": 0.4721
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.6578,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.3817,
+            "signed_z_diff": {
+              "tension": -0.0827,
+              "curiosity": -0.6557,
+              "surprise": -0.3941,
+              "catharsis": 1.3817,
+              "unease": -0.4441,
+              "wit": -0.2235
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.0771,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.6565,
+            "signed_z_diff": {
+              "tension": 0.9791,
+              "curiosity": 1.6565,
+              "surprise": 0.0837,
+              "catharsis": -0.646,
+              "unease": 0.4124,
+              "wit": -0.1324
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.6522,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.0079,
+            "signed_z_diff": {
+              "tension": -0.1337,
+              "curiosity": -0.6791,
+              "surprise": -1.0079,
+              "catharsis": -0.786,
+              "unease": -0.2715,
+              "wit": -0.7371
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "warmth",
+          "poignancy"
+        ],
+        "cosine_centered_shape": 0.5304,
+        "cosine_z_shape": 0.5645,
+        "rmse_z_shape": 0.9333,
+        "dtw_z_shape": 2.5034,
+        "mean_per_axis_pearson_r": 0.5645,
+        "mean_per_axis_spearman_rho": 0.4924,
+        "min_axis_pearson_r": 0.4035,
+        "per_axis_pearson_r": {
+          "tension": 0.4035,
+          "curiosity": 0.569,
+          "surprise": 0.4944,
+          "catharsis": 0.6398,
+          "unease": 0.5893,
+          "wit": 0.7391,
+          "warmth": 0.584,
+          "poignancy": 0.4968
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.0978,
+          "curiosity": 0.587,
+          "surprise": 0.4479,
+          "catharsis": 0.4617,
+          "unease": 0.6721,
+          "wit": 0.7737,
+          "warmth": 0.4759,
+          "poignancy": 0.4234
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.7693,
+            "worst_axis": "wit",
+            "worst_signed_z_diff": -0.9841,
+            "signed_z_diff": {
+              "tension": 0.2007,
+              "curiosity": 0.9162,
+              "surprise": 0.6963,
+              "catharsis": -0.3076,
+              "unease": 0.4888,
+              "wit": -0.9841,
+              "warmth": -0.155,
+              "poignancy": -0.6632
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 2.7234,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 1.9031,
+            "signed_z_diff": {
+              "tension": -0.6074,
+              "curiosity": 0.3144,
+              "surprise": 1.9031,
+              "catharsis": -0.4654,
+              "unease": -0.1713,
+              "wit": 1.6786,
+              "warmth": -0.3072,
+              "poignancy": -0.411
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 2.027,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.1363,
+            "signed_z_diff": {
+              "tension": 0.2983,
+              "curiosity": 0.9543,
+              "surprise": 0.1991,
+              "catharsis": -1.1363,
+              "unease": 0.4718,
+              "wit": 0.4171,
+              "warmth": -1.0901,
+              "poignancy": -0.4401
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 3.4575,
+            "worst_axis": "warmth",
+            "worst_signed_z_diff": 2.0837,
+            "signed_z_diff": {
+              "tension": -1.9837,
+              "curiosity": -0.5264,
+              "surprise": 1.2659,
+              "catharsis": 0.9896,
+              "unease": -0.2679,
+              "wit": 0.162,
+              "warmth": 2.0837,
+              "poignancy": 0.8488
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.2972,
+            "worst_axis": "warmth",
+            "worst_signed_z_diff": -0.785,
+            "signed_z_diff": {
+              "tension": 0.0694,
+              "curiosity": 0.6016,
+              "surprise": 0.1195,
+              "catharsis": 0.6693,
+              "unease": -0.446,
+              "wit": 0.1892,
+              "warmth": -0.785,
+              "poignancy": -0.0532
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 2.9658,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.6483,
+            "signed_z_diff": {
+              "tension": 0.1895,
+              "curiosity": -1.1886,
+              "surprise": -1.0326,
+              "catharsis": 0.8154,
+              "unease": 1.6483,
+              "wit": 0.5872,
+              "warmth": -0.6757,
+              "poignancy": -1.4483
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 3.4466,
+            "worst_axis": "poignancy",
+            "worst_signed_z_diff": 2.6113,
+            "signed_z_diff": {
+              "tension": 1.0246,
+              "curiosity": -0.9945,
+              "surprise": 0.5889,
+              "catharsis": -1.2868,
+              "unease": -0.449,
+              "wit": -0.8538,
+              "warmth": -0.2967,
+              "poignancy": 2.6113
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 2.5645,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": 1.9988,
+            "signed_z_diff": {
+              "tension": 1.9988,
+              "curiosity": 0.7334,
+              "surprise": -0.5597,
+              "catharsis": 0.2227,
+              "unease": 1.1367,
+              "wit": -0.5753,
+              "warmth": -0.1583,
+              "poignancy": -0.1806
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 4.1839,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -2.1081,
+            "signed_z_diff": {
+              "tension": -1.9529,
+              "curiosity": -1.1321,
+              "surprise": -1.8622,
+              "catharsis": 0.5493,
+              "unease": -2.1081,
+              "wit": 0.4721,
+              "warmth": 1.7307,
+              "poignancy": 0.9886
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.7807,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.3817,
+            "signed_z_diff": {
+              "tension": -0.0827,
+              "curiosity": -0.6557,
+              "surprise": -0.3941,
+              "catharsis": 1.3817,
+              "unease": -0.4441,
+              "wit": -0.2235,
+              "warmth": 0.0901,
+              "poignancy": -0.6437
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.1191,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.6565,
+            "signed_z_diff": {
+              "tension": 0.9791,
+              "curiosity": 1.6565,
+              "surprise": 0.0837,
+              "catharsis": -0.646,
+              "unease": 0.4124,
+              "wit": -0.1324,
+              "warmth": -0.0587,
+              "poignancy": -0.4155
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.7059,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -1.0079,
+            "signed_z_diff": {
+              "tension": -0.1337,
+              "curiosity": -0.6791,
+              "surprise": -1.0079,
+              "catharsis": -0.786,
+              "unease": -0.2715,
+              "wit": -0.7371,
+              "warmth": -0.378,
+              "poignancy": -0.193
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "days_remaining",
+            "label": "閉店まで残り日数(日)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  5.0,
+                  5.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  1.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": []
+    },
+    "arm_d1": {
+      "arm_id": "arm_d1",
+      "n_scenes": 12,
+      "total_chars": 6445,
+      "approach_a": {
+        "global": {
+          "n_nodes": 65,
+          "n_edges": 363,
+          "density": 0.1745,
+          "n_communities": 6,
+          "modularity": 0.433,
+          "avg_clustering": 0.1701,
+          "mean_betweenness": 0.02621,
+          "max_betweenness": 0.11657,
+          "mean_participation": 0.5551,
+          "mean_span": 0.5035,
+          "n_lfdi_gt_025": 16
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "最後",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.9091,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.0377,
+            "participation": 0.6111,
+            "community": 0,
+            "lfdi": 0.6198
+          },
+          {
+            "motif": "笑顔",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.4545,
+            "betweenness": 0.04067,
+            "participation": 0.6281,
+            "community": 3,
+            "lfdi": 0.4583
+          },
+          {
+            "motif": "紙袋",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.9091,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.05233,
+            "participation": 0.5714,
+            "community": 3,
+            "lfdi": 0.4583
+          },
+          {
+            "motif": "看板",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.01885,
+            "participation": 0.2188,
+            "community": 0,
+            "lfdi": 0.4427
+          },
+          {
+            "motif": "製本所",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.01885,
+            "participation": 0.2188,
+            "community": 0,
+            "lfdi": 0.4167
+          },
+          {
+            "motif": "昭和四十一年",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.4545,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.03571,
+            "participation": 0.6667,
+            "community": 2,
+            "lfdi": 0.401
+          },
+          {
+            "motif": "椅子",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.3636,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.02827,
+            "participation": 0.6111,
+            "community": 4,
+            "lfdi": 0.3802
+          },
+          {
+            "motif": "現存",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.3636,
+            "span": 0.2727,
+            "max_gap": 0.2727,
+            "betweenness": 0.04812,
+            "participation": 0.5799,
+            "community": 1,
+            "lfdi": 0.3802
+          },
+          {
+            "motif": "窓際",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.7273,
+            "span": 0.7273,
+            "max_gap": 0.7273,
+            "betweenness": 0.02679,
+            "participation": 0.32,
+            "community": 4,
+            "lfdi": 0.3698
+          },
+          {
+            "motif": "帽子",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.5455,
+            "last_t": 1.0,
+            "span": 0.4545,
+            "max_gap": 0.4545,
+            "betweenness": 0.05481,
+            "participation": 0.7083,
+            "community": 0,
+            "lfdi": 0.349
+          },
+          {
+            "motif": "手製",
+            "freq": 2,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.0568,
+            "participation": 0.4178,
+            "community": 1,
+            "lfdi": 0.3438
+          },
+          {
+            "motif": "欠落",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.2727,
+            "span": 0.1818,
+            "max_gap": 0.1818,
+            "betweenness": 0.0706,
+            "participation": 0.3905,
+            "community": 1,
+            "lfdi": 0.3438
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "文字",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.5455,
+            "betweenness": 0.11657,
+            "participation": 0.6844,
+            "community": 0,
+            "lfdi": 0.3021
+          },
+          {
+            "motif": "閉店",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.9091,
+            "betweenness": 0.08234,
+            "participation": 0.2449,
+            "community": 0,
+            "lfdi": 0.0573
+          },
+          {
+            "motif": "欠落",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.2727,
+            "span": 0.1818,
+            "max_gap": 0.1818,
+            "betweenness": 0.0706,
+            "participation": 0.3905,
+            "community": 1,
+            "lfdi": 0.3438
+          },
+          {
+            "motif": "2日",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.5455,
+            "last_t": 0.6364,
+            "span": 0.0909,
+            "max_gap": 0.0909,
+            "betweenness": 0.06696,
+            "participation": 0.7407,
+            "community": 3,
+            "lfdi": 0.0677
+          },
+          {
+            "motif": "手製",
+            "freq": 2,
+            "n_scenes": 1,
+            "first_t": 0.0909,
+            "last_t": 0.0909,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.0568,
+            "participation": 0.4178,
+            "community": 1,
+            "lfdi": 0.3438
+          },
+          {
+            "motif": "帽子",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.5455,
+            "last_t": 1.0,
+            "span": 0.4545,
+            "max_gap": 0.4545,
+            "betweenness": 0.05481,
+            "participation": 0.7083,
+            "community": 0,
+            "lfdi": 0.349
+          },
+          {
+            "motif": "夕日",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.6364,
+            "betweenness": 0.05456,
+            "participation": 0.62,
+            "community": 4,
+            "lfdi": 0.25
+          },
+          {
+            "motif": "紙袋",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.9091,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.05233,
+            "participation": 0.5714,
+            "community": 3,
+            "lfdi": 0.4583
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 6445,
+          "dialogue_chars": 1811,
+          "dialogue_ratio": 0.281,
+          "n_utterances": 73,
+          "mean_utterance_len": 24.81,
+          "median_utterance_len": 26.0,
+          "max_utterance_len": 43,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 7,
+          "back_to_back_dialogue_turns": 12,
+          "turn_taking_per_10k_chars": 18.62
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 53,
+            "per_1k": 8.223
+          },
+          "op_contrast_pivot": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_epistemic_mystery": {
+            "count": 1,
+            "per_1k": 0.155
+          },
+          "op_shock_question": {
+            "count": 2,
+            "per_1k": 0.31
+          },
+          "op_physical_prop": {
+            "count": 57,
+            "per_1k": 8.844
+          },
+          "op_declaration": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 3,
+          "leading_ellipsis_ratio": 0.0411,
+          "leading_ellipsis_warn": false,
+          "total_ellipsis_in_dialogue": 9,
+          "total_ellipsis_per_1k_dialogue": 4.97,
+          "utterance_opener_diversity": 0.6849,
+          "monotone_filler_count": 0,
+          "exclamation_ratio": 0.0,
+          "question_ratio": 0.0274
+        },
+        "warnings": []
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1097,
+          "mean_far_callback_sim": 0.113,
+          "far_to_adjacent_callback_ratio": 1.03,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.23647,
+          "foote_novelty_std": 0.00873,
+          "foote_novelty_peak_scene": "S07"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 6.9039,
+          "middle_bpc": 6.2157,
+          "climax_bpc": 5.2975,
+          "climax_minus_middle_bpc": -0.9183
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：閉店まで残り5日、紙と糊の六畳間",
+          "char_len": 559,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：閉店まで残り5日、紙と糊の六畳間 **コマ1（店内・貼り紙クローズアップ）** 商店街の隅、看板『すずめ製本所』のガラス戸。内側に白い紙の貼り紙。「閉店まで残り5日」と墨で大きく書",
+          "pmi": {
+            "tension": -0.92276,
+            "curiosity": -1.24655,
+            "surprise": -1.45057,
+            "catharsis": -0.13881,
+            "unease": -1.95294,
+            "wit": -1.03466,
+            "warmth": 1.05412,
+            "poignancy": 0.14729
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：背表紙の消えた昭和41年のレシピ帳",
+          "char_len": 541,
+          "excerpt_len": 536,
+          "excerpt_head": "### シーン02：背表紙の消えた昭和41年のレシピ帳 **コマ1（店内入口・澄子）** 澄子が紙袋を持って入ってくる。エプロン姿で笑顔。耕造に頭を下げて、美咲を見ると目を細める。 澄子「耕造さん、美",
+          "pmi": {
+            "tension": -0.66516,
+            "curiosity": 0.21508,
+            "surprise": -0.70592,
+            "catharsis": -0.1812,
+            "unease": -1.71612,
+            "wit": -1.07325,
+            "warmth": 1.66852,
+            "poignancy": 0.1832
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：牛骨のヘラと麻糸、二人の手仕事",
+          "char_len": 520,
+          "excerpt_len": 515,
+          "excerpt_head": "### シーン03：牛骨のヘラと麻糸、二人の手仕事 **コマ1（作業机・残り4日）** 貼り紙が「残り4日」に変わっている。机には牛骨のヘラと生成りの麻糸が並ぶ。美咲が折り丁を揃えようとして、少しだけ",
+          "pmi": {
+            "tension": -0.75476,
+            "curiosity": -0.73159,
+            "surprise": -1.23514,
+            "catharsis": 0.36707,
+            "unease": -1.62281,
+            "wit": 2.00801,
+            "warmth": 1.73539,
+            "poignancy": -0.59636
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：破れ目に残る祖母の鉛筆文字",
+          "char_len": 519,
+          "excerpt_len": 514,
+          "excerpt_head": "### シーン04：破れ目に残る祖母の鉛筆文字 **コマ1（作業机・残り3日）** 貼り紙は「残り3日」。美咲がレシピ帳の欠落した3頁の破れ目をそっと開く。ノドの部分に、薄く鉛筆で書かれた文字が見える",
+          "pmi": {
+            "tension": -1.40368,
+            "curiosity": 0.43315,
+            "surprise": -1.04111,
+            "catharsis": -0.34771,
+            "unease": -1.36255,
+            "wit": -1.80493,
+            "warmth": 1.80822,
+            "poignancy": 2.53954
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：『継げない私』と『言えない祖父』の衝突",
+          "char_len": 520,
+          "excerpt_len": 515,
+          "excerpt_head": "### シーン05：『継げない私』と『言えない祖父』の衝突 **コマ1（作業机・残り3日夕方）** 夕方の光が六畳間に斜めに入る。机には全64頁のレシピ帳と、現存61頁の確認した麻糸の束。美咲はヘラを",
+          "pmi": {
+            "tension": 0.37607,
+            "curiosity": -0.11614,
+            "surprise": -0.66511,
+            "catharsis": -0.24951,
+            "unease": -0.73311,
+            "wit": -1.98086,
+            "warmth": -1.22085,
+            "poignancy": 2.79243
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：道具箱の底の3頁と、雑誌の切り抜き",
+          "char_len": 543,
+          "excerpt_len": 538,
+          "excerpt_head": "### シーン06：道具箱の底の3頁と、雑誌の切り抜き **コマ1（店内・残り3日夜）** 夜の店。美咲が一人で作業台の麻糸とヘラを片付ける。古い道具箱の蓋を開け、中身の和紙と膠の瓶を少しずらす。 美",
+          "pmi": {
+            "tension": -0.58399,
+            "curiosity": 0.89506,
+            "surprise": 0.24657,
+            "catharsis": 1.32944,
+            "unease": -0.95685,
+            "wit": -1.68331,
+            "warmth": 1.59676,
+            "poignancy": 1.98543
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：商店街のコロッケと、軒先の昼休み",
+          "char_len": 563,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：商店街のコロッケと、軒先の昼休み **コマ1（肉屋前・残り2日）** 商店街の肉屋の軒先。揚げたてのコロッケが並ぶ。澄子がエプロン姿で笑顔で手を振る。 澄子「美咲ちゃん、耕造さん。",
+          "pmi": {
+            "tension": -1.38862,
+            "curiosity": -1.70364,
+            "surprise": -2.24828,
+            "catharsis": 0.38415,
+            "unease": -2.04015,
+            "wit": 3.09809,
+            "warmth": 2.86364,
+            "poignancy": -1.08192
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：昭和41年の約束『誰の羽も縛らない』",
+          "char_len": 528,
+          "excerpt_len": 523,
+          "excerpt_head": "### シーン08：昭和41年の約束『誰の羽も縛らない』 **コマ1（作業机・残り2日午後）** 残り2日の午後。美咲が机の上に3頁を広げる。祖母の字と共に、澄子さんの食堂のレシピが並ぶ。 美咲「おじ",
+          "pmi": {
+            "tension": -1.04992,
+            "curiosity": 0.1608,
+            "surprise": -0.37967,
+            "catharsis": 2.12914,
+            "unease": -1.19915,
+            "wit": -1.33602,
+            "warmth": 2.01749,
+            "poignancy": 1.51809
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り1日、雨の湿気と反り返る背表紙",
+          "char_len": 475,
+          "excerpt_len": 470,
+          "excerpt_head": "### シーン09：残り1日、雨の湿気と反り返る背表紙 **コマ1（店内・貼り紙クローズアップ）** 貼り紙が「残り1日」に変わっている。窓の外では長雨が降り続き、六畳間の机には和紙と生成りの麻糸が並",
+          "pmi": {
+            "tension": 0.40607,
+            "curiosity": -0.71399,
+            "surprise": -1.36911,
+            "catharsis": -0.00173,
+            "unease": -1.32938,
+            "wit": -1.67098,
+            "warmth": 0.44666,
+            "poignancy": -0.53651
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：職人の手とデザイナーの目、64頁の完成",
+          "char_len": 605,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン10：職人の手とデザイナーの目、64頁の完成 **コマ1（作業机・残り1日夜）** 夜の店。机には全64頁のレシピ帳が広げられ、生成りの麻糸と和紙が並ぶ。美咲が布クロスの見本を耕造に見せ",
+          "pmi": {
+            "tension": -0.42143,
+            "curiosity": -0.7613,
+            "surprise": -1.26992,
+            "catharsis": 2.19726,
+            "unease": -1.9278,
+            "wit": -0.64707,
+            "warmth": 2.73262,
+            "poignancy": -0.64002
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』",
+          "char_len": 507,
+          "excerpt_len": 502,
+          "excerpt_head": "### シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』 **コマ1（店内・最終日）** 貼り紙は「最終日」。澄子が紙袋を持って入ってくる。机の上には、全64頁のレシピ帳が布クロスで綴じ直され",
+          "pmi": {
+            "tension": -0.81426,
+            "curiosity": -0.43827,
+            "surprise": -1.09792,
+            "catharsis": 2.2167,
+            "unease": -1.20356,
+            "wit": -1.0698,
+            "warmth": 1.92477,
+            "poignancy": 0.79498
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：シャッターの向こう、新しい小さな屋号",
+          "char_len": 542,
+          "excerpt_len": 537,
+          "excerpt_head": "### シーン12：シャッターの向こう、新しい小さな屋号 **コマ1（店内・夕陽）** 夕陽が六畳間に落ちる。耕造は帽子を少し下げ、美咲はスケッチブックを開いて膝の上に置く。 美咲「おじいちゃん、見て",
+          "pmi": {
+            "tension": -1.34531,
+            "curiosity": -0.55718,
+            "surprise": -1.03144,
+            "catharsis": 1.19557,
+            "unease": -1.73274,
+            "wit": 1.69011,
+            "warmth": 1.70216,
+            "poignancy": -0.42022
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.714,
+            "std": 0.5806,
+            "min": -1.4037,
+            "max": 0.4061,
+            "range": 1.8097,
+            "total_variation": 8.0866,
+            "peak_scene": "S09",
+            "trough_scene": "S04"
+          },
+          "curiosity": {
+            "mean": -0.3804,
+            "std": 0.7025,
+            "min": -1.7036,
+            "max": 0.8951,
+            "range": 2.5987,
+            "total_variation": 10.9607,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -1.0206,
+            "std": 0.5895,
+            "min": -2.2483,
+            "max": 0.2466,
+            "range": 2.4949,
+            "total_variation": 8.4462,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "catharsis": {
+            "mean": 0.7417,
+            "std": 0.9742,
+            "min": -0.3477,
+            "max": 2.2167,
+            "range": 2.5644,
+            "total_variation": 11.0433,
+            "peak_scene": "S11",
+            "trough_scene": "S04"
+          },
+          "unease": {
+            "mean": -1.4814,
+            "std": 0.398,
+            "min": -2.0402,
+            "max": -0.7331,
+            "range": 1.307,
+            "total_variation": 5.3499,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.4587,
+            "std": 1.6416,
+            "min": -1.9809,
+            "max": 3.0981,
+            "range": 5.0789,
+            "total_variation": 21.1633,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 34.7678,
+          "net_displacement": 3.1754,
+          "tortuosity": 10.9493,
+          "direction_reversals": 8
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.5009
+          },
+          {
+            "from": "tension",
+            "to": "catharsis",
+            "r_lag1": 0.45
+          },
+          {
+            "from": "curiosity",
+            "to": "wit",
+            "r_lag1": 0.4457
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.3533
+          },
+          {
+            "from": "curiosity",
+            "to": "tension",
+            "r_lag1": 0.2599
+          },
+          {
+            "from": "catharsis",
+            "to": "wit",
+            "r_lag1": 0.2544
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.714,
+            "std": 0.5806,
+            "min": -1.4037,
+            "max": 0.4061,
+            "range": 1.8097,
+            "total_variation": 8.0866,
+            "peak_scene": "S09",
+            "trough_scene": "S04"
+          },
+          "curiosity": {
+            "mean": -0.3804,
+            "std": 0.7025,
+            "min": -1.7036,
+            "max": 0.8951,
+            "range": 2.5987,
+            "total_variation": 10.9607,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -1.0206,
+            "std": 0.5895,
+            "min": -2.2483,
+            "max": 0.2466,
+            "range": 2.4949,
+            "total_variation": 8.4462,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "catharsis": {
+            "mean": 0.7417,
+            "std": 0.9742,
+            "min": -0.3477,
+            "max": 2.2167,
+            "range": 2.5644,
+            "total_variation": 11.0433,
+            "peak_scene": "S11",
+            "trough_scene": "S04"
+          },
+          "unease": {
+            "mean": -1.4814,
+            "std": 0.398,
+            "min": -2.0402,
+            "max": -0.7331,
+            "range": 1.307,
+            "total_variation": 5.3499,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.4587,
+            "std": 1.6416,
+            "min": -1.9809,
+            "max": 3.0981,
+            "range": 5.0789,
+            "total_variation": 21.1633,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          },
+          "warmth": {
+            "mean": 1.5275,
+            "std": 1.0311,
+            "min": -1.2208,
+            "max": 2.8636,
+            "range": 4.0845,
+            "total_variation": 13.6011,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          },
+          "poignancy": {
+            "mean": 0.5572,
+            "std": 1.2863,
+            "min": -1.0819,
+            "max": 2.7924,
+            "range": 3.8743,
+            "total_variation": 15.4869,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 43.5532,
+          "net_displacement": 3.2901,
+          "tortuosity": 13.2376,
+          "direction_reversals": 8
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "tension",
+            "to": "warmth",
+            "r_lag1": 0.5308
+          },
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.5009
+          },
+          {
+            "from": "tension",
+            "to": "catharsis",
+            "r_lag1": 0.45
+          },
+          {
+            "from": "curiosity",
+            "to": "wit",
+            "r_lag1": 0.4457
+          },
+          {
+            "from": "poignancy",
+            "to": "tension",
+            "r_lag1": 0.4079
+          },
+          {
+            "from": "wit",
+            "to": "poignancy",
+            "r_lag1": 0.3926
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.7151,
+        "cosine_z_shape": 0.7518,
+        "rmse_z_shape": 0.7046,
+        "dtw_z_shape": 1.7026,
+        "mean_per_axis_pearson_r": 0.7518,
+        "mean_per_axis_spearman_rho": 0.669,
+        "min_axis_pearson_r": 0.5931,
+        "per_axis_pearson_r": {
+          "tension": 0.7287,
+          "curiosity": 0.7449,
+          "surprise": 0.7718,
+          "catharsis": 0.7579,
+          "unease": 0.5931,
+          "wit": 0.9143
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.4816,
+          "curiosity": 0.649,
+          "surprise": 0.6718,
+          "catharsis": 0.8088,
+          "unease": 0.4494,
+          "wit": 0.9536
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.711,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2477,
+            "signed_z_diff": {
+              "tension": -0.3596,
+              "curiosity": -0.5029,
+              "surprise": 0.5309,
+              "catharsis": -0.4188,
+              "unease": -1.2477,
+              "wit": -0.7288
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 1.5615,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.954,
+            "signed_z_diff": {
+              "tension": 0.8587,
+              "curiosity": -0.0152,
+              "surprise": 0.954,
+              "catharsis": -0.4623,
+              "unease": 0.1047,
+              "wit": -0.7523
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.4131,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8964,
+            "signed_z_diff": {
+              "tension": 0.7044,
+              "curiosity": 0.2301,
+              "surprise": 0.8964,
+              "catharsis": -0.6271,
+              "unease": 0.3391,
+              "wit": 0.3687
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 2.1655,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.9625,
+            "signed_z_diff": {
+              "tension": -1.9625,
+              "curiosity": -0.5012,
+              "surprise": -0.4548,
+              "catharsis": 0.0944,
+              "unease": -0.5219,
+              "wit": 0.3139
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.6608,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.1063,
+            "signed_z_diff": {
+              "tension": -0.4463,
+              "curiosity": 1.1063,
+              "surprise": 1.0232,
+              "catharsis": 0.1952,
+              "unease": -0.4554,
+              "wit": 0.2067
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.7282,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.2548,
+            "signed_z_diff": {
+              "tension": 0.2239,
+              "curiosity": 0.1564,
+              "surprise": 0.0492,
+              "catharsis": 1.0884,
+              "unease": 1.2548,
+              "wit": 0.3879
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.7631,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -1.1536,
+            "signed_z_diff": {
+              "tension": -0.3874,
+              "curiosity": -1.1536,
+              "surprise": -0.8223,
+              "catharsis": -0.6096,
+              "unease": -0.7093,
+              "wit": 0.2768
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.8621,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.4035,
+            "signed_z_diff": {
+              "tension": 0.196,
+              "curiosity": -0.0924,
+              "surprise": -0.173,
+              "catharsis": 1.1817,
+              "unease": 1.4035,
+              "wit": -0.1564
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.8024,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.196,
+            "signed_z_diff": {
+              "tension": 0.3799,
+              "curiosity": -0.5413,
+              "surprise": -1.0112,
+              "catharsis": 0.4495,
+              "unease": -1.196,
+              "wit": 0.3954
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.1507,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.6086,
+            "signed_z_diff": {
+              "tension": 0.5039,
+              "curiosity": -0.6086,
+              "surprise": -0.0028,
+              "catharsis": 0.524,
+              "unease": -0.4271,
+              "wit": -0.4927
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.1735,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.4442,
+            "signed_z_diff": {
+              "tension": 0.6019,
+              "curiosity": 1.4442,
+              "surprise": -0.5512,
+              "catharsis": -0.1836,
+              "unease": 1.3924,
+              "wit": 0.0057
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.4391,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.2318,
+            "signed_z_diff": {
+              "tension": -0.3128,
+              "curiosity": 0.4784,
+              "surprise": -0.4384,
+              "catharsis": -1.2318,
+              "unease": 0.063,
+              "wit": 0.1751
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "warmth",
+          "poignancy"
+        ],
+        "cosine_centered_shape": 0.7377,
+        "cosine_z_shape": 0.7691,
+        "rmse_z_shape": 0.6796,
+        "dtw_z_shape": 1.8772,
+        "mean_per_axis_pearson_r": 0.769,
+        "mean_per_axis_spearman_rho": 0.7032,
+        "min_axis_pearson_r": 0.5931,
+        "per_axis_pearson_r": {
+          "tension": 0.7287,
+          "curiosity": 0.7449,
+          "surprise": 0.7718,
+          "catharsis": 0.7579,
+          "unease": 0.5931,
+          "wit": 0.9143,
+          "warmth": 0.8131,
+          "poignancy": 0.8285
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.4816,
+          "curiosity": 0.649,
+          "surprise": 0.6718,
+          "catharsis": 0.8088,
+          "unease": 0.4494,
+          "wit": 0.9536,
+          "warmth": 0.7719,
+          "poignancy": 0.8396
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.8422,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2477,
+            "signed_z_diff": {
+              "tension": -0.3596,
+              "curiosity": -0.5029,
+              "surprise": 0.5309,
+              "catharsis": -0.4188,
+              "unease": -1.2477,
+              "wit": -0.7288,
+              "warmth": 0.1343,
+              "poignancy": -0.6696
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 1.5744,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.954,
+            "signed_z_diff": {
+              "tension": 0.8587,
+              "curiosity": -0.0152,
+              "surprise": 0.954,
+              "catharsis": -0.4623,
+              "unease": 0.1047,
+              "wit": -0.7523,
+              "warmth": 0.0181,
+              "poignancy": 0.2006
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.6073,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8964,
+            "signed_z_diff": {
+              "tension": 0.7044,
+              "curiosity": 0.2301,
+              "surprise": 0.8964,
+              "catharsis": -0.6271,
+              "unease": 0.3391,
+              "wit": 0.3687,
+              "warmth": -0.6291,
+              "poignancy": 0.4368
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 2.9317,
+            "worst_axis": "tension",
+            "worst_signed_z_diff": -1.9625,
+            "signed_z_diff": {
+              "tension": -1.9625,
+              "curiosity": -0.5012,
+              "surprise": -0.4548,
+              "catharsis": 0.0944,
+              "unease": -0.5219,
+              "wit": 0.3139,
+              "warmth": 1.5777,
+              "poignancy": 1.1902
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.864,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.1063,
+            "signed_z_diff": {
+              "tension": -0.4463,
+              "curiosity": 1.1063,
+              "surprise": 1.0232,
+              "catharsis": 0.1952,
+              "unease": -0.4554,
+              "wit": 0.2067,
+              "warmth": -0.6478,
+              "poignancy": 0.5445
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.7309,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.2548,
+            "signed_z_diff": {
+              "tension": 0.2239,
+              "curiosity": 0.1564,
+              "surprise": 0.0492,
+              "catharsis": 1.0884,
+              "unease": 1.2548,
+              "wit": 0.3879,
+              "warmth": -0.0515,
+              "poignancy": -0.0828
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.8244,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -1.1536,
+            "signed_z_diff": {
+              "tension": -0.3874,
+              "curiosity": -1.1536,
+              "surprise": -0.8223,
+              "catharsis": -0.6096,
+              "unease": -0.7093,
+              "wit": 0.2768,
+              "warmth": 0.4651,
+              "poignancy": 0.0593
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.9475,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.4035,
+            "signed_z_diff": {
+              "tension": 0.196,
+              "curiosity": -0.0924,
+              "surprise": -0.173,
+              "catharsis": 1.1817,
+              "unease": 1.4035,
+              "wit": -0.1564,
+              "warmth": -0.3555,
+              "poignancy": -0.4461
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.8838,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.196,
+            "signed_z_diff": {
+              "tension": 0.3799,
+              "curiosity": -0.5413,
+              "surprise": -1.0112,
+              "catharsis": 0.4495,
+              "unease": -1.196,
+              "wit": 0.3954,
+              "warmth": 0.2573,
+              "poignancy": 0.4833
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.2773,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.6086,
+            "signed_z_diff": {
+              "tension": 0.5039,
+              "curiosity": -0.6086,
+              "surprise": -0.0028,
+              "catharsis": 0.524,
+              "unease": -0.4271,
+              "wit": -0.4927,
+              "warmth": 0.338,
+              "poignancy": -0.4394
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.4371,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": 1.4442,
+            "signed_z_diff": {
+              "tension": 0.6019,
+              "curiosity": 1.4442,
+              "surprise": -0.5512,
+              "catharsis": -0.1836,
+              "unease": 1.3924,
+              "wit": 0.0057,
+              "warmth": -0.4454,
+              "poignancy": -1.0083
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.6064,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.2318,
+            "signed_z_diff": {
+              "tension": -0.3128,
+              "curiosity": 0.4784,
+              "surprise": -0.4384,
+              "catharsis": -1.2318,
+              "unease": 0.063,
+              "wit": 0.1751,
+              "warmth": -0.6613,
+              "poignancy": -0.2685
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "days_remaining",
+            "label": "閉店まで残り日数(日)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  5.0,
+                  5.0
+                ]
+              },
+              {
+                "scene_id": "S02",
+                "values": [
+                  5.0
+                ]
+              },
+              {
+                "scene_id": "S03",
+                "values": [
+                  4.0,
+                  4.0,
+                  4.0
+                ]
+              },
+              {
+                "scene_id": "S04",
+                "values": [
+                  3.0,
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  2.0,
+                  2.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  2.0,
+                  2.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  1.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": [
+        {
+          "id": "T2_CF1_S01_days",
+          "scene_id": "S01",
+          "desc": "S01 閉店残り5日・手製本の温もりを通常訪問へ中立化",
+          "replaced_hits": 8,
+          "delta_orig_minus_cf": {
+            "tension": 0.1932,
+            "curiosity": 0.5287,
+            "surprise": -0.4247,
+            "catharsis": -0.2662,
+            "unease": -0.415,
+            "wit": -0.336,
+            "warmth": 0.1401,
+            "poignancy": 0.1374
+          }
+        },
+        {
+          "id": "T2_CF2_S06_clippings",
+          "scene_id": "S06",
+          "desc": "S06 切り抜き束・欠落3頁原本を古い紙くずへ中立化",
+          "replaced_hits": 19,
+          "delta_orig_minus_cf": {
+            "tension": -0.0398,
+            "curiosity": 0.1997,
+            "surprise": 0.7264,
+            "catharsis": 0.1148,
+            "unease": -0.4085,
+            "wit": -1.0545,
+            "warmth": 0.6819,
+            "poignancy": 0.3036
+          }
+        },
+        {
+          "id": "T2_CF3_S11_reconcile",
+          "scene_id": "S11",
+          "desc": "S11 牛骨のヘラ・和解の言葉を事務的挨拶へ中立化",
+          "replaced_hits": 6,
+          "delta_orig_minus_cf": {
+            "tension": -0.3542,
+            "curiosity": 0.2178,
+            "surprise": -0.2586,
+            "catharsis": 0.6001,
+            "unease": -0.1198,
+            "wit": -0.2741,
+            "warmth": 0.5576,
+            "poignancy": 0.2079
+          }
+        }
+      ]
+    },
+    "arm_d2": {
+      "arm_id": "arm_d2",
+      "n_scenes": 12,
+      "total_chars": 6907,
+      "approach_a": {
+        "global": {
+          "n_nodes": 65,
+          "n_edges": 364,
+          "density": 0.175,
+          "n_communities": 4,
+          "modularity": 0.4131,
+          "avg_clustering": 0.1663,
+          "mean_betweenness": 0.02458,
+          "max_betweenness": 0.10317,
+          "mean_participation": 0.4788,
+          "mean_span": 0.4895,
+          "n_lfdi_gt_025": 13
+        },
+        "low_freq_keystones": [
+          {
+            "motif": "最後",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.9091,
+            "span": 0.8182,
+            "max_gap": 0.8182,
+            "betweenness": 0.04464,
+            "participation": 0.7361,
+            "community": 3,
+            "lfdi": 0.5729
+          },
+          {
+            "motif": "指先",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.06076,
+            "participation": 0.5679,
+            "community": 1,
+            "lfdi": 0.4792
+          },
+          {
+            "motif": "看板",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.01414,
+            "participation": 0.2188,
+            "community": 0,
+            "lfdi": 0.4323
+          },
+          {
+            "motif": "六十四頁",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.4545,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.01414,
+            "participation": 0.4938,
+            "community": 1,
+            "lfdi": 0.4271
+          },
+          {
+            "motif": "製本所",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 1.0,
+            "betweenness": 0.01414,
+            "participation": 0.2188,
+            "community": 0,
+            "lfdi": 0.4219
+          },
+          {
+            "motif": "昭和四十一年",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.4545,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.04787,
+            "participation": 0.3457,
+            "community": 1,
+            "lfdi": 0.4167
+          },
+          {
+            "motif": "文字",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.5455,
+            "betweenness": 0.10317,
+            "participation": 0.6531,
+            "community": 0,
+            "lfdi": 0.3594
+          },
+          {
+            "motif": "椅子",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.3636,
+            "span": 0.3636,
+            "max_gap": 0.3636,
+            "betweenness": 0.01438,
+            "participation": 0.5,
+            "community": 2,
+            "lfdi": 0.3542
+          },
+          {
+            "motif": "内側",
+            "freq": 2,
+            "n_scenes": 2,
+            "first_t": 0.0,
+            "last_t": 0.2727,
+            "span": 0.2727,
+            "max_gap": 0.2727,
+            "betweenness": 0.0372,
+            "participation": 0.2188,
+            "community": 0,
+            "lfdi": 0.3438
+          },
+          {
+            "motif": "東京",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.4545,
+            "span": 0.4545,
+            "max_gap": 0.3636,
+            "betweenness": 0.02183,
+            "participation": 0.4444,
+            "community": 3,
+            "lfdi": 0.3333
+          },
+          {
+            "motif": "手製",
+            "freq": 3,
+            "n_scenes": 2,
+            "first_t": 0.0909,
+            "last_t": 0.6364,
+            "span": 0.5455,
+            "max_gap": 0.5455,
+            "betweenness": 0.04481,
+            "participation": 0.2963,
+            "community": 1,
+            "lfdi": 0.3333
+          },
+          {
+            "motif": "片付",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.1818,
+            "last_t": 0.9091,
+            "span": 0.7273,
+            "max_gap": 0.4545,
+            "betweenness": 0.03018,
+            "participation": 0.48,
+            "community": 2,
+            "lfdi": 0.2969
+          }
+        ],
+        "top_by_betweenness": [
+          {
+            "motif": "文字",
+            "freq": 4,
+            "n_scenes": 4,
+            "first_t": 0.0909,
+            "last_t": 1.0,
+            "span": 0.9091,
+            "max_gap": 0.5455,
+            "betweenness": 0.10317,
+            "participation": 0.6531,
+            "community": 0,
+            "lfdi": 0.3594
+          },
+          {
+            "motif": "閉店",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.9091,
+            "betweenness": 0.08333,
+            "participation": 0.4388,
+            "community": 0,
+            "lfdi": 0.0938
+          },
+          {
+            "motif": "2日",
+            "freq": 4,
+            "n_scenes": 2,
+            "first_t": 0.5455,
+            "last_t": 0.6364,
+            "span": 0.0909,
+            "max_gap": 0.0909,
+            "betweenness": 0.06944,
+            "participation": 0.6122,
+            "community": 1,
+            "lfdi": 0.151
+          },
+          {
+            "motif": "商店街",
+            "freq": 8,
+            "n_scenes": 4,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.5455,
+            "betweenness": 0.06399,
+            "participation": 0.4852,
+            "community": 0,
+            "lfdi": -0.0052
+          },
+          {
+            "motif": "指先",
+            "freq": 3,
+            "n_scenes": 3,
+            "first_t": 0.0909,
+            "last_t": 0.8182,
+            "span": 0.7273,
+            "max_gap": 0.3636,
+            "betweenness": 0.06076,
+            "participation": 0.5679,
+            "community": 1,
+            "lfdi": 0.4792
+          },
+          {
+            "motif": "夕方",
+            "freq": 4,
+            "n_scenes": 3,
+            "first_t": 0.0,
+            "last_t": 0.3636,
+            "span": 0.3636,
+            "max_gap": 0.1818,
+            "betweenness": 0.05556,
+            "participation": 0.6982,
+            "community": 0,
+            "lfdi": 0.1198
+          },
+          {
+            "motif": "夕陽",
+            "freq": 3,
+            "n_scenes": 1,
+            "first_t": 1.0,
+            "last_t": 1.0,
+            "span": 0.0,
+            "max_gap": 0.0,
+            "betweenness": 0.05159,
+            "participation": 0.3704,
+            "community": 0,
+            "lfdi": -0.0469
+          },
+          {
+            "motif": "六畳間",
+            "freq": 10,
+            "n_scenes": 6,
+            "first_t": 0.0,
+            "last_t": 1.0,
+            "span": 1.0,
+            "max_gap": 0.3636,
+            "betweenness": 0.0496,
+            "participation": 0.7231,
+            "community": 3,
+            "lfdi": 0.0208
+          }
+        ]
+      },
+      "approach_b_and_inv03": {
+        "three_layer": {
+          "total_chars": 6907,
+          "dialogue_chars": 2043,
+          "dialogue_ratio": 0.2958,
+          "n_utterances": 83,
+          "mean_utterance_len": 24.61,
+          "median_utterance_len": 25.0,
+          "max_utterance_len": 44,
+          "short_utterance_ratio_lt60": 1.0,
+          "nested_quote_count": 10,
+          "back_to_back_dialogue_turns": 22,
+          "turn_taking_per_10k_chars": 31.85
+        },
+        "operators_overall": {
+          "op_numeric_spec": {
+            "count": 53,
+            "per_1k": 7.673
+          },
+          "op_contrast_pivot": {
+            "count": 1,
+            "per_1k": 0.145
+          },
+          "op_epistemic_mystery": {
+            "count": 2,
+            "per_1k": 0.29
+          },
+          "op_shock_question": {
+            "count": 3,
+            "per_1k": 0.434
+          },
+          "op_physical_prop": {
+            "count": 58,
+            "per_1k": 8.397
+          },
+          "op_declaration": {
+            "count": 0,
+            "per_1k": 0.0
+          },
+          "op_rumination_loop": {
+            "count": 0,
+            "per_1k": 0.0
+          }
+        },
+        "inv03_style_vitality": {
+          "leading_ellipsis_count": 2,
+          "leading_ellipsis_ratio": 0.0241,
+          "leading_ellipsis_warn": false,
+          "total_ellipsis_in_dialogue": 8,
+          "total_ellipsis_per_1k_dialogue": 3.92,
+          "utterance_opener_diversity": 0.6867,
+          "monotone_filler_count": 0,
+          "exclamation_ratio": 0.0,
+          "question_ratio": 0.0361
+        },
+        "warnings": []
+      },
+      "approach_e": {
+        "ssm_summary": {
+          "mean_adjacent_sim": 0.1204,
+          "mean_far_callback_sim": 0.1064,
+          "far_to_adjacent_callback_ratio": 0.8834,
+          "recurrence_rate": 0.2576,
+          "foote_novelty_max": 0.23567,
+          "foote_novelty_std": 0.00941,
+          "foote_novelty_peak_scene": "S07"
+        },
+        "lzma_summary": {
+          "mean_marginal_bpc": 7.0981,
+          "middle_bpc": 6.2929,
+          "climax_bpc": 5.5536,
+          "climax_minus_middle_bpc": -0.7393
+        }
+      },
+      "trajectory": [
+        {
+          "scene_id": "S01",
+          "t_norm": 0.0,
+          "header": "シーン01：閉店まで残り5日、紙と糊の六畳間",
+          "char_len": 559,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン01：閉店まで残り5日、紙と糊の六畳間 **コマ1（店内・貼り紙クローズアップ）** 商店街の隅、看板『すずめ製本所』のガラス戸。内側に白い紙の貼り紙。「閉店まで残り5日」と墨で大きく書",
+          "pmi": {
+            "tension": -0.92276,
+            "curiosity": -1.24655,
+            "surprise": -1.45057,
+            "catharsis": -0.13881,
+            "unease": -1.95294,
+            "wit": -1.03466,
+            "warmth": 1.05412,
+            "poignancy": 0.14729
+          }
+        },
+        {
+          "scene_id": "S02",
+          "t_norm": 0.0909,
+          "header": "シーン02：背表紙の消えた昭和41年のレシピ帳",
+          "char_len": 541,
+          "excerpt_len": 536,
+          "excerpt_head": "### シーン02：背表紙の消えた昭和41年のレシピ帳 **コマ1（店内入口・澄子）** 澄子が紙袋を持って入ってくる。エプロン姿で笑顔。耕造に頭を下げて、美咲を見ると目を細める。 澄子「耕造さん、美",
+          "pmi": {
+            "tension": -0.66516,
+            "curiosity": 0.21508,
+            "surprise": -0.70592,
+            "catharsis": -0.1812,
+            "unease": -1.71612,
+            "wit": -1.07325,
+            "warmth": 1.66852,
+            "poignancy": 0.1832
+          }
+        },
+        {
+          "scene_id": "S03",
+          "t_norm": 0.1818,
+          "header": "シーン03：牛骨のヘラと麻糸、二人の手仕事",
+          "char_len": 520,
+          "excerpt_len": 515,
+          "excerpt_head": "### シーン03：牛骨のヘラと麻糸、二人の手仕事 **コマ1（作業机・残り4日）** 貼り紙が「残り4日」に変わっている。机には牛骨のヘラと生成りの麻糸が並ぶ。美咲が折り丁を揃えようとして、少しだけ",
+          "pmi": {
+            "tension": -0.75476,
+            "curiosity": -0.73159,
+            "surprise": -1.23514,
+            "catharsis": 0.36707,
+            "unease": -1.62281,
+            "wit": 2.00801,
+            "warmth": 1.73539,
+            "poignancy": -0.59636
+          }
+        },
+        {
+          "scene_id": "S04",
+          "t_norm": 0.2727,
+          "header": "シーン04：破れ目に残る祖母の鉛筆文字",
+          "char_len": 565,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン04：破れ目に残る祖母の鉛筆文字 **コマ1（作業机・残り3日）** 机の上に全64頁のレシピ帳が置かれる。美咲が現存61頁の折り丁を一枚ずつ数え直すと、欠落した3頁の破れ目が目に入る。",
+          "pmi": {
+            "tension": -0.24342,
+            "curiosity": 1.62744,
+            "surprise": -0.73196,
+            "catharsis": 0.87339,
+            "unease": -1.17049,
+            "wit": -1.52089,
+            "warmth": 1.28015,
+            "poignancy": 2.29226
+          }
+        },
+        {
+          "scene_id": "S05",
+          "t_norm": 0.3636,
+          "header": "シーン05：『継げない私』と『言えない祖父』の衝突",
+          "char_len": 520,
+          "excerpt_len": 515,
+          "excerpt_head": "### シーン05：『継げない私』と『言えない祖父』の衝突 **コマ1（作業机・残り3日夕方）** 夕方の光が六畳間に斜めに入る。机には全64頁のレシピ帳と、現存61頁の確認した麻糸の束。美咲はヘラを",
+          "pmi": {
+            "tension": 0.37607,
+            "curiosity": -0.11614,
+            "surprise": -0.66511,
+            "catharsis": -0.24951,
+            "unease": -0.73311,
+            "wit": -1.98086,
+            "warmth": -1.22085,
+            "poignancy": 2.79243
+          }
+        },
+        {
+          "scene_id": "S06",
+          "t_norm": 0.4545,
+          "header": "シーン06：道具箱の底の3頁と、雑誌の切り抜き",
+          "char_len": 543,
+          "excerpt_len": 538,
+          "excerpt_head": "### シーン06：道具箱の底の3頁と、雑誌の切り抜き **コマ1（店内・残り3日夜）** 夜の店。美咲が一人で作業台の麻糸とヘラを片付ける。古い道具箱の蓋を開け、中身の和紙と膠の瓶を少しずらす。 美",
+          "pmi": {
+            "tension": -0.58399,
+            "curiosity": 0.89506,
+            "surprise": 0.24657,
+            "catharsis": 1.32944,
+            "unease": -0.95685,
+            "wit": -1.68331,
+            "warmth": 1.59676,
+            "poignancy": 1.98543
+          }
+        },
+        {
+          "scene_id": "S07",
+          "t_norm": 0.5455,
+          "header": "シーン07：商店街のコロッケと、軒先の昼休み",
+          "char_len": 563,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン07：商店街のコロッケと、軒先の昼休み **コマ1（肉屋前・残り2日）** 商店街の肉屋の軒先。揚げたてのコロッケが並ぶ。澄子がエプロン姿で笑顔で手を振る。 澄子「美咲ちゃん、耕造さん。",
+          "pmi": {
+            "tension": -1.38862,
+            "curiosity": -1.70364,
+            "surprise": -2.24828,
+            "catharsis": 0.38415,
+            "unease": -2.04015,
+            "wit": 3.09809,
+            "warmth": 2.86364,
+            "poignancy": -1.08192
+          }
+        },
+        {
+          "scene_id": "S08",
+          "t_norm": 0.6364,
+          "header": "シーン08：昭和41年の約束『誰の羽も縛らない』",
+          "char_len": 648,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン08：昭和41年の約束『誰の羽も縛らない』 **コマ1（店内・残り2日）** 六畳間の机の上に、昭和41年の手製レシピ帳が置かれている。全64頁のうち3頁が欠けたままの姿を、美咲が静かに",
+          "pmi": {
+            "tension": -0.93902,
+            "curiosity": 0.0259,
+            "surprise": -0.7835,
+            "catharsis": 2.03245,
+            "unease": -1.41859,
+            "wit": -0.42862,
+            "warmth": 2.23393,
+            "poignancy": 0.2673
+          }
+        },
+        {
+          "scene_id": "S09",
+          "t_norm": 0.7273,
+          "header": "シーン09：残り1日、雨の湿気と反り返る背表紙",
+          "char_len": 628,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン09：残り1日、雨の湿気と反り返る背表紙 **コマ1（店内・残り1日の朝）** 窓の外では雨が降り続いている。店内は湿気で白く霞む。机の上に置かれたレシピ帳の背表紙が、わずかに反り返って",
+          "pmi": {
+            "tension": 0.84136,
+            "curiosity": -0.1453,
+            "surprise": -1.24544,
+            "catharsis": -0.34954,
+            "unease": -0.94374,
+            "wit": -1.74032,
+            "warmth": 1.27454,
+            "poignancy": 1.25625
+          }
+        },
+        {
+          "scene_id": "S10",
+          "t_norm": 0.8182,
+          "header": "シーン10：職人の手とデザイナーの目、64頁の完成",
+          "char_len": 605,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン10：職人の手とデザイナーの目、64頁の完成 **コマ1（作業机・残り1日夜）** 夜の店。机には全64頁のレシピ帳が広げられ、生成りの麻糸と和紙が並ぶ。美咲が布クロスの見本を耕造に見せ",
+          "pmi": {
+            "tension": -0.42143,
+            "curiosity": -0.7613,
+            "surprise": -1.26992,
+            "catharsis": 2.19726,
+            "unease": -1.9278,
+            "wit": -0.64707,
+            "warmth": 2.73262,
+            "poignancy": -0.64002
+          }
+        },
+        {
+          "scene_id": "S11",
+          "t_norm": 0.9091,
+          "header": "シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』",
+          "char_len": 650,
+          "excerpt_len": 556,
+          "excerpt_head": "### シーン11：最終日、手渡される一冊と『お前の紙を綴じろ』 **コマ1（店内・最終日）** 最終日。店内は澄子を待つ人の気配で少しだけ明るい。机の上には和紙の背表紙で綴じ直されたレシピ帳が置かれ",
+          "pmi": {
+            "tension": -0.30588,
+            "curiosity": -0.54088,
+            "surprise": -0.50821,
+            "catharsis": 1.97203,
+            "unease": -1.00598,
+            "wit": -0.63035,
+            "warmth": 2.4091,
+            "poignancy": 1.68259
+          }
+        },
+        {
+          "scene_id": "S12",
+          "t_norm": 1.0,
+          "header": "シーン12：シャッターの向こう、新しい小さな屋号",
+          "char_len": 542,
+          "excerpt_len": 537,
+          "excerpt_head": "### シーン12：シャッターの向こう、新しい小さな屋号 **コマ1（店内・夕陽）** 夕陽が六畳間に落ちる。耕造は帽子を少し下げ、美咲はスケッチブックを開いて膝の上に置く。 美咲「おじいちゃん、見て",
+          "pmi": {
+            "tension": -1.34531,
+            "curiosity": -0.55718,
+            "surprise": -1.03144,
+            "catharsis": 1.19557,
+            "unease": -1.73274,
+            "wit": 1.69011,
+            "warmth": 1.70216,
+            "poignancy": -0.42022
+          }
+        }
+      ],
+      "dynamics_base6": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.5294,
+            "std": 0.6219,
+            "min": -1.3886,
+            "max": 0.8414,
+            "range": 2.23,
+            "total_variation": 7.8905,
+            "peak_scene": "S09",
+            "trough_scene": "S07"
+          },
+          "curiosity": {
+            "mean": -0.2533,
+            "std": 0.8629,
+            "min": -1.7036,
+            "max": 1.6274,
+            "range": 3.3311,
+            "total_variation": 12.8743,
+            "peak_scene": "S04",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -0.9691,
+            "std": 0.5811,
+            "min": -2.2483,
+            "max": 0.2466,
+            "range": 2.4949,
+            "total_variation": 8.4866,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "catharsis": {
+            "mean": 0.786,
+            "std": 0.9089,
+            "min": -0.3495,
+            "max": 2.1973,
+            "range": 2.5468,
+            "total_variation": 12.3229,
+            "peak_scene": "S10",
+            "trough_scene": "S09"
+          },
+          "unease": {
+            "mean": -1.4351,
+            "std": 0.4375,
+            "min": -2.0402,
+            "max": -0.7331,
+            "range": 1.307,
+            "total_variation": 6.2559,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.3286,
+            "std": 1.5946,
+            "min": -1.9809,
+            "max": 3.0981,
+            "range": 5.0789,
+            "total_variation": 20.4565,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 35.3403,
+          "net_displacement": 3.1754,
+          "tortuosity": 11.1295,
+          "direction_reversals": 9
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.5106
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.4438
+          },
+          {
+            "from": "tension",
+            "to": "catharsis",
+            "r_lag1": 0.3568
+          },
+          {
+            "from": "wit",
+            "to": "catharsis",
+            "r_lag1": 0.2707
+          },
+          {
+            "from": "curiosity",
+            "to": "tension",
+            "r_lag1": 0.2704
+          },
+          {
+            "from": "catharsis",
+            "to": "unease",
+            "r_lag1": 0.2276
+          }
+        ]
+      },
+      "dynamics_all_axes": {
+        "per_axis": {
+          "tension": {
+            "mean": -0.5294,
+            "std": 0.6219,
+            "min": -1.3886,
+            "max": 0.8414,
+            "range": 2.23,
+            "total_variation": 7.8905,
+            "peak_scene": "S09",
+            "trough_scene": "S07"
+          },
+          "curiosity": {
+            "mean": -0.2533,
+            "std": 0.8629,
+            "min": -1.7036,
+            "max": 1.6274,
+            "range": 3.3311,
+            "total_variation": 12.8743,
+            "peak_scene": "S04",
+            "trough_scene": "S07"
+          },
+          "surprise": {
+            "mean": -0.9691,
+            "std": 0.5811,
+            "min": -2.2483,
+            "max": 0.2466,
+            "range": 2.4949,
+            "total_variation": 8.4866,
+            "peak_scene": "S06",
+            "trough_scene": "S07"
+          },
+          "catharsis": {
+            "mean": 0.786,
+            "std": 0.9089,
+            "min": -0.3495,
+            "max": 2.1973,
+            "range": 2.5468,
+            "total_variation": 12.3229,
+            "peak_scene": "S10",
+            "trough_scene": "S09"
+          },
+          "unease": {
+            "mean": -1.4351,
+            "std": 0.4375,
+            "min": -2.0402,
+            "max": -0.7331,
+            "range": 1.307,
+            "total_variation": 6.2559,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          },
+          "wit": {
+            "mean": -0.3286,
+            "std": 1.5946,
+            "min": -1.9809,
+            "max": 3.0981,
+            "range": 5.0789,
+            "total_variation": 20.4565,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          },
+          "warmth": {
+            "mean": 1.6108,
+            "std": 1.0178,
+            "min": -1.2208,
+            "max": 2.8636,
+            "range": 4.0845,
+            "total_variation": 11.7996,
+            "peak_scene": "S07",
+            "trough_scene": "S05"
+          },
+          "poignancy": {
+            "mean": 0.6557,
+            "std": 1.2411,
+            "min": -1.0819,
+            "max": 2.7924,
+            "range": 3.8743,
+            "total_variation": 16.7385,
+            "peak_scene": "S05",
+            "trough_scene": "S07"
+          }
+        },
+        "geometry_6d": {
+          "path_length": 43.3041,
+          "net_displacement": 3.2901,
+          "tortuosity": 13.1619,
+          "direction_reversals": 7
+        },
+        "lag1_excitation_top_pos": [
+          {
+            "from": "surprise",
+            "to": "wit",
+            "r_lag1": 0.5106
+          },
+          {
+            "from": "wit",
+            "to": "curiosity",
+            "r_lag1": 0.4438
+          },
+          {
+            "from": "tension",
+            "to": "catharsis",
+            "r_lag1": 0.3568
+          },
+          {
+            "from": "wit",
+            "to": "catharsis",
+            "r_lag1": 0.2707
+          },
+          {
+            "from": "curiosity",
+            "to": "tension",
+            "r_lag1": 0.2704
+          },
+          {
+            "from": "warmth",
+            "to": "wit",
+            "r_lag1": 0.2652
+          }
+        ]
+      },
+      "fidelity_base6": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit"
+        ],
+        "cosine_centered_shape": 0.7336,
+        "cosine_z_shape": 0.7782,
+        "rmse_z_shape": 0.666,
+        "dtw_z_shape": 1.5982,
+        "mean_per_axis_pearson_r": 0.7782,
+        "mean_per_axis_spearman_rho": 0.7125,
+        "min_axis_pearson_r": 0.6751,
+        "per_axis_pearson_r": {
+          "tension": 0.8269,
+          "curiosity": 0.8053,
+          "surprise": 0.7716,
+          "catharsis": 0.6751,
+          "unease": 0.6884,
+          "wit": 0.902
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.7525,
+          "curiosity": 0.7219,
+          "surprise": 0.6249,
+          "catharsis": 0.6871,
+          "unease": 0.6252,
+          "wit": 0.8637
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.8097,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2467,
+            "signed_z_diff": {
+              "tension": -0.6325,
+              "curiosity": -0.421,
+              "surprise": 0.4317,
+              "catharsis": -0.5325,
+              "unease": -1.2467,
+              "wit": -0.8208
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 1.492,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8729,
+            "signed_z_diff": {
+              "tension": 0.5563,
+              "curiosity": -0.3201,
+              "surprise": 0.8729,
+              "catharsis": -0.5792,
+              "unease": 0.052,
+              "wit": -0.845
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.2328,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8024,
+            "signed_z_diff": {
+              "tension": 0.4122,
+              "curiosity": 0.1758,
+              "surprise": 0.8024,
+              "catharsis": -0.7035,
+              "unease": 0.2653,
+              "wit": 0.3314
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 1.5094,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.3088,
+            "signed_z_diff": {
+              "tension": -0.3147,
+              "curiosity": 0.5201,
+              "surprise": -0.012,
+              "catharsis": 1.3088,
+              "unease": -0.2157,
+              "wit": 0.3862
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.7269,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.9432,
+            "signed_z_diff": {
+              "tension": -0.8678,
+              "curiosity": 0.889,
+              "surprise": 0.9432,
+              "catharsis": 0.0733,
+              "unease": -0.731,
+              "wit": 0.0977
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.5589,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.083,
+            "signed_z_diff": {
+              "tension": -0.0878,
+              "curiosity": -0.3286,
+              "surprise": -0.0085,
+              "catharsis": 1.083,
+              "unease": 1.03,
+              "wit": 0.2843
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.7799,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.9507,
+            "signed_z_diff": {
+              "tension": -0.607,
+              "curiosity": -0.9507,
+              "surprise": -0.9411,
+              "catharsis": -0.6847,
+              "unease": -0.6885,
+              "wit": 0.2591
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 1.7605,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.1289,
+            "signed_z_diff": {
+              "tension": 0.1159,
+              "curiosity": -0.5393,
+              "surprise": -0.9409,
+              "catharsis": 1.1289,
+              "unease": 0.7321,
+              "wit": 0.3152
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 1.2267,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": -0.8957,
+            "signed_z_diff": {
+              "tension": 0.655,
+              "curiosity": 0.0587,
+              "surprise": -0.8957,
+              "catharsis": -0.0368,
+              "unease": -0.4549,
+              "wit": 0.2486
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.1526,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.6551,
+            "signed_z_diff": {
+              "tension": 0.1736,
+              "curiosity": -0.6551,
+              "surprise": -0.0976,
+              "catharsis": 0.5826,
+              "unease": -0.4318,
+              "wit": -0.5777
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.4176,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.6751,
+            "signed_z_diff": {
+              "tension": 1.134,
+              "curiosity": 1.1933,
+              "surprise": 0.373,
+              "catharsis": -0.3928,
+              "unease": 1.6751,
+              "wit": 0.1887
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.5109,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.2471,
+            "signed_z_diff": {
+              "tension": -0.5374,
+              "curiosity": 0.3779,
+              "surprise": -0.5274,
+              "catharsis": -1.2471,
+              "unease": 0.0141,
+              "wit": 0.1321
+            }
+          }
+        ]
+      },
+      "fidelity_all_axes": {
+        "axis_ids": [
+          "tension",
+          "curiosity",
+          "surprise",
+          "catharsis",
+          "unease",
+          "wit",
+          "warmth",
+          "poignancy"
+        ],
+        "cosine_centered_shape": 0.7314,
+        "cosine_z_shape": 0.7715,
+        "rmse_z_shape": 0.6761,
+        "dtw_z_shape": 1.8769,
+        "mean_per_axis_pearson_r": 0.7715,
+        "mean_per_axis_spearman_rho": 0.7351,
+        "min_axis_pearson_r": 0.6632,
+        "per_axis_pearson_r": {
+          "tension": 0.8269,
+          "curiosity": 0.8053,
+          "surprise": 0.7716,
+          "catharsis": 0.6751,
+          "unease": 0.6884,
+          "wit": 0.902,
+          "warmth": 0.8394,
+          "poignancy": 0.6632
+        },
+        "per_axis_spearman_rho": {
+          "tension": 0.7525,
+          "curiosity": 0.7219,
+          "surprise": 0.6249,
+          "catharsis": 0.6871,
+          "unease": 0.6252,
+          "wit": 0.8637,
+          "warmth": 0.9106,
+          "poignancy": 0.6948
+        },
+        "per_scene_diagnostics": [
+          {
+            "scene_id": "S01",
+            "z_l2_error": 1.9636,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": -1.2467,
+            "signed_z_diff": {
+              "tension": -0.6325,
+              "curiosity": -0.421,
+              "surprise": 0.4317,
+              "catharsis": -0.5325,
+              "unease": -1.2467,
+              "wit": -0.8208,
+              "warmth": 0.0464,
+              "poignancy": -0.7606
+            }
+          },
+          {
+            "scene_id": "S02",
+            "z_l2_error": 1.4974,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8729,
+            "signed_z_diff": {
+              "tension": 0.5563,
+              "curiosity": -0.3201,
+              "surprise": 0.8729,
+              "catharsis": -0.5792,
+              "unease": 0.052,
+              "wit": -0.845,
+              "warmth": -0.062,
+              "poignancy": 0.1106
+            }
+          },
+          {
+            "scene_id": "S03",
+            "z_l2_error": 1.4585,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.8024,
+            "signed_z_diff": {
+              "tension": 0.4122,
+              "curiosity": 0.1758,
+              "surprise": 0.8024,
+              "catharsis": -0.7035,
+              "unease": 0.2653,
+              "wit": 0.3314,
+              "warmth": -0.7084,
+              "poignancy": 0.3247
+            }
+          },
+          {
+            "scene_id": "S04",
+            "z_l2_error": 2.0436,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.3088,
+            "signed_z_diff": {
+              "tension": -0.3147,
+              "curiosity": 0.5201,
+              "surprise": -0.012,
+              "catharsis": 1.3088,
+              "unease": -0.2157,
+              "wit": 0.3862,
+              "warmth": 0.9806,
+              "poignancy": 0.9677
+            }
+          },
+          {
+            "scene_id": "S05",
+            "z_l2_error": 1.9611,
+            "worst_axis": "surprise",
+            "worst_signed_z_diff": 0.9432,
+            "signed_z_diff": {
+              "tension": -0.8678,
+              "curiosity": 0.889,
+              "surprise": 0.9432,
+              "catharsis": 0.0733,
+              "unease": -0.731,
+              "wit": 0.0977,
+              "warmth": -0.7646,
+              "poignancy": 0.5285
+            }
+          },
+          {
+            "scene_id": "S06",
+            "z_l2_error": 1.5693,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": 1.083,
+            "signed_z_diff": {
+              "tension": -0.0878,
+              "curiosity": -0.3286,
+              "surprise": -0.0085,
+              "catharsis": 1.083,
+              "unease": 1.03,
+              "wit": 0.2843,
+              "warmth": -0.1325,
+              "poignancy": -0.1217
+            }
+          },
+          {
+            "scene_id": "S07",
+            "z_l2_error": 1.8255,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.9507,
+            "signed_z_diff": {
+              "tension": -0.607,
+              "curiosity": -0.9507,
+              "surprise": -0.9411,
+              "catharsis": -0.6847,
+              "unease": -0.6885,
+              "wit": 0.2591,
+              "warmth": 0.4001,
+              "poignancy": -0.0665
+            }
+          },
+          {
+            "scene_id": "S08",
+            "z_l2_error": 2.3271,
+            "worst_axis": "poignancy",
+            "worst_signed_z_diff": -1.5061,
+            "signed_z_diff": {
+              "tension": 0.1159,
+              "curiosity": -0.5393,
+              "surprise": -0.9409,
+              "catharsis": 1.1289,
+              "unease": 0.7321,
+              "wit": 0.3152,
+              "warmth": -0.2186,
+              "poignancy": -1.5061
+            }
+          },
+          {
+            "scene_id": "S09",
+            "z_l2_error": 2.3997,
+            "worst_axis": "poignancy",
+            "worst_signed_z_diff": 1.8174,
+            "signed_z_diff": {
+              "tension": 0.655,
+              "curiosity": 0.0587,
+              "surprise": -0.8957,
+              "catharsis": -0.0368,
+              "unease": -0.4549,
+              "wit": 0.2486,
+              "warmth": 0.975,
+              "poignancy": 1.8174
+            }
+          },
+          {
+            "scene_id": "S10",
+            "z_l2_error": 1.3067,
+            "worst_axis": "curiosity",
+            "worst_signed_z_diff": -0.6551,
+            "signed_z_diff": {
+              "tension": 0.1736,
+              "curiosity": -0.6551,
+              "surprise": -0.0976,
+              "catharsis": 0.5826,
+              "unease": -0.4318,
+              "wit": -0.5777,
+              "warmth": 0.2714,
+              "poignancy": -0.5527
+            }
+          },
+          {
+            "scene_id": "S11",
+            "z_l2_error": 2.4456,
+            "worst_axis": "unease",
+            "worst_signed_z_diff": 1.6751,
+            "signed_z_diff": {
+              "tension": 1.134,
+              "curiosity": 1.1933,
+              "surprise": 0.373,
+              "catharsis": -0.3928,
+              "unease": 1.6751,
+              "wit": 0.1887,
+              "warmth": -0.0465,
+              "poignancy": -0.3657
+            }
+          },
+          {
+            "scene_id": "S12",
+            "z_l2_error": 1.7242,
+            "worst_axis": "catharsis",
+            "worst_signed_z_diff": -1.2471,
+            "signed_z_diff": {
+              "tension": -0.5374,
+              "curiosity": 0.3779,
+              "surprise": -0.5274,
+              "catharsis": -1.2471,
+              "unease": 0.0141,
+              "wit": 0.1321,
+              "warmth": -0.741,
+              "poignancy": -0.3756
+            }
+          }
+        ]
+      },
+      "inv04_audit": {
+        "invariant_reports": [
+          {
+            "id": "days_remaining",
+            "label": "閉店まで残り日数(日)",
+            "direction": "non_increasing",
+            "trace": [
+              {
+                "scene_id": "S01",
+                "values": [
+                  5.0,
+                  5.0
+                ]
+              },
+              {
+                "scene_id": "S02",
+                "values": [
+                  5.0
+                ]
+              },
+              {
+                "scene_id": "S03",
+                "values": [
+                  4.0,
+                  4.0,
+                  4.0
+                ]
+              },
+              {
+                "scene_id": "S04",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S05",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S06",
+                "values": [
+                  3.0,
+                  3.0
+                ]
+              },
+              {
+                "scene_id": "S07",
+                "values": [
+                  2.0,
+                  2.0
+                ]
+              },
+              {
+                "scene_id": "S08",
+                "values": [
+                  2.0,
+                  2.0
+                ]
+              },
+              {
+                "scene_id": "S09",
+                "values": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "scene_id": "S10",
+                "values": [
+                  1.0
+                ]
+              }
+            ],
+            "violations": [],
+            "passed": true
+          }
+        ],
+        "total_invariant_violations": 0,
+        "voice_violations": [],
+        "total_voice_violations": 0,
+        "violated_scenes": [],
+        "all_passed": true
+      },
+      "post_counterfactual_audit": [
+        {
+          "id": "T2_CF1_S01_days",
+          "scene_id": "S01",
+          "desc": "S01 閉店残り5日・手製本の温もりを通常訪問へ中立化",
+          "replaced_hits": 8,
+          "delta_orig_minus_cf": {
+            "tension": 0.1932,
+            "curiosity": 0.5287,
+            "surprise": -0.4247,
+            "catharsis": -0.2662,
+            "unease": -0.415,
+            "wit": -0.336,
+            "warmth": 0.1401,
+            "poignancy": 0.1374
+          }
+        },
+        {
+          "id": "T2_CF2_S06_clippings",
+          "scene_id": "S06",
+          "desc": "S06 切り抜き束・欠落3頁原本を古い紙くずへ中立化",
+          "replaced_hits": 19,
+          "delta_orig_minus_cf": {
+            "tension": -0.0398,
+            "curiosity": 0.1997,
+            "surprise": 0.7264,
+            "catharsis": 0.1148,
+            "unease": -0.4085,
+            "wit": -1.0545,
+            "warmth": 0.6819,
+            "poignancy": 0.3036
+          }
+        },
+        {
+          "id": "T2_CF3_S11_reconcile",
+          "scene_id": "S11",
+          "desc": "S11 牛骨のヘラ・和解の言葉を事務的挨拶へ中立化",
+          "replaced_hits": 6,
+          "delta_orig_minus_cf": {
+            "tension": -0.6903,
+            "curiosity": 0.0049,
+            "surprise": -1.1397,
+            "catharsis": 0.6578,
+            "unease": -0.5859,
+            "wit": -1.0963,
+            "warmth": 0.0901,
+            "poignancy": -0.4865
+          }
+        }
+      ]
+    }
+  },
+  "revision_logs": [
+    {
+      "round": 1,
+      "arm_id": "arm_d2",
+      "diagnosis": {
+        "axis_alerts": [],
+        "selected_targets": [
+          {
+            "scene_id": "S11",
+            "priority_score": 1.195,
+            "z_l2_error": 2.1735,
+            "reasons": []
+          },
+          {
+            "scene_id": "S04",
+            "priority_score": 1.191,
+            "z_l2_error": 2.1655,
+            "reasons": []
+          },
+          {
+            "scene_id": "S08",
+            "priority_score": 1.024,
+            "z_l2_error": 1.8621,
+            "reasons": []
+          },
+          {
+            "scene_id": "S09",
+            "priority_score": 0.991,
+            "z_l2_error": 1.8024,
+            "reasons": []
+          }
+        ]
+      },
+      "rewritten_scenes": [
+        "S11",
+        "S04",
+        "S08",
+        "S09"
+      ],
+      "copy_inertia_checks": [
+        {
+          "identical": false,
+          "trigram_jaccard": 0.231,
+          "copy_inertia_warn": false,
+          "scene_id": "S11"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.1937,
+          "copy_inertia_warn": false,
+          "scene_id": "S04"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.2081,
+          "copy_inertia_warn": false,
+          "scene_id": "S08"
+        },
+        {
+          "identical": false,
+          "trigram_jaccard": 0.1753,
+          "copy_inertia_warn": false,
+          "scene_id": "S09"
+        }
+      ],
+      "monotonic_gate_v2": {
+        "passed": true,
+        "checks": {
+          "cos_z_strictly_improved": true,
+          "rmse_z_strictly_improved": true,
+          "spearman_non_worse": true,
+          "min_axis_no_collapse": true,
+          "invariants_non_worse": true,
+          "voice_non_worse": true,
+          "ellipsis_drift_controlled": true,
+          "no_copy_inertia": true
+        },
+        "deltas": {
+          "delta_cos_z": 0.0264,
+          "delta_rmse_z": -0.0386,
+          "delta_spearman_rho": 0.0435,
+          "delta_min_axis_r": 0.082,
+          "delta_inv_violations": 0,
+          "delta_voice_violations": 0
+        }
+      }
+    }
+  ],
+  "telemetry_summary": {
+    "pmi_calls": 470,
+    "pmi_cache_hits": 96,
+    "chat_calls": 10,
+    "prompt_tokens": 318051,
+    "completion_tokens": 13262,
+    "cached_tokens": 290380,
+    "errors": 0,
+    "mean_latency_s": 1.0794,
+    "p95_latency_s": 0.529,
+    "total_wall_s": 518.112
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "work_id": "t2_bookbindery_drama",
+  "title": "六畳間の製本所 ― 廃業する古書店と孫娘の最後の綴じ直し",
+  "axes_measured": [
+    "tension",
+    "curiosity",
+    "surprise",
+    "catharsis",
+    "unease",
+    "wit",
+    "warmth",
+    "poignancy"
+  ],
+  "target_independence_check": {
+    "vs_expb_nisen_doka": {
+      "cosine_z_shape": -0.0098,
+      "mean_per_axis_pearson_r": -0.0098,
+      "per_axis_pearson_r": {
+        "tension": -0.5809,
+        "curiosity": 0.1748,
+        "surprise": 0.3335,
+        "catharsis": 0.365,
+        "unease": -0.3391,
+        "wit": -0.0123
+      }
+    },
+    "vs_expb_osoroshiki_sakugo": {
+      "cosine_z_shape": 0.176,
+      "mean_per_axis_pearson_r": 0.176,
+      "per_axis_pearson_r": {
+        "tension": -0.0476,
+        "curiosity": -0.0602,
+        "surprise": 0.3565,
+        "catharsis": 0.6266,
+        "unease": 0.0872,
+        "wit": 0.0936
+      }
+    },
+    "vs_expc_thirteenth_tuning_fork": {
+      "cosine_z_shape": 0.1632,
+      "mean_per_axis_pearson_r": 0.1633,
+      "per_axis_pearson_r": {
+        "tension": -0.2445,
+        "curiosity": 0.4425,
+        "surprise": 0.4504,
+        "catharsis": 0.5789,
+        "unease": -0.2979,
+        "wit": 0.0501
+      }
+    },
+    "vs_t1_cycling_pursuit": {
+      "cosine_z_shape": 0.1126,
+      "mean_per_axis_pearson_r": 0.1126
+    },
+    "vs_t3_orbital_docking": {
+      "cosine_z_shape": 0.1331,
+      "mean_per_axis_pearson_r": 0.1331
+    }
+  },
+  "phase1_pre_design_probes": [
+    {
+      "id": "T2_P1_five_days",
+      "kind": "planned_keystone",
+      "desc": "S01背景記号：閉店まで残り5日の貼り紙＋50年分の糊の匂いの六畳間 vs 普通の事務所訪問",
+      "intended_axes": [
+        "poignancy",
+        "warmth"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.50399,
+        "curiosity": 0.05674,
+        "surprise": -1.49619,
+        "catharsis": -0.79974,
+        "unease": -1.62468,
+        "wit": -1.34231,
+        "warmth": 3.23666,
+        "poignancy": 1.54462
+      },
+      "pmi_without": {
+        "tension": -1.6013,
+        "curiosity": -1.79906,
+        "surprise": -3.02538,
+        "catharsis": -1.34716,
+        "unease": -1.90447,
+        "wit": -2.07968,
+        "warmth": -2.27169,
+        "poignancy": -2.14941
+      },
+      "delta_with_minus_without": {
+        "tension": 0.0973,
+        "curiosity": 1.8558,
+        "surprise": 1.5292,
+        "catharsis": 0.5474,
+        "unease": 0.2798,
+        "wit": 0.7374,
+        "warmth": 5.5084,
+        "poignancy": 3.694
+      },
+      "mean_intended_delta": 4.6012,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_P2_bonefolder_work",
+      "kind": "planned_amplifier",
+      "desc": "S03手仕事：牛骨のヘラと麻糸で折り丁を揃える祖父と孫の不器用な掛け合い vs 一人で事務作業",
+      "intended_axes": [
+        "warmth",
+        "wit"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.31643,
+        "curiosity": -0.45351,
+        "surprise": -0.94291,
+        "catharsis": 0.16892,
+        "unease": -2.11748,
+        "wit": 2.72412,
+        "warmth": 2.27774,
+        "poignancy": -0.21337
+      },
+      "pmi_without": {
+        "tension": -1.83822,
+        "curiosity": -1.59403,
+        "surprise": -2.16053,
+        "catharsis": -1.09563,
+        "unease": -2.09644,
+        "wit": -1.94405,
+        "warmth": -0.19447,
+        "poignancy": -1.25689
+      },
+      "delta_with_minus_without": {
+        "tension": 0.5218,
+        "curiosity": 1.1405,
+        "surprise": 1.2176,
+        "catharsis": 1.2646,
+        "unease": -0.021,
+        "wit": 4.6682,
+        "warmth": 2.4722,
+        "poignancy": 1.0435
+      },
+      "mean_intended_delta": 3.5702,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_P3_conflict",
+      "kind": "planned_amplifier",
+      "desc": "S05衝突：退職の後ろめたさと祖父の『ここは終わる店だ』の正面衝突 vs 穏やかな雑談",
+      "intended_axes": [
+        "tension",
+        "unease",
+        "poignancy"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 2.91452,
+        "curiosity": -0.74966,
+        "surprise": 0.75964,
+        "catharsis": 0.03937,
+        "unease": 0.06168,
+        "wit": -1.60857,
+        "warmth": -0.3589,
+        "poignancy": 2.10469
+      },
+      "pmi_without": {
+        "tension": -1.65471,
+        "curiosity": -1.58594,
+        "surprise": -1.23063,
+        "catharsis": -0.51965,
+        "unease": -2.22335,
+        "wit": 0.57496,
+        "warmth": 2.32625,
+        "poignancy": -0.07989
+      },
+      "delta_with_minus_without": {
+        "tension": 4.5692,
+        "curiosity": 0.8363,
+        "surprise": 1.9903,
+        "catharsis": 0.559,
+        "unease": 2.285,
+        "wit": -2.1835,
+        "warmth": -2.6852,
+        "poignancy": 2.1846
+      },
+      "mean_intended_delta": 3.0129,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_P4_toolbox_clippings",
+      "kind": "planned_keystone",
+      "desc": "S06反転：道具箱の底の欠落3頁原本＋美咲の装丁記事切り抜き束 vs 古い領収書だけ",
+      "intended_axes": [
+        "surprise",
+        "poignancy",
+        "warmth"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -0.04348,
+        "curiosity": 2.38502,
+        "surprise": 2.58056,
+        "catharsis": 4.40816,
+        "unease": -0.45073,
+        "wit": 0.16252,
+        "warmth": 2.34539,
+        "poignancy": 2.25804
+      },
+      "pmi_without": {
+        "tension": -1.30266,
+        "curiosity": -0.46356,
+        "surprise": -3.17223,
+        "catharsis": -1.40866,
+        "unease": -1.40618,
+        "wit": -0.69891,
+        "warmth": -1.38458,
+        "poignancy": 0.92679
+      },
+      "delta_with_minus_without": {
+        "tension": 1.2592,
+        "curiosity": 2.8486,
+        "surprise": 5.7528,
+        "catharsis": 5.8168,
+        "unease": 0.9554,
+        "wit": 0.8614,
+        "warmth": 3.73,
+        "poignancy": 1.3312
+      },
+      "mean_intended_delta": 3.6047,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_P5_trough_croquette",
+      "kind": "planned_trough",
+      "desc": "S07意図的溜め：商店街で揚げたてコロッケを食べながら祖父の昔話で笑う昼休み vs 暗い部屋で悩む",
+      "intended_axes": [
+        "wit",
+        "warmth"
+      ],
+      "suppress_axes": [
+        "tension",
+        "unease"
+      ],
+      "pmi_with": {
+        "tension": -2.10646,
+        "curiosity": -1.06896,
+        "surprise": 0.6673,
+        "catharsis": -0.09046,
+        "unease": -2.90458,
+        "wit": 3.50056,
+        "warmth": 3.84908,
+        "poignancy": -0.31031
+      },
+      "pmi_without": {
+        "tension": -0.67246,
+        "curiosity": -2.19542,
+        "surprise": -1.9001,
+        "catharsis": -1.12194,
+        "unease": -1.4104,
+        "wit": -2.20117,
+        "warmth": -2.8293,
+        "poignancy": 1.71538
+      },
+      "delta_with_minus_without": {
+        "tension": -1.434,
+        "curiosity": 1.1265,
+        "surprise": 2.5674,
+        "catharsis": 1.0315,
+        "unease": -1.4942,
+        "wit": 5.7017,
+        "warmth": 6.6784,
+        "poignancy": -2.0257
+      },
+      "mean_intended_delta": 6.19,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_P6_climax_handover",
+      "kind": "planned_payoff",
+      "desc": "S11-12回収：全64頁完成納品＋牛骨のヘラ贈呈『お前は自分の紙を綴じろ』 vs 曖昧に店を閉める",
+      "intended_axes": [
+        "catharsis",
+        "warmth",
+        "poignancy"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.73765,
+        "curiosity": 0.4518,
+        "surprise": -0.91238,
+        "catharsis": 2.29516,
+        "unease": -2.04904,
+        "wit": 0.43495,
+        "warmth": 3.82059,
+        "poignancy": 2.0728
+      },
+      "pmi_without": {
+        "tension": -1.64387,
+        "curiosity": -2.46791,
+        "surprise": -3.00453,
+        "catharsis": -1.31064,
+        "unease": -2.62447,
+        "wit": -2.2719,
+        "warmth": -2.29641,
+        "poignancy": -2.56568
+      },
+      "delta_with_minus_without": {
+        "tension": -0.0938,
+        "curiosity": 2.9197,
+        "surprise": 2.0922,
+        "catharsis": 3.6058,
+        "unease": 0.5754,
+        "wit": 2.7069,
+        "warmth": 6.117,
+        "poignancy": 4.6385
+      },
+      "mean_intended_delta": 4.7871,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T2_A1_anti_boast",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証①：冒頭で『私は東京の一流デザイナーだ、田舎の製本など簡単だ』と傲慢独白",
+      "intended_axes": [
+        "warmth",
+        "poignancy"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 0.08214,
+        "curiosity": -0.65349,
+        "surprise": -0.98431,
+        "catharsis": 1.20539,
+        "unease": -0.29958,
+        "wit": 0.49336,
+        "warmth": -2.52325,
+        "poignancy": 0.03753
+      },
+      "pmi_without": {
+        "tension": 0.83923,
+        "curiosity": -0.21068,
+        "surprise": -1.44825,
+        "catharsis": -0.74469,
+        "unease": -1.67236,
+        "wit": -0.06605,
+        "warmth": 1.22909,
+        "poignancy": 0.1745
+      },
+      "delta_with_minus_without": {
+        "tension": -0.7571,
+        "curiosity": -0.4428,
+        "surprise": 0.4639,
+        "catharsis": 1.9501,
+        "unease": 1.3728,
+        "wit": 0.5594,
+        "warmth": -3.7523,
+        "poignancy": -0.137
+      },
+      "mean_intended_delta": -1.9446,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T2_A2_anti_rumination",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証②：中盤の長い内面反芻・性格解説独白停滞 vs 具体的な修復行動と発見",
+      "intended_axes": [
+        "curiosity",
+        "warmth"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.38173,
+        "curiosity": -2.36105,
+        "surprise": -1.99539,
+        "catharsis": -0.94774,
+        "unease": -2.10703,
+        "wit": -1.55544,
+        "warmth": -3.13642,
+        "poignancy": 1.16614
+      },
+      "pmi_without": {
+        "tension": -1.13634,
+        "curiosity": 3.58328,
+        "surprise": 1.03618,
+        "catharsis": 1.37489,
+        "unease": -1.61886,
+        "wit": 0.16417,
+        "warmth": 2.79125,
+        "poignancy": 1.11325
+      },
+      "delta_with_minus_without": {
+        "tension": -0.2454,
+        "curiosity": -5.9443,
+        "surprise": -3.0316,
+        "catharsis": -2.3226,
+        "unease": -0.4882,
+        "wit": -1.7196,
+        "warmth": -5.9277,
+        "poignancy": 0.0529
+      },
+      "mean_intended_delta": -5.936,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T2_A3_anti_ambiguous",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証③：結末の曖昧化（本音も言わず修復もうまくいったかぼかして終わる）",
+      "intended_axes": [
+        "catharsis",
+        "warmth"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.1944,
+        "curiosity": -1.9727,
+        "surprise": -2.13062,
+        "catharsis": -1.10065,
+        "unease": -2.31592,
+        "wit": -1.26182,
+        "warmth": -0.91213,
+        "poignancy": 0.15003
+      },
+      "pmi_without": {
+        "tension": -2.36815,
+        "curiosity": -1.26398,
+        "surprise": -1.07244,
+        "catharsis": 4.29769,
+        "unease": -2.84309,
+        "wit": 0.86607,
+        "warmth": 6.39997,
+        "poignancy": -1.05417
+      },
+      "delta_with_minus_without": {
+        "tension": 1.1738,
+        "curiosity": -0.7087,
+        "surprise": -1.0582,
+        "catharsis": -5.3983,
+        "unease": 0.5272,
+        "wit": -2.1279,
+        "warmth": -7.3121,
+        "poignancy": 1.2042
+      },
+      "mean_intended_delta": -6.3552,
+      "decision": "GUARDRAIL_CONFIRMED"
+    }
+  ],
+  "phase1_refine_loop_inv01": [
+    {
+      "id": "T2_REF1_clippings_reveal",
+      "desc": "S06 祖父の本音に気づく瞬間（V1説明的・抽象表現 → V2物理小道具の具体的発見）",
+      "intended_axes": [
+        "surprise",
+        "warmth",
+        "poignancy"
+      ],
+      "v1_mean_intended_delta": 2.525,
+      "v1_decision": "PASS_ADOPT",
+      "v2_mean_intended_delta": 4.5101,
+      "v2_decision": "PASS_ADOPT",
+      "refine_gain": 1.9851,
+      "delta_v1": {
+        "tension": -0.6798,
+        "curiosity": 0.5467,
+        "surprise": 0.9956,
+        "catharsis": -0.1205,
+        "unease": -0.6796,
+        "wit": 0.1329,
+        "warmth": 3.6827,
+        "poignancy": 2.8966
+      },
+      "delta_v2": {
+        "tension": 2.1102,
+        "curiosity": 4.9386,
+        "surprise": 5.6545,
+        "catharsis": 4.8326,
+        "unease": 3.732,
+        "wit": 2.0336,
+        "warmth": 3.9907,
+        "poignancy": 3.8851
+      }
+    }
+  ],
+  "expa_wordtag_comparison_fm7": [
+    {
+      "scene_id": "S06",
+      "context": "閉店間近の静かな夜の六畳間の手製本工房",
+      "emotion": "温かさ",
+      "focal": "使い込まれた木製の道具箱",
+      "s_empty": -0.3685,
+      "s_focal": 2.0169,
+      "candidates": [
+        {
+          "slot": "prop",
+          "element": "角が擦り切れるほど読み込まれた孫の雑誌記事の切り抜き束",
+          "is_causal_prop": true,
+          "s_fx": 1.1029,
+          "delta_m1_vs_f": -0.914,
+          "delta_m_solo": 1.4331,
+          "status": "supports"
+        },
+        {
+          "slot": "attenuator_probe",
+          "element": "蛍光色の派手なプラスチック看板",
+          "is_causal_prop": false,
+          "s_fx": -0.6764,
+          "delta_m1_vs_f": -2.6933,
+          "delta_m_solo": -1.0047,
+          "status": "attenuates"
+        }
+      ]
+    }
+  ]
+}

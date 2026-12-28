@@ -1,0 +1,598 @@
+{
+  "tasks": [
+    {
+      "work_id": "t1_cycling_pursuit",
+      "title": "時速四十二キロの風除け ― 地方工業高校・自転車競技部の最終チームパシュート",
+      "genre": "スポーツ・競技逆転劇（自転車トラック競技）",
+      "final_adopted_arm": "arm_d2",
+      "final_gate_passed": true,
+      "arm_f_cos_z_base6": 0.6649,
+      "arm_d1_cos_z_base6": 0.7723,
+      "arm_final_cos_z_base6": 0.8173,
+      "diff_final_minus_f_base6": 0.1524,
+      "arm_f_cos_z_all": 0.6854,
+      "arm_final_cos_z_all": 0.8294,
+      "diff_final_minus_f_all": 0.144,
+      "arm_f_rmse_base6": 0.8187,
+      "arm_final_rmse_base6": 0.6044,
+      "arm_f_spearman_base6": 0.6405,
+      "arm_final_spearman_base6": 0.765,
+      "arm_final_per_axis_r": {
+        "tension": 0.8076,
+        "curiosity": 0.6295,
+        "surprise": 0.7248,
+        "catharsis": 0.9522,
+        "unease": 0.9273,
+        "wit": 0.8627,
+        "exhilaration": 0.9019
+      },
+      "arm_final_per_axis_rho": {
+        "tension": 0.7845,
+        "curiosity": 0.56,
+        "surprise": 0.6621,
+        "catharsis": 0.9716,
+        "unease": 0.7665,
+        "wit": 0.8455,
+        "exhilaration": 0.8601
+      },
+      "arm_final_catharsis_range": 3.3458,
+      "arm_f_ellipsis_ratio": 0.0294,
+      "arm_final_ellipsis_ratio": 0.0,
+      "arm_f_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_d1_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_final_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "phase1_probes_summary": [
+        {
+          "id": "T1_P1_cutoff_418",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 3.6741,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_P2_crash_423",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 3.2137,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_P3_wind_15t",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 3.0111,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_P4_trough_drink",
+          "kind": "planned_trough",
+          "mean_intended_delta": 6.6726,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_P5_tactics_flip",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 3.9698,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_P6_climax_417",
+          "kind": "planned_payoff",
+          "mean_intended_delta": 4.1304,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T1_A1_anti_boast",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -2.7653,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T1_A2_anti_rumination",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -2.492,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T1_A3_anti_ambiguous",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -5.3834,
+          "decision": "GUARDRAIL_CONFIRMED"
+        }
+      ],
+      "phase1_refine_summary": [
+        {
+          "id": "T1_REF1_relay_tactics",
+          "desc": "S10 残り4周の離脱と加速（V1曖昧精神論 → V2物理因果・数値具体化）",
+          "intended_axes": [
+            "surprise",
+            "exhilaration",
+            "catharsis"
+          ],
+          "v1_mean_intended_delta": 0.573,
+          "v1_decision": "PASS_ADOPT",
+          "v2_mean_intended_delta": 4.1883,
+          "v2_decision": "PASS_ADOPT",
+          "refine_gain": 3.6153,
+          "delta_v1": {
+            "tension": -0.3203,
+            "curiosity": 0.7328,
+            "surprise": 1.4334,
+            "catharsis": 0.0841,
+            "unease": 0.1415,
+            "wit": 0.9901,
+            "exhilaration": 0.2016
+          },
+          "delta_v2": {
+            "tension": 4.023,
+            "curiosity": 1.5264,
+            "surprise": 5.8314,
+            "catharsis": 3.8101,
+            "unease": 0.572,
+            "wit": 0.1667,
+            "exhilaration": 2.9233
+          }
+        }
+      ],
+      "expa_wordtag_fm7": [
+        {
+          "scene_id": "S07",
+          "context": "海沿い自転車競技場の整備ピット",
+          "emotion": "意外性",
+          "focal": "4分23秒40の予選ラップ表",
+          "s_empty": -0.7701,
+          "s_focal": 0.0832,
+          "candidates": [
+            {
+              "slot": "prop",
+              "element": "予備の15Tスプロケットと風速3.4m/sの計測値",
+              "is_causal_prop": true,
+              "s_fx": 0.2807,
+              "delta_m1_vs_f": 0.1976,
+              "delta_m_solo": 0.8946,
+              "status": "amplifies"
+            },
+            {
+              "slot": "attenuator_probe",
+              "element": "派手な花柄のクッション",
+              "is_causal_prop": false,
+              "s_fx": -0.1833,
+              "delta_m1_vs_f": -0.2665,
+              "delta_m_solo": 0.7254,
+              "status": "supports"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "t2_bookbindery_drama",
+      "title": "六畳間の製本所 ― 廃業する古書店と孫娘の最後の綴じ直し",
+      "genre": "静謐な日常ヒューマンドラマ・家族再生",
+      "final_adopted_arm": "arm_d2",
+      "final_gate_passed": true,
+      "arm_f_cos_z_base6": 0.5725,
+      "arm_d1_cos_z_base6": 0.7518,
+      "arm_final_cos_z_base6": 0.7782,
+      "diff_final_minus_f_base6": 0.2057,
+      "arm_f_cos_z_all": 0.5645,
+      "arm_final_cos_z_all": 0.7715,
+      "diff_final_minus_f_all": 0.207,
+      "arm_f_rmse_base6": 0.9247,
+      "arm_final_rmse_base6": 0.666,
+      "arm_f_spearman_base6": 0.5067,
+      "arm_final_spearman_base6": 0.7125,
+      "arm_final_per_axis_r": {
+        "tension": 0.8269,
+        "curiosity": 0.8053,
+        "surprise": 0.7716,
+        "catharsis": 0.6751,
+        "unease": 0.6884,
+        "wit": 0.902,
+        "warmth": 0.8394,
+        "poignancy": 0.6632
+      },
+      "arm_final_per_axis_rho": {
+        "tension": 0.7525,
+        "curiosity": 0.7219,
+        "surprise": 0.6249,
+        "catharsis": 0.6871,
+        "unease": 0.6252,
+        "wit": 0.8637,
+        "warmth": 0.9106,
+        "poignancy": 0.6948
+      },
+      "arm_final_catharsis_range": 2.5468,
+      "arm_f_ellipsis_ratio": 0.5147,
+      "arm_final_ellipsis_ratio": 0.0241,
+      "arm_f_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_d1_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_final_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "phase1_probes_summary": [
+        {
+          "id": "T2_P1_five_days",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 4.6012,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_P2_bonefolder_work",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 3.5702,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_P3_conflict",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 3.0129,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_P4_toolbox_clippings",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 3.6047,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_P5_trough_croquette",
+          "kind": "planned_trough",
+          "mean_intended_delta": 6.19,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_P6_climax_handover",
+          "kind": "planned_payoff",
+          "mean_intended_delta": 4.7871,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T2_A1_anti_boast",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -1.9446,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T2_A2_anti_rumination",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -5.936,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T2_A3_anti_ambiguous",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -6.3552,
+          "decision": "GUARDRAIL_CONFIRMED"
+        }
+      ],
+      "phase1_refine_summary": [
+        {
+          "id": "T2_REF1_clippings_reveal",
+          "desc": "S06 祖父の本音に気づく瞬間（V1説明的・抽象表現 → V2物理小道具の具体的発見）",
+          "intended_axes": [
+            "surprise",
+            "warmth",
+            "poignancy"
+          ],
+          "v1_mean_intended_delta": 2.525,
+          "v1_decision": "PASS_ADOPT",
+          "v2_mean_intended_delta": 4.5101,
+          "v2_decision": "PASS_ADOPT",
+          "refine_gain": 1.9851,
+          "delta_v1": {
+            "tension": -0.6798,
+            "curiosity": 0.5467,
+            "surprise": 0.9956,
+            "catharsis": -0.1205,
+            "unease": -0.6796,
+            "wit": 0.1329,
+            "warmth": 3.6827,
+            "poignancy": 2.8966
+          },
+          "delta_v2": {
+            "tension": 2.1102,
+            "curiosity": 4.9386,
+            "surprise": 5.6545,
+            "catharsis": 4.8326,
+            "unease": 3.732,
+            "wit": 2.0336,
+            "warmth": 3.9907,
+            "poignancy": 3.8851
+          }
+        }
+      ],
+      "expa_wordtag_fm7": [
+        {
+          "scene_id": "S06",
+          "context": "閉店間近の静かな夜の六畳間の手製本工房",
+          "emotion": "温かさ",
+          "focal": "使い込まれた木製の道具箱",
+          "s_empty": -0.3685,
+          "s_focal": 2.0169,
+          "candidates": [
+            {
+              "slot": "prop",
+              "element": "角が擦り切れるほど読み込まれた孫の雑誌記事の切り抜き束",
+              "is_causal_prop": true,
+              "s_fx": 1.1029,
+              "delta_m1_vs_f": -0.914,
+              "delta_m_solo": 1.4331,
+              "status": "supports"
+            },
+            {
+              "slot": "attenuator_probe",
+              "element": "蛍光色の派手なプラスチック看板",
+              "is_causal_prop": false,
+              "s_fx": -0.6764,
+              "delta_m1_vs_f": -2.6933,
+              "delta_m_solo": -1.0047,
+              "status": "attenuates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work_id": "t3_orbital_docking",
+      "title": "軌道高度三百八十キロの余熱 ― 無人補給船ドッキング復旧の九十分",
+      "genre": "ハードSF・極限論理サバイバル",
+      "final_adopted_arm": "arm_d2",
+      "final_gate_passed": true,
+      "arm_f_cos_z_base6": 0.7155,
+      "arm_d1_cos_z_base6": 0.8292,
+      "arm_final_cos_z_base6": 0.8495,
+      "diff_final_minus_f_base6": 0.134,
+      "arm_f_cos_z_all": 0.6918,
+      "arm_final_cos_z_all": 0.83,
+      "diff_final_minus_f_all": 0.1382,
+      "arm_f_rmse_base6": 0.7543,
+      "arm_final_rmse_base6": 0.5486,
+      "arm_f_spearman_base6": 0.7079,
+      "arm_final_spearman_base6": 0.8379,
+      "arm_final_per_axis_r": {
+        "tension": 0.8524,
+        "curiosity": 0.8373,
+        "surprise": 0.8851,
+        "catharsis": 0.8161,
+        "unease": 0.8015,
+        "wit": 0.9049,
+        "awe": 0.7127
+      },
+      "arm_final_per_axis_rho": {
+        "tension": 0.8541,
+        "curiosity": 0.8522,
+        "surprise": 0.8645,
+        "catharsis": 0.8488,
+        "unease": 0.7842,
+        "wit": 0.8235,
+        "awe": 0.6941
+      },
+      "arm_final_catharsis_range": 3.4992,
+      "arm_f_ellipsis_ratio": 0.0233,
+      "arm_final_ellipsis_ratio": 0.0,
+      "arm_f_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_d1_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "arm_final_inv04_viol": {
+        "inv": 0,
+        "voice": 0
+      },
+      "phase1_probes_summary": [
+        {
+          "id": "T3_P1_orbit_alarm",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 4.2476,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_P2_white_particles",
+          "kind": "planned_keystone",
+          "mean_intended_delta": 5.4418,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_P3_trough_delay_joke",
+          "kind": "planned_trough",
+          "mean_intended_delta": 5.3457,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_P4_sunrise_ice_plume",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 4.4717,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_P5_blackout_crisis",
+          "kind": "planned_amplifier",
+          "mean_intended_delta": 3.6696,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_P6_climax_docking",
+          "kind": "planned_payoff",
+          "mean_intended_delta": 3.324,
+          "decision": "PASS_ADOPT"
+        },
+        {
+          "id": "T3_A1_anti_boast",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -2.8311,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T3_A2_anti_rumination",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -2.3194,
+          "decision": "GUARDRAIL_CONFIRMED"
+        },
+        {
+          "id": "T3_A3_anti_ambiguous",
+          "kind": "anti_pattern_check",
+          "mean_intended_delta": -4.0648,
+          "decision": "GUARDRAIL_CONFIRMED"
+        }
+      ],
+      "phase1_refine_summary": [
+        {
+          "id": "T3_REF1_louver_control",
+          "desc": "S09 無音の中での手動制御（V1曖昧な精神描写 → V2地球の影＋ルーバー15度刻みの物理描写）",
+          "intended_axes": [
+            "tension",
+            "awe",
+            "curiosity"
+          ],
+          "v1_mean_intended_delta": 0.67,
+          "v1_decision": "PASS_ADOPT",
+          "v2_mean_intended_delta": 4.9325,
+          "v2_decision": "PASS_ADOPT",
+          "refine_gain": 4.2625,
+          "delta_v1": {
+            "tension": 1.5837,
+            "curiosity": 0.1767,
+            "surprise": 0.9797,
+            "catharsis": 0.9077,
+            "unease": 0.3425,
+            "wit": 0.7356,
+            "awe": 0.2497
+          },
+          "delta_v2": {
+            "tension": 4.8988,
+            "curiosity": 3.8186,
+            "surprise": 2.0756,
+            "catharsis": 3.1442,
+            "unease": 1.6026,
+            "wit": 0.4053,
+            "awe": 6.08
+          }
+        }
+      ],
+      "expa_wordtag_fm7": [
+        {
+          "scene_id": "S04",
+          "context": "高度380キロの宇宙実験モジュールの観測窓",
+          "emotion": "意外性",
+          "focal": "ドッキング中断中の無人補給船",
+          "s_empty": -0.245,
+          "s_focal": 0.5491,
+          "candidates": [
+            {
+              "slot": "prop",
+              "element": "朝日に照らされて虹色に光る反射板裏の氷結晶昇華プルーム",
+              "is_causal_prop": true,
+              "s_fx": 0.3469,
+              "delta_m1_vs_f": -0.2022,
+              "delta_m_solo": 0.7422,
+              "status": "supports"
+            },
+            {
+              "slot": "attenuator_probe",
+              "element": "学校の運動会の赤いカラーコーン",
+              "is_causal_prop": false,
+              "s_fx": -0.323,
+              "delta_m1_vs_f": -0.8721,
+              "delta_m_solo": -0.2802,
+              "status": "attenuates"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "telemetry_breakdown": [
+    {
+      "run": "phase0_calibration_and_benchmark",
+      "pmi_calls": 204,
+      "pmi_cache_hits": 40,
+      "chat_calls": 0,
+      "prompt_tokens": 129630,
+      "completion_tokens": 204,
+      "cached_tokens": 129630,
+      "errors": 0,
+      "mean_latency_s": 0.4526,
+      "p95_latency_s": 0.5157,
+      "total_wall_s": 92.34
+    },
+    {
+      "run": "expc_v2_retro_repair",
+      "pmi_calls": 120,
+      "pmi_cache_hits": 30,
+      "chat_calls": 7,
+      "prompt_tokens": 102394,
+      "completion_tokens": 5225,
+      "cached_tokens": 90462,
+      "errors": 0,
+      "mean_latency_s": 1.5449,
+      "p95_latency_s": 11.2163,
+      "total_wall_s": 196.198
+    },
+    {
+      "run": "t1_cycling_pursuit",
+      "pmi_calls": 412,
+      "pmi_cache_hits": 84,
+      "chat_calls": 10,
+      "prompt_tokens": 279617,
+      "completion_tokens": 13250,
+      "cached_tokens": 252296,
+      "errors": 0,
+      "mean_latency_s": 1.185,
+      "p95_latency_s": 0.5325,
+      "total_wall_s": 500.071
+    },
+    {
+      "run": "t2_bookbindery_drama",
+      "pmi_calls": 470,
+      "pmi_cache_hits": 96,
+      "chat_calls": 10,
+      "prompt_tokens": 318051,
+      "completion_tokens": 13262,
+      "cached_tokens": 290380,
+      "errors": 0,
+      "mean_latency_s": 1.0794,
+      "p95_latency_s": 0.529,
+      "total_wall_s": 518.112
+    },
+    {
+      "run": "t3_orbital_docking",
+      "pmi_calls": 426,
+      "pmi_cache_hits": 70,
+      "chat_calls": 10,
+      "prompt_tokens": 280454,
+      "completion_tokens": 12510,
+      "cached_tokens": 254301,
+      "errors": 0,
+      "mean_latency_s": 1.057,
+      "p95_latency_s": 0.5185,
+      "total_wall_s": 460.851
+    }
+  ],
+  "telemetry_grand_total": {
+    "pmi_calls": 1632,
+    "pmi_cache_hits": 320,
+    "chat_calls": 37,
+    "prompt_tokens": 1110146,
+    "completion_tokens": 44451,
+    "cached_tokens": 1017069,
+    "errors": 0,
+    "total_wall_s": 1767.57
+  }
+}

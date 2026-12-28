@@ -1,0 +1,13 @@
+[vecname] 開始: 『天文台の古い望遠鏡と旅立ちの夜』 (4シーン, mode=audit_only, model=/home/author/models/Muse-Glimmer-1.5-30B-heretic-v2-GGUF/Muse-Glimmer-1.5-30B-heretic-v2-Q4_K_M.gguf)
+  [1/4] S01: C=朝のパン屋の裏庭 / M=かわいい / F=文鳥
+    -> S0=-1.35, SF=+2.72, PairMean=+2.07->+2.07 (dF -0.66), Comp=+1.21->+1.21, flagged=3->3, repaired=False
+  [2/4] S02: C=閉館後の自然史博物館の展示室 / M=高級 / F=真鍮の天球儀
+    -> S0=-1.52, SF=+2.09, PairMean=+1.40->+1.51 (dF -0.58), Comp=+0.04->+0.42, flagged=2->1, repaired=True
+  [3/4] S03: C=強風の吹く灯台の展望台 / M=かっこいい / F=トレンチコート
+    -> S0=-0.15, SF=+3.70, PairMean=+3.11->+3.49 (dF -0.20), Comp=+1.49->+2.54, flagged=3->1, repaired=True
+  [4/4] S04: C=始発前の無人駅のホーム / M=切ない / F=古びた切符
+    -> S0=+1.75, SF=+2.72, PairMean=+2.22->+2.22 (dF -0.51), Comp=+1.63->+1.63, flagged=1->1, repaired=False
+[vecname] 完了:
+  JSON : vecname\runs\mode_comparison\audit_only\storyboard.json
+  MD   : vecname\runs\mode_comparison\audit_only\storyboard.md
+  LOG  : vecname\runs\mode_comparison\audit_only\run_log.json

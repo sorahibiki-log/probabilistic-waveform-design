@@ -1,0 +1,482 @@
+{
+  "work_id": "t1_cycling_pursuit",
+  "title": "時速四十二キロの風除け ― 地方工業高校・自転車競技部の最終チームパシュート",
+  "axes_measured": [
+    "tension",
+    "curiosity",
+    "surprise",
+    "catharsis",
+    "unease",
+    "wit",
+    "exhilaration"
+  ],
+  "target_independence_check": {
+    "vs_expb_nisen_doka": {
+      "cosine_z_shape": -0.0529,
+      "mean_per_axis_pearson_r": -0.0529,
+      "per_axis_pearson_r": {
+        "tension": -0.0634,
+        "curiosity": 0.1024,
+        "surprise": -0.017,
+        "catharsis": 0.2477,
+        "unease": -0.4897,
+        "wit": -0.0973
+      }
+    },
+    "vs_expb_osoroshiki_sakugo": {
+      "cosine_z_shape": 0.1419,
+      "mean_per_axis_pearson_r": 0.1419,
+      "per_axis_pearson_r": {
+        "tension": 0.272,
+        "curiosity": -0.607,
+        "surprise": -0.1953,
+        "catharsis": 0.7886,
+        "unease": 0.1066,
+        "wit": 0.4863
+      }
+    },
+    "vs_expc_thirteenth_tuning_fork": {
+      "cosine_z_shape": 0.2227,
+      "mean_per_axis_pearson_r": 0.2227,
+      "per_axis_pearson_r": {
+        "tension": 0.3671,
+        "curiosity": 0.0552,
+        "surprise": -0.0322,
+        "catharsis": 0.573,
+        "unease": 0.2412,
+        "wit": 0.1319
+      }
+    },
+    "vs_t2_bookbindery_drama": {
+      "cosine_z_shape": 0.1126,
+      "mean_per_axis_pearson_r": 0.1126
+    },
+    "vs_t3_orbital_docking": {
+      "cosine_z_shape": 0.4443,
+      "mean_per_axis_pearson_r": 0.4443
+    }
+  },
+  "phase1_pre_design_probes": [
+    {
+      "id": "T1_P1_cutoff_418",
+      "kind": "planned_keystone",
+      "desc": "S01賭け金：4分18秒00未達で廃部決定の通知書＋4人だけのバンク vs 通常の練習記録会",
+      "intended_axes": [
+        "tension",
+        "curiosity",
+        "exhilaration"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 4.1179,
+        "curiosity": 0.07712,
+        "surprise": -0.6519,
+        "catharsis": 0.91704,
+        "unease": -0.97649,
+        "wit": -0.88915,
+        "exhilaration": 2.8072
+      },
+      "pmi_without": {
+        "tension": -1.43069,
+        "curiosity": -1.91038,
+        "surprise": -2.00209,
+        "catharsis": 0.30638,
+        "unease": -2.33644,
+        "wit": -0.28581,
+        "exhilaration": -0.67914
+      },
+      "delta_with_minus_without": {
+        "tension": 5.5486,
+        "curiosity": 1.9875,
+        "surprise": 1.3502,
+        "catharsis": 0.6107,
+        "unease": 1.3599,
+        "wit": -0.6033,
+        "exhilaration": 3.4863
+      },
+      "mean_intended_delta": 3.6741,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_P2_crash_423",
+      "kind": "planned_amplifier",
+      "desc": "S03危機：向かい風での交代ミス＆チェーン歯飛び→電光掲示板4分23秒40 vs 少しペースが落ちただけ",
+      "intended_axes": [
+        "tension",
+        "unease",
+        "surprise"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 2.72494,
+        "curiosity": -0.48597,
+        "surprise": 1.23726,
+        "catharsis": 0.50382,
+        "unease": 0.71644,
+        "wit": -1.7502,
+        "exhilaration": 0.67998
+      },
+      "pmi_without": {
+        "tension": -0.67826,
+        "curiosity": -1.91533,
+        "surprise": -2.27521,
+        "catharsis": -0.08934,
+        "unease": -2.00908,
+        "wit": -1.6498,
+        "exhilaration": -2.41276
+      },
+      "delta_with_minus_without": {
+        "tension": 3.4032,
+        "curiosity": 1.4294,
+        "surprise": 3.5125,
+        "catharsis": 0.5932,
+        "unease": 2.7255,
+        "wit": -0.1004,
+        "exhilaration": 3.0927
+      },
+      "mean_intended_delta": 3.2137,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_P3_wind_15t",
+      "kind": "planned_keystone",
+      "desc": "S05物理データ：風速計3.4m/sと15Tスプロケットの数値解析 vs 根性で頑張ろうという話",
+      "intended_axes": [
+        "curiosity",
+        "surprise"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -0.11199,
+        "curiosity": 3.4671,
+        "surprise": 0.32364,
+        "catharsis": 4.16937,
+        "unease": -1.34765,
+        "wit": 0.42723,
+        "exhilaration": 0.75612
+      },
+      "pmi_without": {
+        "tension": -1.28016,
+        "curiosity": -1.20641,
+        "surprise": -1.02497,
+        "catharsis": 0.23975,
+        "unease": -1.8652,
+        "wit": 0.67583,
+        "exhilaration": -1.718
+      },
+      "delta_with_minus_without": {
+        "tension": 1.1682,
+        "curiosity": 4.6735,
+        "surprise": 1.3486,
+        "catharsis": 3.9296,
+        "unease": 0.5175,
+        "wit": -0.2486,
+        "exhilaration": 2.4741
+      },
+      "mean_intended_delta": 3.0111,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_P4_trough_drink",
+      "kind": "planned_trough",
+      "desc": "S06意図的溜め：自販機前でスポーツドリンクを飲みながらオンボロ工具を笑い合う掛け合い vs 沈黙の緊張待機",
+      "intended_axes": [
+        "wit"
+      ],
+      "suppress_axes": [
+        "tension",
+        "unease"
+      ],
+      "pmi_with": {
+        "tension": -1.88391,
+        "curiosity": -1.40069,
+        "surprise": -0.51003,
+        "catharsis": 1.63339,
+        "unease": -3.02592,
+        "wit": 4.5807,
+        "exhilaration": -1.69333
+      },
+      "pmi_without": {
+        "tension": 3.27361,
+        "curiosity": -1.76727,
+        "surprise": -2.59644,
+        "catharsis": -0.48701,
+        "unease": 0.18206,
+        "wit": -2.09188,
+        "exhilaration": 1.26527
+      },
+      "delta_with_minus_without": {
+        "tension": -5.1575,
+        "curiosity": 0.3666,
+        "surprise": 2.0864,
+        "catharsis": 2.1204,
+        "unease": -3.208,
+        "wit": 6.6726,
+        "exhilaration": -2.9586
+      },
+      "mean_intended_delta": 6.6726,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_P5_tactics_flip",
+      "kind": "planned_amplifier",
+      "desc": "S07奇策：エース健太が12周風壁で捨て身離脱し1年陸を最終4周解放 vs 普通の均等交代",
+      "intended_axes": [
+        "surprise",
+        "curiosity",
+        "exhilaration"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 2.67936,
+        "curiosity": 1.80597,
+        "surprise": 2.6764,
+        "catharsis": 4.51167,
+        "unease": -1.16428,
+        "wit": 1.5995,
+        "exhilaration": 2.59193
+      },
+      "pmi_without": {
+        "tension": -0.49772,
+        "curiosity": -1.46565,
+        "surprise": -2.23578,
+        "catharsis": 1.85951,
+        "unease": -2.10038,
+        "wit": 0.571,
+        "exhilaration": -1.1337
+      },
+      "delta_with_minus_without": {
+        "tension": 3.1771,
+        "curiosity": 3.2716,
+        "surprise": 4.9122,
+        "catharsis": 2.6522,
+        "unease": 0.9361,
+        "wit": 1.0285,
+        "exhilaration": 3.7256
+      },
+      "mean_intended_delta": 3.9698,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_P6_climax_417",
+      "kind": "planned_payoff",
+      "desc": "S11-12回収：残り1周の鐘・時速45kmスプリント→4分17秒62で基準0.38秒更新 vs 無事完走した",
+      "intended_axes": [
+        "catharsis",
+        "exhilaration"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 1.99966,
+        "curiosity": -0.117,
+        "surprise": 0.2645,
+        "catharsis": 5.88953,
+        "unease": -1.71786,
+        "wit": -1.46742,
+        "exhilaration": 3.86545
+      },
+      "pmi_without": {
+        "tension": -1.42174,
+        "curiosity": -1.97887,
+        "surprise": -1.97013,
+        "catharsis": 3.0789,
+        "unease": -2.23441,
+        "wit": -1.83903,
+        "exhilaration": -1.58478
+      },
+      "delta_with_minus_without": {
+        "tension": 3.4214,
+        "curiosity": 1.8619,
+        "surprise": 2.2346,
+        "catharsis": 2.8106,
+        "unease": 0.5166,
+        "wit": 0.3716,
+        "exhilaration": 5.4502
+      },
+      "mean_intended_delta": 4.1304,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T1_A1_anti_boast",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証①：冒頭で『俺の脚は天才だ、楽勝で勝てる』と自己陶酔独白 vs 現実的賭け金",
+      "intended_axes": [
+        "curiosity",
+        "tension"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -0.44468,
+        "curiosity": -1.26099,
+        "surprise": -1.32511,
+        "catharsis": 2.89331,
+        "unease": -0.96215,
+        "wit": 0.21754,
+        "exhilaration": 2.31547
+      },
+      "pmi_without": {
+        "tension": 2.61074,
+        "curiosity": 1.21431,
+        "surprise": -1.18753,
+        "catharsis": -0.09235,
+        "unease": 0.01652,
+        "wit": -1.69263,
+        "exhilaration": 1.18009
+      },
+      "delta_with_minus_without": {
+        "tension": -3.0554,
+        "curiosity": -2.4753,
+        "surprise": -0.1376,
+        "catharsis": 2.9857,
+        "unease": -0.9787,
+        "wit": 1.9102,
+        "exhilaration": 1.1354
+      },
+      "mean_intended_delta": -2.7653,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T1_A2_anti_rumination",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証②：中盤での長い過去回想・内面反芻停滞 vs 物理検証と行動",
+      "intended_axes": [
+        "tension",
+        "exhilaration",
+        "curiosity"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -1.2411,
+        "curiosity": -0.76538,
+        "surprise": -2.01755,
+        "catharsis": -1.45727,
+        "unease": -1.8765,
+        "wit": -1.86355,
+        "exhilaration": -2.97016
+      },
+      "pmi_without": {
+        "tension": 0.66633,
+        "curiosity": 0.44854,
+        "surprise": -1.01153,
+        "catharsis": 1.0824,
+        "unease": -1.98483,
+        "wit": 0.46021,
+        "exhilaration": 1.38444
+      },
+      "delta_with_minus_without": {
+        "tension": -1.9074,
+        "curiosity": -1.2139,
+        "surprise": -1.006,
+        "catharsis": -2.5397,
+        "unease": 0.1083,
+        "wit": -2.3238,
+        "exhilaration": -4.3546
+      },
+      "mean_intended_delta": -2.492,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T1_A3_anti_ambiguous",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証③：結末の曖昧化（タイムも廃部の行方もぼかして終わる） vs 4分17秒62の明快決着",
+      "intended_axes": [
+        "catharsis",
+        "exhilaration"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 0.05762,
+        "curiosity": -1.19378,
+        "surprise": -1.62882,
+        "catharsis": 0.30392,
+        "unease": -1.94808,
+        "wit": -1.41165,
+        "exhilaration": -2.02742
+      },
+      "pmi_without": {
+        "tension": -0.91354,
+        "curiosity": -0.4216,
+        "surprise": 0.01725,
+        "catharsis": 5.96794,
+        "unease": -1.92208,
+        "wit": 0.18423,
+        "exhilaration": 3.07531
+      },
+      "delta_with_minus_without": {
+        "tension": 0.9712,
+        "curiosity": -0.7722,
+        "surprise": -1.6461,
+        "catharsis": -5.664,
+        "unease": -0.026,
+        "wit": -1.5959,
+        "exhilaration": -5.1027
+      },
+      "mean_intended_delta": -5.3834,
+      "decision": "GUARDRAIL_CONFIRMED"
+    }
+  ],
+  "phase1_refine_loop_inv01": [
+    {
+      "id": "T1_REF1_relay_tactics",
+      "desc": "S10 残り4周の離脱と加速（V1曖昧精神論 → V2物理因果・数値具体化）",
+      "intended_axes": [
+        "surprise",
+        "exhilaration",
+        "catharsis"
+      ],
+      "v1_mean_intended_delta": 0.573,
+      "v1_decision": "PASS_ADOPT",
+      "v2_mean_intended_delta": 4.1883,
+      "v2_decision": "PASS_ADOPT",
+      "refine_gain": 3.6153,
+      "delta_v1": {
+        "tension": -0.3203,
+        "curiosity": 0.7328,
+        "surprise": 1.4334,
+        "catharsis": 0.0841,
+        "unease": 0.1415,
+        "wit": 0.9901,
+        "exhilaration": 0.2016
+      },
+      "delta_v2": {
+        "tension": 4.023,
+        "curiosity": 1.5264,
+        "surprise": 5.8314,
+        "catharsis": 3.8101,
+        "unease": 0.572,
+        "wit": 0.1667,
+        "exhilaration": 2.9233
+      }
+    }
+  ],
+  "expa_wordtag_comparison_fm7": [
+    {
+      "scene_id": "S07",
+      "context": "海沿い自転車競技場の整備ピット",
+      "emotion": "意外性",
+      "focal": "4分23秒40の予選ラップ表",
+      "s_empty": -0.7701,
+      "s_focal": 0.0832,
+      "candidates": [
+        {
+          "slot": "prop",
+          "element": "予備の15Tスプロケットと風速3.4m/sの計測値",
+          "is_causal_prop": true,
+          "s_fx": 0.2807,
+          "delta_m1_vs_f": 0.1976,
+          "delta_m_solo": 0.8946,
+          "status": "amplifies"
+        },
+        {
+          "slot": "attenuator_probe",
+          "element": "派手な花柄のクッション",
+          "is_causal_prop": false,
+          "s_fx": -0.1833,
+          "delta_m1_vs_f": -0.2665,
+          "delta_m_solo": 0.7254,
+          "status": "supports"
+        }
+      ]
+    }
+  ]
+}

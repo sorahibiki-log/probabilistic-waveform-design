@@ -1,0 +1,2556 @@
+{
+  "summary": {
+    "pmi_calls": 246,
+    "pmi_cache_hits": 96,
+    "chat_calls": 10,
+    "prompt_tokens": 235967,
+    "completion_tokens": 17358,
+    "cached_tokens": 201609,
+    "errors": 0,
+    "mean_latency_s": 2.0887,
+    "p95_latency_s": 0.5729,
+    "total_wall_s": 534.708
+  },
+  "calls": [
+    {
+      "kind": "chat",
+      "tag": "gen_arm_f_act1",
+      "latency_s": 42.4735,
+      "prompt_tokens": 831,
+      "completion_tokens": 1570,
+      "chars": 2088
+    },
+    {
+      "kind": "chat",
+      "tag": "gen_arm_f_act2",
+      "latency_s": 51.3797,
+      "prompt_tokens": 2399,
+      "completion_tokens": 1974,
+      "chars": 2623
+    },
+    {
+      "kind": "chat",
+      "tag": "gen_arm_f_act3",
+      "latency_s": 62.3768,
+      "prompt_tokens": 4324,
+      "completion_tokens": 2250,
+      "chars": 3124
+    },
+    {
+      "kind": "chat",
+      "tag": "gen_arm_d1_act1",
+      "latency_s": 77.3181,
+      "prompt_tokens": 2756,
+      "completion_tokens": 2792,
+      "chars": 3718
+    },
+    {
+      "kind": "chat",
+      "tag": "gen_arm_d1_act2",
+      "latency_s": 79.3764,
+      "prompt_tokens": 5682,
+      "completion_tokens": 2951,
+      "chars": 3782
+    },
+    {
+      "kind": "chat",
+      "tag": "gen_arm_d1_act3",
+      "latency_s": 70.4554,
+      "prompt_tokens": 8610,
+      "completion_tokens": 2551,
+      "chars": 3342
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -2.95204,
+      "latency_s": 0.3359,
+      "prompt_tokens": 443,
+      "cached_tokens": 443
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.85984,
+      "latency_s": 0.5854,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -3.22898,
+      "latency_s": 0.1927,
+      "prompt_tokens": 444,
+      "cached_tokens": 444
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.63139,
+      "latency_s": 0.5509,
+      "prompt_tokens": 864,
+      "cached_tokens": 864
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -3.64556,
+      "latency_s": 0.1972,
+      "prompt_tokens": 445,
+      "cached_tokens": 445
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.58932,
+      "latency_s": 0.544,
+      "prompt_tokens": 865,
+      "cached_tokens": 865
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -2.07954,
+      "latency_s": 0.2024,
+      "prompt_tokens": 443,
+      "cached_tokens": 443
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.19343,
+      "latency_s": 0.5166,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -2.47185,
+      "latency_s": 0.205,
+      "prompt_tokens": 449,
+      "cached_tokens": 449
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -1.19628,
+      "latency_s": 0.5338,
+      "prompt_tokens": 869,
+      "cached_tokens": 869
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -2.96994,
+      "latency_s": 0.195,
+      "prompt_tokens": 449,
+      "cached_tokens": 449
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S01",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.58208,
+      "latency_s": 0.5248,
+      "prompt_tokens": 869,
+      "cached_tokens": 869
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.13886,
+      "latency_s": 0.5058,
+      "prompt_tokens": 809,
+      "cached_tokens": 809
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.27382,
+      "latency_s": 0.4981,
+      "prompt_tokens": 810,
+      "cached_tokens": 810
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.53603,
+      "latency_s": 0.4743,
+      "prompt_tokens": 811,
+      "cached_tokens": 811
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.18149,
+      "latency_s": 0.4737,
+      "prompt_tokens": 809,
+      "cached_tokens": 809
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.71878,
+      "latency_s": 0.5015,
+      "prompt_tokens": 815,
+      "cached_tokens": 815
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S02",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.64951,
+      "latency_s": 0.4937,
+      "prompt_tokens": 815,
+      "cached_tokens": 815
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.45651,
+      "latency_s": 0.4542,
+      "prompt_tokens": 792,
+      "cached_tokens": 792
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.30858,
+      "latency_s": 0.4498,
+      "prompt_tokens": 793,
+      "cached_tokens": 793
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.29006,
+      "latency_s": 0.437,
+      "prompt_tokens": 794,
+      "cached_tokens": 794
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.09931,
+      "latency_s": 0.4389,
+      "prompt_tokens": 792,
+      "cached_tokens": 792
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.83822,
+      "latency_s": 0.5013,
+      "prompt_tokens": 798,
+      "cached_tokens": 798
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S03",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.61238,
+      "latency_s": 0.4955,
+      "prompt_tokens": 798,
+      "cached_tokens": 798
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.03028,
+      "latency_s": 0.5018,
+      "prompt_tokens": 840,
+      "cached_tokens": 840
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.96561,
+      "latency_s": 0.4798,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.90817,
+      "latency_s": 0.4953,
+      "prompt_tokens": 842,
+      "cached_tokens": 842
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.12696,
+      "latency_s": 0.4959,
+      "prompt_tokens": 840,
+      "cached_tokens": 840
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.56085,
+      "latency_s": 0.5002,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S04",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.29422,
+      "latency_s": 0.4794,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.24862,
+      "latency_s": 0.5077,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.09325,
+      "latency_s": 0.4805,
+      "prompt_tokens": 847,
+      "cached_tokens": 847
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.12213,
+      "latency_s": 0.4802,
+      "prompt_tokens": 848,
+      "cached_tokens": 848
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.69086,
+      "latency_s": 0.4817,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.98462,
+      "latency_s": 0.5193,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S05",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.57566,
+      "latency_s": 0.5356,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.81662,
+      "latency_s": 0.5012,
+      "prompt_tokens": 836,
+      "cached_tokens": 836
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.48664,
+      "latency_s": 0.4793,
+      "prompt_tokens": 837,
+      "cached_tokens": 837
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.96332,
+      "latency_s": 0.4805,
+      "prompt_tokens": 838,
+      "cached_tokens": 838
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.10219,
+      "latency_s": 0.4811,
+      "prompt_tokens": 836,
+      "cached_tokens": 836
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.40445,
+      "latency_s": 0.4794,
+      "prompt_tokens": 842,
+      "cached_tokens": 842
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S06",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.27579,
+      "latency_s": 0.4913,
+      "prompt_tokens": 842,
+      "cached_tokens": 842
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.79275,
+      "latency_s": 0.547,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.60792,
+      "latency_s": 0.5286,
+      "prompt_tokens": 855,
+      "cached_tokens": 855
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.38091,
+      "latency_s": 0.5125,
+      "prompt_tokens": 856,
+      "cached_tokens": 856
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 1.03749,
+      "latency_s": 0.4954,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.71519,
+      "latency_s": 0.543,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S07",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.30762,
+      "latency_s": 0.509,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.20775,
+      "latency_s": 0.5147,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.9035,
+      "latency_s": 0.4784,
+      "prompt_tokens": 853,
+      "cached_tokens": 853
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.71665,
+      "latency_s": 0.4838,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.34224,
+      "latency_s": 0.5035,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.06817,
+      "latency_s": 0.5302,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S08",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.55152,
+      "latency_s": 0.5085,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.1274,
+      "latency_s": 0.5001,
+      "prompt_tokens": 844,
+      "cached_tokens": 844
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.19852,
+      "latency_s": 0.4802,
+      "prompt_tokens": 845,
+      "cached_tokens": 845
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.60228,
+      "latency_s": 0.4797,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.32551,
+      "latency_s": 0.504,
+      "prompt_tokens": 844,
+      "cached_tokens": 844
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.07304,
+      "latency_s": 0.4948,
+      "prompt_tokens": 850,
+      "cached_tokens": 850
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S09",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.04136,
+      "latency_s": 0.4929,
+      "prompt_tokens": 850,
+      "cached_tokens": 850
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.83746,
+      "latency_s": 0.4881,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.00964,
+      "latency_s": 0.4782,
+      "prompt_tokens": 842,
+      "cached_tokens": 842
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.01768,
+      "latency_s": 0.5034,
+      "prompt_tokens": 843,
+      "cached_tokens": 843
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.49827,
+      "latency_s": 0.5004,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -1.02933,
+      "latency_s": 0.48,
+      "prompt_tokens": 847,
+      "cached_tokens": 847
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S10",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.24259,
+      "latency_s": 0.5322,
+      "prompt_tokens": 847,
+      "cached_tokens": 847
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.20285,
+      "latency_s": 0.5031,
+      "prompt_tokens": 822,
+      "cached_tokens": 822
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.16858,
+      "latency_s": 0.4897,
+      "prompt_tokens": 823,
+      "cached_tokens": 823
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.2718,
+      "latency_s": 0.4968,
+      "prompt_tokens": 824,
+      "cached_tokens": 824
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.34707,
+      "latency_s": 0.4768,
+      "prompt_tokens": 822,
+      "cached_tokens": 822
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.99418,
+      "latency_s": 0.4781,
+      "prompt_tokens": 828,
+      "cached_tokens": 828
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S11",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.73443,
+      "latency_s": 0.4772,
+      "prompt_tokens": 828,
+      "cached_tokens": 828
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.16041,
+      "latency_s": 0.4878,
+      "prompt_tokens": 837,
+      "cached_tokens": 837
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.99238,
+      "latency_s": 0.5031,
+      "prompt_tokens": 838,
+      "cached_tokens": 838
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.06409,
+      "latency_s": 0.522,
+      "prompt_tokens": 839,
+      "cached_tokens": 839
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.35946,
+      "latency_s": 0.479,
+      "prompt_tokens": 837,
+      "cached_tokens": 837
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.25563,
+      "latency_s": 0.5167,
+      "prompt_tokens": 843,
+      "cached_tokens": 843
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_f_S12",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.49269,
+      "latency_s": 0.5232,
+      "prompt_tokens": 843,
+      "cached_tokens": 843
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.02111,
+      "latency_s": 0.5531,
+      "prompt_tokens": 874,
+      "cached_tokens": 874
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.45479,
+      "latency_s": 0.511,
+      "prompt_tokens": 875,
+      "cached_tokens": 875
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.59041,
+      "latency_s": 0.5106,
+      "prompt_tokens": 876,
+      "cached_tokens": 876
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.03509,
+      "latency_s": 0.4786,
+      "prompt_tokens": 874,
+      "cached_tokens": 874
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.2811,
+      "latency_s": 0.5166,
+      "prompt_tokens": 880,
+      "cached_tokens": 880
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S01",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.60548,
+      "latency_s": 0.5086,
+      "prompt_tokens": 880,
+      "cached_tokens": 880
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.08206,
+      "latency_s": 0.5424,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.09626,
+      "latency_s": 0.4798,
+      "prompt_tokens": 847,
+      "cached_tokens": 847
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.86574,
+      "latency_s": 0.4765,
+      "prompt_tokens": 848,
+      "cached_tokens": 848
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.30562,
+      "latency_s": 0.4889,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.60024,
+      "latency_s": 0.4776,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S02",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.08101,
+      "latency_s": 0.4783,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.51249,
+      "latency_s": 0.487,
+      "prompt_tokens": 851,
+      "cached_tokens": 851
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.06756,
+      "latency_s": 0.4758,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.29974,
+      "latency_s": 0.4771,
+      "prompt_tokens": 853,
+      "cached_tokens": 853
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.18648,
+      "latency_s": 0.4756,
+      "prompt_tokens": 851,
+      "cached_tokens": 851
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.01274,
+      "latency_s": 0.5042,
+      "prompt_tokens": 857,
+      "cached_tokens": 857
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S03",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.57041,
+      "latency_s": 0.5013,
+      "prompt_tokens": 857,
+      "cached_tokens": 857
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.00796,
+      "latency_s": 0.4943,
+      "prompt_tokens": 835,
+      "cached_tokens": 835
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.85542,
+      "latency_s": 0.4918,
+      "prompt_tokens": 836,
+      "cached_tokens": 836
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.20776,
+      "latency_s": 0.4966,
+      "prompt_tokens": 837,
+      "cached_tokens": 837
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.28026,
+      "latency_s": 0.4947,
+      "prompt_tokens": 835,
+      "cached_tokens": 835
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.407,
+      "latency_s": 0.4973,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S04",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.75151,
+      "latency_s": 0.4934,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.4526,
+      "latency_s": 0.5491,
+      "prompt_tokens": 878,
+      "cached_tokens": 878
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.9025,
+      "latency_s": 0.5109,
+      "prompt_tokens": 879,
+      "cached_tokens": 879
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.56969,
+      "latency_s": 0.5378,
+      "prompt_tokens": 880,
+      "cached_tokens": 880
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.15283,
+      "latency_s": 0.4792,
+      "prompt_tokens": 878,
+      "cached_tokens": 878
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -1.21184,
+      "latency_s": 0.5178,
+      "prompt_tokens": 884,
+      "cached_tokens": 884
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S05",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 1.17581,
+      "latency_s": 0.5366,
+      "prompt_tokens": 884,
+      "cached_tokens": 884
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 1.05297,
+      "latency_s": 0.6395,
+      "prompt_tokens": 857,
+      "cached_tokens": 857
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.40975,
+      "latency_s": 0.5105,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.36225,
+      "latency_s": 0.5288,
+      "prompt_tokens": 859,
+      "cached_tokens": 859
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.43742,
+      "latency_s": 0.479,
+      "prompt_tokens": 857,
+      "cached_tokens": 857
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.35535,
+      "latency_s": 0.5182,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S06",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.5231,
+      "latency_s": 0.5334,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.58815,
+      "latency_s": 0.563,
+      "prompt_tokens": 876,
+      "cached_tokens": 876
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.21421,
+      "latency_s": 0.5139,
+      "prompt_tokens": 877,
+      "cached_tokens": 877
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.55463,
+      "latency_s": 0.5343,
+      "prompt_tokens": 878,
+      "cached_tokens": 878
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.06801,
+      "latency_s": 0.496,
+      "prompt_tokens": 876,
+      "cached_tokens": 876
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.49154,
+      "latency_s": 0.5345,
+      "prompt_tokens": 882,
+      "cached_tokens": 882
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S07",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.21115,
+      "latency_s": 0.508,
+      "prompt_tokens": 882,
+      "cached_tokens": 882
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 1.13405,
+      "latency_s": 0.534,
+      "prompt_tokens": 871,
+      "cached_tokens": 871
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.37993,
+      "latency_s": 0.536,
+      "prompt_tokens": 872,
+      "cached_tokens": 872
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.36822,
+      "latency_s": 0.5114,
+      "prompt_tokens": 873,
+      "cached_tokens": 873
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.28644,
+      "latency_s": 0.493,
+      "prompt_tokens": 871,
+      "cached_tokens": 871
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 1.20029,
+      "latency_s": 0.536,
+      "prompt_tokens": 877,
+      "cached_tokens": 877
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S08",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.36364,
+      "latency_s": 0.5086,
+      "prompt_tokens": 877,
+      "cached_tokens": 877
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.83853,
+      "latency_s": 0.5702,
+      "prompt_tokens": 868,
+      "cached_tokens": 868
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.01241,
+      "latency_s": 0.5106,
+      "prompt_tokens": 869,
+      "cached_tokens": 869
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.07117,
+      "latency_s": 0.5105,
+      "prompt_tokens": 870,
+      "cached_tokens": 870
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.27086,
+      "latency_s": 0.5076,
+      "prompt_tokens": 868,
+      "cached_tokens": 868
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.04705,
+      "latency_s": 0.5169,
+      "prompt_tokens": 874,
+      "cached_tokens": 874
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S09",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.63425,
+      "latency_s": 0.5357,
+      "prompt_tokens": 874,
+      "cached_tokens": 874
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.09394,
+      "latency_s": 0.5322,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.57824,
+      "latency_s": 0.5105,
+      "prompt_tokens": 853,
+      "cached_tokens": 853
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.60877,
+      "latency_s": 0.5246,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.07723,
+      "latency_s": 0.4835,
+      "prompt_tokens": 852,
+      "cached_tokens": 852
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.11007,
+      "latency_s": 0.516,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S10",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.18019,
+      "latency_s": 0.509,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.34238,
+      "latency_s": 0.5729,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.42737,
+      "latency_s": 0.511,
+      "prompt_tokens": 859,
+      "cached_tokens": 859
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.05926,
+      "latency_s": 0.5114,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.1661,
+      "latency_s": 0.4954,
+      "prompt_tokens": 858,
+      "cached_tokens": 858
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.09435,
+      "latency_s": 0.5166,
+      "prompt_tokens": 864,
+      "cached_tokens": 864
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S11",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.50949,
+      "latency_s": 0.5359,
+      "prompt_tokens": 864,
+      "cached_tokens": 864
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.66464,
+      "latency_s": 0.5126,
+      "prompt_tokens": 840,
+      "cached_tokens": 840
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.20671,
+      "latency_s": 0.4915,
+      "prompt_tokens": 841,
+      "cached_tokens": 841
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.99949,
+      "latency_s": 0.5141,
+      "prompt_tokens": 842,
+      "cached_tokens": 842
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.00525,
+      "latency_s": 0.4918,
+      "prompt_tokens": 840,
+      "cached_tokens": 840
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.71623,
+      "latency_s": 0.5318,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d1_S12",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.44516,
+      "latency_s": 0.5071,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.28689,
+      "latency_s": 0.466,
+      "prompt_tokens": 802,
+      "cached_tokens": 802
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.72295,
+      "latency_s": 0.4331,
+      "prompt_tokens": 803,
+      "cached_tokens": 803
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.57237,
+      "latency_s": 0.4716,
+      "prompt_tokens": 804,
+      "cached_tokens": 804
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.6487,
+      "latency_s": 0.4327,
+      "prompt_tokens": 802,
+      "cached_tokens": 802
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.20169,
+      "latency_s": 0.435,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.64572,
+      "latency_s": 0.4343,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.18073,
+      "latency_s": 0.4534,
+      "prompt_tokens": 795,
+      "cached_tokens": 795
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.03223,
+      "latency_s": 0.4327,
+      "prompt_tokens": 796,
+      "cached_tokens": 796
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.69286,
+      "latency_s": 0.4344,
+      "prompt_tokens": 797,
+      "cached_tokens": 797
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.71385,
+      "latency_s": 0.4321,
+      "prompt_tokens": 795,
+      "cached_tokens": 795
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.12828,
+      "latency_s": 0.4333,
+      "prompt_tokens": 801,
+      "cached_tokens": 801
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF1_S01_stakes_and_keystone_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 1.01756,
+      "latency_s": 0.4338,
+      "prompt_tokens": 801,
+      "cached_tokens": 801
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.47849,
+      "latency_s": 0.4492,
+      "prompt_tokens": 783,
+      "cached_tokens": 783
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.40496,
+      "latency_s": 0.4313,
+      "prompt_tokens": 784,
+      "cached_tokens": 784
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.50121,
+      "latency_s": 0.4506,
+      "prompt_tokens": 785,
+      "cached_tokens": 785
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.14884,
+      "latency_s": 0.4485,
+      "prompt_tokens": 783,
+      "cached_tokens": 783
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.6826,
+      "latency_s": 0.4498,
+      "prompt_tokens": 789,
+      "cached_tokens": 789
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.79918,
+      "latency_s": 0.452,
+      "prompt_tokens": 789,
+      "cached_tokens": 789
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.09652,
+      "latency_s": 0.4287,
+      "prompt_tokens": 770,
+      "cached_tokens": 770
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.05569,
+      "latency_s": 0.4282,
+      "prompt_tokens": 771,
+      "cached_tokens": 771
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.39026,
+      "latency_s": 0.4409,
+      "prompt_tokens": 772,
+      "cached_tokens": 772
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.43424,
+      "latency_s": 0.429,
+      "prompt_tokens": 770,
+      "cached_tokens": 770
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 1.04242,
+      "latency_s": 0.4334,
+      "prompt_tokens": 776,
+      "cached_tokens": 776
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF2_S02_numeric_acoustic_specs_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.03252,
+      "latency_s": 0.4566,
+      "prompt_tokens": 776,
+      "cached_tokens": 776
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.71551,
+      "latency_s": 0.4506,
+      "prompt_tokens": 792,
+      "cached_tokens": 792
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.37564,
+      "latency_s": 0.4366,
+      "prompt_tokens": 793,
+      "cached_tokens": 793
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.1123,
+      "latency_s": 0.4499,
+      "prompt_tokens": 794,
+      "cached_tokens": 794
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.04325,
+      "latency_s": 0.4334,
+      "prompt_tokens": 792,
+      "cached_tokens": 792
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 1.16785,
+      "latency_s": 0.4727,
+      "prompt_tokens": 798,
+      "cached_tokens": 798
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.92249,
+      "latency_s": 0.4976,
+      "prompt_tokens": 798,
+      "cached_tokens": 798
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.32006,
+      "latency_s": 0.496,
+      "prompt_tokens": 803,
+      "cached_tokens": 803
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.78528,
+      "latency_s": 0.4776,
+      "prompt_tokens": 804,
+      "cached_tokens": 804
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.87036,
+      "latency_s": 0.4752,
+      "prompt_tokens": 805,
+      "cached_tokens": 805
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.55773,
+      "latency_s": 0.4782,
+      "prompt_tokens": 803,
+      "cached_tokens": 803
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.00763,
+      "latency_s": 0.4738,
+      "prompt_tokens": 809,
+      "cached_tokens": 809
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.01498,
+      "latency_s": 0.4714,
+      "prompt_tokens": 809,
+      "cached_tokens": 809
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.57891,
+      "latency_s": 0.4658,
+      "prompt_tokens": 802,
+      "cached_tokens": 802
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.09589,
+      "latency_s": 0.434,
+      "prompt_tokens": 803,
+      "cached_tokens": 803
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.18083,
+      "latency_s": 0.4344,
+      "prompt_tokens": 804,
+      "cached_tokens": 804
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.12573,
+      "latency_s": 0.4516,
+      "prompt_tokens": 802,
+      "cached_tokens": 802
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.3737,
+      "latency_s": 0.4334,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.50495,
+      "latency_s": 0.4845,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.21521,
+      "latency_s": 0.473,
+      "prompt_tokens": 812,
+      "cached_tokens": 812
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.80335,
+      "latency_s": 0.4721,
+      "prompt_tokens": 813,
+      "cached_tokens": 813
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.40336,
+      "latency_s": 0.4739,
+      "prompt_tokens": 814,
+      "cached_tokens": 814
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.51834,
+      "latency_s": 0.4725,
+      "prompt_tokens": 812,
+      "cached_tokens": 812
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.6396,
+      "latency_s": 0.4777,
+      "prompt_tokens": 818,
+      "cached_tokens": 818
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF4_S08_understage_unease_props_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.35292,
+      "latency_s": 0.474,
+      "prompt_tokens": 818,
+      "cached_tokens": 818
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.85376,
+      "latency_s": 0.4515,
+      "prompt_tokens": 783,
+      "cached_tokens": 783
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.91596,
+      "latency_s": 0.4325,
+      "prompt_tokens": 784,
+      "cached_tokens": 784
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.08338,
+      "latency_s": 0.4318,
+      "prompt_tokens": 785,
+      "cached_tokens": 785
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.28907,
+      "latency_s": 0.4348,
+      "prompt_tokens": 783,
+      "cached_tokens": 783
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.02454,
+      "latency_s": 0.4505,
+      "prompt_tokens": 789,
+      "cached_tokens": 789
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.68443,
+      "latency_s": 0.4329,
+      "prompt_tokens": 789,
+      "cached_tokens": 789
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.16326,
+      "latency_s": 0.441,
+      "prompt_tokens": 735,
+      "cached_tokens": 735
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.3336,
+      "latency_s": 0.4443,
+      "prompt_tokens": 736,
+      "cached_tokens": 736
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.36527,
+      "latency_s": 0.4262,
+      "prompt_tokens": 737,
+      "cached_tokens": 737
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.0842,
+      "latency_s": 0.4473,
+      "prompt_tokens": 735,
+      "cached_tokens": 735
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.80436,
+      "latency_s": 0.427,
+      "prompt_tokens": 741,
+      "cached_tokens": 741
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d1_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.51529,
+      "latency_s": 0.4314,
+      "prompt_tokens": 741,
+      "cached_tokens": 741
+    },
+    {
+      "kind": "chat",
+      "tag": "revise_arm_d2_S02",
+      "latency_s": 5.635,
+      "prompt_tokens": 2588,
+      "completion_tokens": 703,
+      "chars": 904
+    },
+    {
+      "kind": "chat",
+      "tag": "revise_arm_d2_S06",
+      "latency_s": 7.8864,
+      "prompt_tokens": 2607,
+      "completion_tokens": 807,
+      "chars": 971
+    },
+    {
+      "kind": "chat",
+      "tag": "revise_arm_d2_S11",
+      "latency_s": 14.4809,
+      "prompt_tokens": 2627,
+      "completion_tokens": 840,
+      "chars": 1039
+    },
+    {
+      "kind": "chat",
+      "tag": "revise_arm_d2_S12",
+      "latency_s": 4.6718,
+      "prompt_tokens": 1934,
+      "completion_tokens": 674,
+      "chars": 853
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.58326,
+      "latency_s": 0.6216,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.69411,
+      "latency_s": 0.5045,
+      "prompt_tokens": 855,
+      "cached_tokens": 855
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.59203,
+      "latency_s": 0.5255,
+      "prompt_tokens": 856,
+      "cached_tokens": 856
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.29868,
+      "latency_s": 0.4836,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.14277,
+      "latency_s": 0.5236,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S06",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.0726,
+      "latency_s": 0.5321,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.27112,
+      "latency_s": 0.5559,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.34791,
+      "latency_s": 0.5349,
+      "prompt_tokens": 864,
+      "cached_tokens": 864
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.48697,
+      "latency_s": 0.5272,
+      "prompt_tokens": 865,
+      "cached_tokens": 865
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.05732,
+      "latency_s": 0.5166,
+      "prompt_tokens": 863,
+      "cached_tokens": 863
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.13646,
+      "latency_s": 0.5327,
+      "prompt_tokens": 869,
+      "cached_tokens": 869
+    },
+    {
+      "kind": "pmi",
+      "tag": "eval_arm_d2_S11",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.04467,
+      "latency_s": 0.5063,
+      "prompt_tokens": 869,
+      "cached_tokens": 869
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.78783,
+      "latency_s": 0.4635,
+      "prompt_tokens": 788,
+      "cached_tokens": 788
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.34887,
+      "latency_s": 0.4601,
+      "prompt_tokens": 789,
+      "cached_tokens": 789
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.11214,
+      "latency_s": 0.4333,
+      "prompt_tokens": 790,
+      "cached_tokens": 790
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.17779,
+      "latency_s": 0.4317,
+      "prompt_tokens": 788,
+      "cached_tokens": 788
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.26643,
+      "latency_s": 0.471,
+      "prompt_tokens": 794,
+      "cached_tokens": 794
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -1.05783,
+      "latency_s": 0.4707,
+      "prompt_tokens": 794,
+      "cached_tokens": 794
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.40222,
+      "latency_s": 0.5142,
+      "prompt_tokens": 799,
+      "cached_tokens": 799
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 1.03227,
+      "latency_s": 0.4905,
+      "prompt_tokens": 800,
+      "cached_tokens": 800
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.27132,
+      "latency_s": 0.4765,
+      "prompt_tokens": 801,
+      "cached_tokens": 801
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.65587,
+      "latency_s": 0.4833,
+      "prompt_tokens": 799,
+      "cached_tokens": 799
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.0495,
+      "latency_s": 0.4986,
+      "prompt_tokens": 805,
+      "cached_tokens": 805
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF3_S06_storm_blackout_hum_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.85843,
+      "latency_s": 0.4923,
+      "prompt_tokens": 805,
+      "cached_tokens": 805
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.45738,
+      "latency_s": 0.4638,
+      "prompt_tokens": 795,
+      "cached_tokens": 795
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.37645,
+      "latency_s": 0.4333,
+      "prompt_tokens": 796,
+      "cached_tokens": 796
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.55224,
+      "latency_s": 0.4324,
+      "prompt_tokens": 797,
+      "cached_tokens": 797
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -0.0642,
+      "latency_s": 0.4532,
+      "prompt_tokens": 795,
+      "cached_tokens": 795
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.4927,
+      "latency_s": 0.4741,
+      "prompt_tokens": 801,
+      "cached_tokens": 801
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.10524,
+      "latency_s": 0.4839,
+      "prompt_tokens": 801,
+      "cached_tokens": 801
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.00549,
+      "latency_s": 0.4524,
+      "prompt_tokens": 738,
+      "cached_tokens": 738
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.52931,
+      "latency_s": 0.45,
+      "prompt_tokens": 739,
+      "cached_tokens": 739
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.08082,
+      "latency_s": 0.4452,
+      "prompt_tokens": 740,
+      "cached_tokens": 740
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.11633,
+      "latency_s": 0.4571,
+      "prompt_tokens": 738,
+      "cached_tokens": 738
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.4801,
+      "latency_s": 0.4468,
+      "prompt_tokens": 744,
+      "cached_tokens": 744
+    },
+    {
+      "kind": "pmi",
+      "tag": "arm_d2_CF5_S11_climax_dialogue_to_rumination_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.45919,
+      "latency_s": 0.449,
+      "prompt_tokens": 744,
+      "cached_tokens": 744
+    }
+  ]
+}

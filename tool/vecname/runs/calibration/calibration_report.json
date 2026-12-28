@@ -1,0 +1,151 @@
+{
+  "cross_script_pair_wins": 7,
+  "cross_script_pair_total": 7,
+  "cross_script_pass": true,
+  "attenuator_negative_count": 5,
+  "attenuator_total": 5,
+  "attenuator_pass": true,
+  "framing_spearman_rho": 0.8418,
+  "framing_pass": true,
+  "pair_details": [
+    {
+      "context": "高級ホテルのロビー",
+      "target": "高級",
+      "positive": "キャビア",
+      "negative": "大根",
+      "pos_score": 4.9773,
+      "neg_score": -2.9629,
+      "margin": 7.9402,
+      "win": true
+    },
+    {
+      "context": "高級ホテルのロビー",
+      "target": "高級",
+      "positive": "ダイヤモンド",
+      "negative": "雑巾",
+      "pos_score": 4.6941,
+      "neg_score": -3.7244,
+      "margin": 8.4185,
+      "win": true
+    },
+    {
+      "context": "高級ホテルのロビー",
+      "target": "高級",
+      "positive": "シャンパン",
+      "negative": "割り箸",
+      "pos_score": 3.7242,
+      "neg_score": -3.0724,
+      "margin": 6.7966,
+      "win": true
+    },
+    {
+      "context": "夜の街角",
+      "target": "かっこいい",
+      "positive": "日本刀",
+      "negative": "ほうれん草",
+      "pos_score": 2.7233,
+      "neg_score": -3.6188,
+      "margin": 6.3421,
+      "win": true
+    },
+    {
+      "context": "夜の街角",
+      "target": "かっこいい",
+      "positive": "黒革のコート",
+      "negative": "消しゴム",
+      "pos_score": 3.9436,
+      "neg_score": -3.1841,
+      "margin": 7.1276,
+      "win": true
+    },
+    {
+      "context": "放課後の教室",
+      "target": "かわいい",
+      "positive": "パンダ",
+      "negative": "洗濯物",
+      "pos_score": 3.3468,
+      "neg_score": -3.7625,
+      "margin": 7.1093,
+      "win": true
+    },
+    {
+      "context": "放課後の教室",
+      "target": "かわいい",
+      "positive": "子猫",
+      "negative": "どぶネズミ",
+      "pos_score": 3.4013,
+      "neg_score": -3.7613,
+      "margin": 7.1626,
+      "win": true
+    }
+  ],
+  "attenuator_details": [
+    {
+      "context": "強風の吹く灯台の展望台",
+      "focal": "トレンチコート",
+      "attenuator": "派手なパーティーハット",
+      "target": "かっこいい",
+      "focal_score": 3.696,
+      "with_att_score": 0.131,
+      "delta_m": -3.565,
+      "detected_negative": true
+    },
+    {
+      "context": "閉館後の自然史博物館の展示室",
+      "focal": "真鍮の天球儀",
+      "attenuator": "汚れた雑巾",
+      "target": "高級",
+      "focal_score": 2.092,
+      "with_att_score": 0.3979,
+      "delta_m": -1.6941,
+      "detected_negative": true
+    },
+    {
+      "context": "朝のパン屋の裏庭",
+      "focal": "文鳥",
+      "attenuator": "錆びた空き缶",
+      "target": "かわいい",
+      "focal_score": 2.7245,
+      "with_att_score": 1.374,
+      "delta_m": -1.3505,
+      "detected_negative": true
+    },
+    {
+      "context": "始発前の無人駅のホーム",
+      "focal": "古びた切符",
+      "attenuator": "派手なプラスチックのメガホン",
+      "target": "切ない",
+      "focal_score": 2.7233,
+      "with_att_score": 1.0022,
+      "delta_m": -1.7211,
+      "detected_negative": true
+    },
+    {
+      "context": "始発前の無人駅のホーム",
+      "focal": "古びた切符",
+      "attenuator": "騒がしい工事のドリル音",
+      "target": "切ない",
+      "focal_score": 2.7233,
+      "with_att_score": 1.421,
+      "delta_m": -1.3022,
+      "detected_negative": true
+    }
+  ],
+  "server_url": "http://127.0.0.1:8080",
+  "server_health": {
+    "status": "ok"
+  },
+  "model": "/home/author/models/Muse-Glimmer-1.5-30B-heretic-v2-GGUF/Muse-Glimmer-1.5-30B-heretic-v2-Q4_K_M.gguf",
+  "telemetry": {
+    "pmi_calls": 37,
+    "pmi_cache_hits": 1,
+    "chat_calls": 0,
+    "prompt_tokens": 7714,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "pmi_latency_mean_sec": 0.2554,
+    "pmi_latency_p95_sec": 0.2704,
+    "chat_latency_mean_sec": 0.0,
+    "error_count": 0
+  }
+}

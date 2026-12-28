@@ -1,0 +1,8 @@
+# code/ （実験パイプライン）の依存パッケージ
+networkx
+numpy
+scipy
+requests
+
+# tool/vecname の YAML 入力機能で使用（vecname 本体は標準ライブラリのみでも動作する）
+PyYAML>=6.0

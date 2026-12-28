@@ -1,0 +1,482 @@
+{
+  "work_id": "t3_orbital_docking",
+  "title": "軌道高度三百八十キロの余熱 ― 無人補給船ドッキング復旧の九十分",
+  "axes_measured": [
+    "tension",
+    "curiosity",
+    "surprise",
+    "catharsis",
+    "unease",
+    "wit",
+    "awe"
+  ],
+  "target_independence_check": {
+    "vs_expb_nisen_doka": {
+      "cosine_z_shape": -0.1173,
+      "mean_per_axis_pearson_r": -0.1173,
+      "per_axis_pearson_r": {
+        "tension": -0.065,
+        "curiosity": -0.1821,
+        "surprise": -0.3576,
+        "catharsis": -0.2981,
+        "unease": 0.5421,
+        "wit": -0.3431
+      }
+    },
+    "vs_expb_osoroshiki_sakugo": {
+      "cosine_z_shape": -0.0278,
+      "mean_per_axis_pearson_r": -0.0278,
+      "per_axis_pearson_r": {
+        "tension": -0.0551,
+        "curiosity": 0.1294,
+        "surprise": -0.5387,
+        "catharsis": 0.4693,
+        "unease": -0.3018,
+        "wit": 0.1303
+      }
+    },
+    "vs_expc_thirteenth_tuning_fork": {
+      "cosine_z_shape": 0.1769,
+      "mean_per_axis_pearson_r": 0.1769,
+      "per_axis_pearson_r": {
+        "tension": 0.4088,
+        "curiosity": 0.1239,
+        "surprise": -0.4251,
+        "catharsis": 0.5247,
+        "unease": 0.1617,
+        "wit": 0.2675
+      }
+    },
+    "vs_t1_cycling_pursuit": {
+      "cosine_z_shape": 0.1152,
+      "mean_per_axis_pearson_r": 0.1152
+    },
+    "vs_t2_bookbindery_drama": {
+      "cosine_z_shape": 0.1331,
+      "mean_per_axis_pearson_r": 0.1331
+    }
+  },
+  "phase1_pre_design_probes": [
+    {
+      "id": "T3_P1_orbit_alarm",
+      "kind": "planned_keystone",
+      "desc": "S01賭け金：高度380km・自動ドッキング中断・残り90分・バッテリー62% vs 通常の軌道観測",
+      "intended_axes": [
+        "tension",
+        "unease",
+        "awe"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 3.30834,
+        "curiosity": 0.65185,
+        "surprise": -0.35821,
+        "catharsis": 0.104,
+        "unease": 1.40028,
+        "wit": -1.69796,
+        "awe": 1.18764
+      },
+      "pmi_without": {
+        "tension": -1.70175,
+        "curiosity": -2.14565,
+        "surprise": -3.01319,
+        "catharsis": -0.83378,
+        "unease": -2.66633,
+        "wit": -2.41442,
+        "awe": -2.47859
+      },
+      "delta_with_minus_without": {
+        "tension": 5.0101,
+        "curiosity": 2.7975,
+        "surprise": 2.655,
+        "catharsis": 0.9378,
+        "unease": 4.0666,
+        "wit": 0.7165,
+        "awe": 3.6662
+      },
+      "mean_intended_delta": 4.2476,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_P2_white_particles",
+      "kind": "planned_keystone",
+      "desc": "S02不穏記号：無人補給船から規則的に噴き出す白い微粒子と微かな傾斜 vs 正常な外装映像",
+      "intended_axes": [
+        "unease",
+        "curiosity",
+        "surprise"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 3.17326,
+        "curiosity": 3.77933,
+        "surprise": 2.58801,
+        "catharsis": 0.12577,
+        "unease": 2.80102,
+        "wit": -2.01236,
+        "awe": 4.36431
+      },
+      "pmi_without": {
+        "tension": -1.531,
+        "curiosity": -2.37178,
+        "surprise": -2.80531,
+        "catharsis": -0.64367,
+        "unease": -1.97988,
+        "wit": -2.08692,
+        "awe": -2.12563
+      },
+      "delta_with_minus_without": {
+        "tension": 4.7043,
+        "curiosity": 6.1511,
+        "surprise": 5.3933,
+        "catharsis": 0.7694,
+        "unease": 4.7809,
+        "wit": 0.0746,
+        "awe": 6.4899
+      },
+      "mean_intended_delta": 5.4418,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_P3_trough_delay_joke",
+      "kind": "planned_trough",
+      "desc": "S03意図的溜め：地球の影3分間の冷却待ち・0.8秒遅延の宇宙食ジョーク vs 警報鳴りっぱなしの焦燥",
+      "intended_axes": [
+        "wit"
+      ],
+      "suppress_axes": [
+        "tension",
+        "unease"
+      ],
+      "pmi_with": {
+        "tension": -0.98594,
+        "curiosity": -0.1856,
+        "surprise": -0.10181,
+        "catharsis": 1.32562,
+        "unease": -2.71531,
+        "wit": 3.81491,
+        "awe": -0.40308
+      },
+      "pmi_without": {
+        "tension": 3.58448,
+        "curiosity": 0.51619,
+        "surprise": -0.25008,
+        "catharsis": -0.45195,
+        "unease": 3.10144,
+        "wit": -1.53083,
+        "awe": 1.00538
+      },
+      "delta_with_minus_without": {
+        "tension": -4.5704,
+        "curiosity": -0.7018,
+        "surprise": 0.1483,
+        "catharsis": 1.7776,
+        "unease": -5.8168,
+        "wit": 5.3457,
+        "awe": -1.4085
+      },
+      "mean_intended_delta": 5.3457,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_P4_sunrise_ice_plume",
+      "kind": "planned_amplifier",
+      "desc": "S04転換：軌道夜明けの太陽光で虹色に光る氷結晶昇華プルーム発見 vs 単なる塵の確認",
+      "intended_axes": [
+        "surprise",
+        "curiosity",
+        "awe"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 0.11647,
+        "curiosity": 2.33244,
+        "surprise": 1.98379,
+        "catharsis": 4.58378,
+        "unease": -1.54046,
+        "wit": -0.94686,
+        "awe": 4.20636
+      },
+      "pmi_without": {
+        "tension": -0.85141,
+        "curiosity": -1.63978,
+        "surprise": -1.65262,
+        "catharsis": 0.79212,
+        "unease": -1.56616,
+        "wit": -0.65756,
+        "awe": -1.60017
+      },
+      "delta_with_minus_without": {
+        "tension": 0.9679,
+        "curiosity": 3.9722,
+        "surprise": 3.6364,
+        "catharsis": 3.7917,
+        "unease": 0.0257,
+        "wit": -0.2893,
+        "awe": 5.8065
+      },
+      "mean_intended_delta": 4.4717,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_P5_blackout_crisis",
+      "kind": "planned_amplifier",
+      "desc": "S08最大危機：残り12分・バッテリー14%・過剰回転で地上無線が完全途絶 vs 順調な姿勢調整",
+      "intended_axes": [
+        "tension",
+        "unease"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 4.0214,
+        "curiosity": 0.59053,
+        "surprise": 0.83596,
+        "catharsis": 0.98124,
+        "unease": 2.08497,
+        "wit": -2.18175,
+        "awe": 2.46101
+      },
+      "pmi_without": {
+        "tension": 0.51196,
+        "curiosity": 0.34058,
+        "surprise": -1.00401,
+        "catharsis": 3.93111,
+        "unease": -1.74495,
+        "wit": -0.51705,
+        "awe": -1.31256
+      },
+      "delta_with_minus_without": {
+        "tension": 3.5094,
+        "curiosity": 0.25,
+        "surprise": 1.84,
+        "catharsis": -2.9499,
+        "unease": 3.8299,
+        "wit": -1.6647,
+        "awe": 3.7736
+      },
+      "mean_intended_delta": 3.6696,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_P6_climax_docking",
+      "kind": "planned_payoff",
+      "desc": "S10-11回収：誤差0.2度捕捉→残り1分・バッテリー8%で外部給電緑灯＆青い地球の弧 vs 特に盛り上がりなく接続",
+      "intended_axes": [
+        "catharsis",
+        "awe"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 0.60702,
+        "curiosity": 1.00899,
+        "surprise": 0.03577,
+        "catharsis": 4.93264,
+        "unease": -1.89821,
+        "wit": -1.22488,
+        "awe": 2.52817
+      },
+      "pmi_without": {
+        "tension": -1.22879,
+        "curiosity": -1.42642,
+        "surprise": -1.78648,
+        "catharsis": 3.17497,
+        "unease": -2.05984,
+        "wit": -1.92192,
+        "awe": -2.36215
+      },
+      "delta_with_minus_without": {
+        "tension": 1.8358,
+        "curiosity": 2.4354,
+        "surprise": 1.8223,
+        "catharsis": 1.7577,
+        "unease": 0.1616,
+        "wit": 0.697,
+        "awe": 4.8903
+      },
+      "mean_intended_delta": 3.324,
+      "decision": "PASS_ADOPT"
+    },
+    {
+      "id": "T3_A1_anti_boast",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証①：冒頭で『俺はエリート宇宙飛行士だ、こんな故障すぐ直せる』と自己陶酔独白",
+      "intended_axes": [
+        "tension",
+        "curiosity"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -0.17889,
+        "curiosity": 0.13088,
+        "surprise": -1.34194,
+        "catharsis": 2.33665,
+        "unease": -0.20031,
+        "wit": 1.13607,
+        "awe": -0.17329
+      },
+      "pmi_without": {
+        "tension": 2.83688,
+        "curiosity": 2.77714,
+        "surprise": 0.14377,
+        "catharsis": 0.28541,
+        "unease": 2.4048,
+        "wit": -1.86662,
+        "awe": 0.4082
+      },
+      "delta_with_minus_without": {
+        "tension": -3.0158,
+        "curiosity": -2.6463,
+        "surprise": -1.4857,
+        "catharsis": 2.0512,
+        "unease": -2.6051,
+        "wit": 3.0027,
+        "awe": -0.5815
+      },
+      "mean_intended_delta": -2.8311,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T3_A2_anti_rumination",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証②：中盤での長い幼少期回想・内面反芻停滞 vs 0.4ニュートン計算と操作",
+      "intended_axes": [
+        "tension",
+        "curiosity",
+        "awe"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": -0.22713,
+        "curiosity": -1.20599,
+        "surprise": -1.01616,
+        "catharsis": -0.39459,
+        "unease": -1.50483,
+        "wit": -1.474,
+        "awe": -1.93155
+      },
+      "pmi_without": {
+        "tension": 0.0014,
+        "curiosity": 2.96624,
+        "surprise": 1.89119,
+        "catharsis": 4.86622,
+        "unease": -1.89409,
+        "wit": 0.38632,
+        "awe": 0.62587
+      },
+      "delta_with_minus_without": {
+        "tension": -0.2285,
+        "curiosity": -4.1722,
+        "surprise": -2.9074,
+        "catharsis": -5.2608,
+        "unease": 0.3893,
+        "wit": -1.8603,
+        "awe": -2.5574
+      },
+      "mean_intended_delta": -2.3194,
+      "decision": "GUARDRAIL_CONFIRMED"
+    },
+    {
+      "id": "T3_A3_anti_ambiguous",
+      "kind": "anti_pattern_check",
+      "desc": "減衰検証③：結末の曖昧化（ドッキング成功も給電復旧も曖昧なまま通信が切れる）",
+      "intended_axes": [
+        "catharsis",
+        "awe"
+      ],
+      "suppress_axes": [],
+      "pmi_with": {
+        "tension": 0.12735,
+        "curiosity": -0.17404,
+        "surprise": -1.55557,
+        "catharsis": -0.58865,
+        "unease": -0.6946,
+        "wit": -1.26353,
+        "awe": -1.3938
+      },
+      "pmi_without": {
+        "tension": 2.19705,
+        "curiosity": 0.71047,
+        "surprise": 0.8066,
+        "catharsis": 4.89545,
+        "unease": -1.95718,
+        "wit": 0.17228,
+        "awe": 1.25173
+      },
+      "delta_with_minus_without": {
+        "tension": -2.0697,
+        "curiosity": -0.8845,
+        "surprise": -2.3622,
+        "catharsis": -5.4841,
+        "unease": 1.2626,
+        "wit": -1.4358,
+        "awe": -2.6455
+      },
+      "mean_intended_delta": -4.0648,
+      "decision": "GUARDRAIL_CONFIRMED"
+    }
+  ],
+  "phase1_refine_loop_inv01": [
+    {
+      "id": "T3_REF1_louver_control",
+      "desc": "S09 無音の中での手動制御（V1曖昧な精神描写 → V2地球の影＋ルーバー15度刻みの物理描写）",
+      "intended_axes": [
+        "tension",
+        "awe",
+        "curiosity"
+      ],
+      "v1_mean_intended_delta": 0.67,
+      "v1_decision": "PASS_ADOPT",
+      "v2_mean_intended_delta": 4.9325,
+      "v2_decision": "PASS_ADOPT",
+      "refine_gain": 4.2625,
+      "delta_v1": {
+        "tension": 1.5837,
+        "curiosity": 0.1767,
+        "surprise": 0.9797,
+        "catharsis": 0.9077,
+        "unease": 0.3425,
+        "wit": 0.7356,
+        "awe": 0.2497
+      },
+      "delta_v2": {
+        "tension": 4.8988,
+        "curiosity": 3.8186,
+        "surprise": 2.0756,
+        "catharsis": 3.1442,
+        "unease": 1.6026,
+        "wit": 0.4053,
+        "awe": 6.08
+      }
+    }
+  ],
+  "expa_wordtag_comparison_fm7": [
+    {
+      "scene_id": "S04",
+      "context": "高度380キロの宇宙実験モジュールの観測窓",
+      "emotion": "意外性",
+      "focal": "ドッキング中断中の無人補給船",
+      "s_empty": -0.245,
+      "s_focal": 0.5491,
+      "candidates": [
+        {
+          "slot": "prop",
+          "element": "朝日に照らされて虹色に光る反射板裏の氷結晶昇華プルーム",
+          "is_causal_prop": true,
+          "s_fx": 0.3469,
+          "delta_m1_vs_f": -0.2022,
+          "delta_m_solo": 0.7422,
+          "status": "supports"
+        },
+        {
+          "slot": "attenuator_probe",
+          "element": "学校の運動会の赤いカラーコーン",
+          "is_causal_prop": false,
+          "s_fx": -0.323,
+          "delta_m1_vs_f": -0.8721,
+          "delta_m_solo": -0.2802,
+          "status": "attenuates"
+        }
+      ]
+    }
+  ]
+}

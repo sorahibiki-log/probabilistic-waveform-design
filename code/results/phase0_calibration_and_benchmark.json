@@ -1,0 +1,1047 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "calibration_base_6": {
+    "axis_ids": [
+      "tension",
+      "curiosity",
+      "surprise",
+      "catharsis",
+      "unease",
+      "wit"
+    ],
+    "wins_primary": 6,
+    "wins_alt": 6,
+    "total": 6,
+    "framing_spearman_rho": 0.7692,
+    "passed": true,
+    "pairs": [
+      {
+        "axis": "tension",
+        "label": "緊張感",
+        "pos_pmi": 4.52213,
+        "neg_pmi": -3.17431,
+        "margin": 7.6964,
+        "win": true,
+        "alt_pos_pmi": 3.97898,
+        "alt_neg_pmi": -3.7559,
+        "alt_margin": 7.7349,
+        "alt_win": true
+      },
+      {
+        "axis": "curiosity",
+        "label": "知的好奇心",
+        "pos_pmi": 4.48263,
+        "neg_pmi": -4.15461,
+        "margin": 8.6372,
+        "win": true,
+        "alt_pos_pmi": 0.96025,
+        "alt_neg_pmi": -4.55263,
+        "alt_margin": 5.5129,
+        "alt_win": true
+      },
+      {
+        "axis": "surprise",
+        "label": "意外性",
+        "pos_pmi": 5.56575,
+        "neg_pmi": -4.50012,
+        "margin": 10.0659,
+        "win": true,
+        "alt_pos_pmi": 0.46319,
+        "alt_neg_pmi": -4.62826,
+        "alt_margin": 5.0914,
+        "alt_win": true
+      },
+      {
+        "axis": "catharsis",
+        "label": "爽快感",
+        "pos_pmi": 6.2843,
+        "neg_pmi": -3.31926,
+        "margin": 9.6036,
+        "win": true,
+        "alt_pos_pmi": 3.43569,
+        "alt_neg_pmi": -4.68028,
+        "alt_margin": 8.116,
+        "alt_win": true
+      },
+      {
+        "axis": "unease",
+        "label": "不穏さ",
+        "pos_pmi": 4.1047,
+        "neg_pmi": -4.05694,
+        "margin": 8.1616,
+        "win": true,
+        "alt_pos_pmi": 1.91681,
+        "alt_neg_pmi": -3.2189,
+        "alt_margin": 5.1357,
+        "alt_win": true
+      },
+      {
+        "axis": "wit",
+        "label": "軽妙さ",
+        "pos_pmi": 6.75566,
+        "neg_pmi": -3.52265,
+        "margin": 10.2783,
+        "win": true,
+        "alt_pos_pmi": 1.84487,
+        "alt_neg_pmi": -2.76956,
+        "alt_margin": 4.6144,
+        "alt_win": true
+      }
+    ]
+  },
+  "calibration_extended_4": {
+    "axis_ids": [
+      "exhilaration",
+      "warmth",
+      "poignancy",
+      "awe"
+    ],
+    "wins_primary": 4,
+    "wins_alt": 4,
+    "total": 4,
+    "framing_spearman_rho": 0.6905,
+    "passed": false,
+    "pairs": [
+      {
+        "axis": "exhilaration",
+        "label": "高揚感",
+        "pos_pmi": 4.04047,
+        "neg_pmi": -4.44116,
+        "margin": 8.4816,
+        "win": true,
+        "alt_pos_pmi": 2.62905,
+        "alt_neg_pmi": -2.95606,
+        "alt_margin": 5.5851,
+        "alt_win": true
+      },
+      {
+        "axis": "warmth",
+        "label": "温かさ",
+        "pos_pmi": 4.44922,
+        "neg_pmi": -3.91548,
+        "margin": 8.3647,
+        "win": true,
+        "alt_pos_pmi": 2.11801,
+        "alt_neg_pmi": -3.81173,
+        "alt_margin": 5.9297,
+        "alt_win": true
+      },
+      {
+        "axis": "poignancy",
+        "label": "切なさ",
+        "pos_pmi": 4.71906,
+        "neg_pmi": -3.40786,
+        "margin": 8.1269,
+        "win": true,
+        "alt_pos_pmi": 1.43364,
+        "alt_neg_pmi": -3.54231,
+        "alt_margin": 4.9759,
+        "alt_win": true
+      },
+      {
+        "axis": "awe",
+        "label": "畏敬感",
+        "pos_pmi": 5.61555,
+        "neg_pmi": -4.55298,
+        "margin": 10.1685,
+        "win": true,
+        "alt_pos_pmi": 1.17655,
+        "alt_neg_pmi": -4.95763,
+        "alt_margin": 6.1342,
+        "alt_win": true
+      }
+    ]
+  },
+  "calibration_all_10": {
+    "axis_ids": [
+      "tension",
+      "curiosity",
+      "surprise",
+      "catharsis",
+      "unease",
+      "wit",
+      "exhilaration",
+      "warmth",
+      "poignancy",
+      "awe"
+    ],
+    "wins_primary": 10,
+    "wins_alt": 10,
+    "total": 10,
+    "framing_spearman_rho": 0.7579,
+    "passed": true,
+    "pairs": [
+      {
+        "axis": "tension",
+        "label": "緊張感",
+        "pos_pmi": 4.52213,
+        "neg_pmi": -3.17431,
+        "margin": 7.6964,
+        "win": true,
+        "alt_pos_pmi": 3.97898,
+        "alt_neg_pmi": -3.7559,
+        "alt_margin": 7.7349,
+        "alt_win": true
+      },
+      {
+        "axis": "curiosity",
+        "label": "知的好奇心",
+        "pos_pmi": 4.48263,
+        "neg_pmi": -4.15461,
+        "margin": 8.6372,
+        "win": true,
+        "alt_pos_pmi": 0.96025,
+        "alt_neg_pmi": -4.55263,
+        "alt_margin": 5.5129,
+        "alt_win": true
+      },
+      {
+        "axis": "surprise",
+        "label": "意外性",
+        "pos_pmi": 5.56575,
+        "neg_pmi": -4.50012,
+        "margin": 10.0659,
+        "win": true,
+        "alt_pos_pmi": 0.46319,
+        "alt_neg_pmi": -4.62826,
+        "alt_margin": 5.0914,
+        "alt_win": true
+      },
+      {
+        "axis": "catharsis",
+        "label": "爽快感",
+        "pos_pmi": 6.2843,
+        "neg_pmi": -3.31926,
+        "margin": 9.6036,
+        "win": true,
+        "alt_pos_pmi": 3.43569,
+        "alt_neg_pmi": -4.68028,
+        "alt_margin": 8.116,
+        "alt_win": true
+      },
+      {
+        "axis": "unease",
+        "label": "不穏さ",
+        "pos_pmi": 4.1047,
+        "neg_pmi": -4.05694,
+        "margin": 8.1616,
+        "win": true,
+        "alt_pos_pmi": 1.91681,
+        "alt_neg_pmi": -3.2189,
+        "alt_margin": 5.1357,
+        "alt_win": true
+      },
+      {
+        "axis": "wit",
+        "label": "軽妙さ",
+        "pos_pmi": 6.75566,
+        "neg_pmi": -3.52265,
+        "margin": 10.2783,
+        "win": true,
+        "alt_pos_pmi": 1.84487,
+        "alt_neg_pmi": -2.76956,
+        "alt_margin": 4.6144,
+        "alt_win": true
+      },
+      {
+        "axis": "exhilaration",
+        "label": "高揚感",
+        "pos_pmi": 4.04047,
+        "neg_pmi": -4.44116,
+        "margin": 8.4816,
+        "win": true,
+        "alt_pos_pmi": 2.62905,
+        "alt_neg_pmi": -2.95606,
+        "alt_margin": 5.5851,
+        "alt_win": true
+      },
+      {
+        "axis": "warmth",
+        "label": "温かさ",
+        "pos_pmi": 4.44922,
+        "neg_pmi": -3.91548,
+        "margin": 8.3647,
+        "win": true,
+        "alt_pos_pmi": 2.11801,
+        "alt_neg_pmi": -3.81173,
+        "alt_margin": 5.9297,
+        "alt_win": true
+      },
+      {
+        "axis": "poignancy",
+        "label": "切なさ",
+        "pos_pmi": 4.71906,
+        "neg_pmi": -3.40786,
+        "margin": 8.1269,
+        "win": true,
+        "alt_pos_pmi": 1.43364,
+        "alt_neg_pmi": -3.54231,
+        "alt_margin": 4.9759,
+        "alt_win": true
+      },
+      {
+        "axis": "awe",
+        "label": "畏敬感",
+        "pos_pmi": 5.61555,
+        "neg_pmi": -4.55298,
+        "margin": 10.1685,
+        "win": true,
+        "alt_pos_pmi": 1.17655,
+        "alt_neg_pmi": -4.95763,
+        "alt_margin": 6.1342,
+        "alt_win": true
+      }
+    ]
+  },
+  "expc_reproducibility_benchmark": {
+    "arm_f_fidelity": {
+      "axis_ids": [
+        "tension",
+        "curiosity",
+        "surprise",
+        "catharsis",
+        "unease",
+        "wit"
+      ],
+      "cosine_centered_shape": 0.2615,
+      "cosine_z_shape": 0.2629,
+      "rmse_z_shape": 1.2142,
+      "dtw_z_shape": 2.4015,
+      "mean_per_axis_pearson_r": 0.2629,
+      "mean_per_axis_spearman_rho": 0.3081,
+      "min_axis_pearson_r": 0.0357,
+      "per_axis_pearson_r": {
+        "tension": 0.0357,
+        "curiosity": 0.5699,
+        "surprise": 0.287,
+        "catharsis": 0.3291,
+        "unease": 0.2238,
+        "wit": 0.1318
+      },
+      "per_axis_spearman_rho": {
+        "tension": -0.0535,
+        "curiosity": 0.6665,
+        "surprise": 0.2439,
+        "catharsis": 0.4555,
+        "unease": 0.4174,
+        "wit": 0.1188
+      },
+      "per_scene_diagnostics": [
+        {
+          "scene_id": "S01",
+          "z_l2_error": 1.0939,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": -0.6252,
+          "signed_z_diff": {
+            "tension": 0.011,
+            "curiosity": -0.41,
+            "surprise": 0.569,
+            "catharsis": -0.6252,
+            "unease": -0.3041,
+            "wit": 0.4702
+          }
+        },
+        {
+          "scene_id": "S02",
+          "z_l2_error": 2.8991,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": 1.8881,
+          "signed_z_diff": {
+            "tension": -0.9632,
+            "curiosity": -1.3029,
+            "surprise": -1.1124,
+            "catharsis": -0.7529,
+            "unease": -0.6406,
+            "wit": 1.8881
+          }
+        },
+        {
+          "scene_id": "S03",
+          "z_l2_error": 2.4939,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.8546,
+          "signed_z_diff": {
+            "tension": -1.2707,
+            "curiosity": 0.758,
+            "surprise": -1.8546,
+            "catharsis": -0.2973,
+            "unease": -0.1885,
+            "wit": 0.6832
+          }
+        },
+        {
+          "scene_id": "S04",
+          "z_l2_error": 1.9204,
+          "worst_axis": "unease",
+          "worst_signed_z_diff": -1.1706,
+          "signed_z_diff": {
+            "tension": 0.6323,
+            "curiosity": -0.0545,
+            "surprise": 0.9481,
+            "catharsis": -0.0629,
+            "unease": -1.1706,
+            "wit": 1.006
+          }
+        },
+        {
+          "scene_id": "S05",
+          "z_l2_error": 4.728,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": -2.7344,
+          "signed_z_diff": {
+            "tension": 1.5879,
+            "curiosity": 2.5127,
+            "surprise": 0.9925,
+            "catharsis": 0.2112,
+            "unease": 2.2388,
+            "wit": -2.7344
+          }
+        },
+        {
+          "scene_id": "S06",
+          "z_l2_error": 2.2022,
+          "worst_axis": "unease",
+          "worst_signed_z_diff": -1.3797,
+          "signed_z_diff": {
+            "tension": -0.8668,
+            "curiosity": -0.2606,
+            "surprise": -0.9371,
+            "catharsis": 0.3791,
+            "unease": -1.3797,
+            "wit": 1.0512
+          }
+        },
+        {
+          "scene_id": "S07",
+          "z_l2_error": 2.3703,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.8835,
+          "signed_z_diff": {
+            "tension": -0.4322,
+            "curiosity": 0.5494,
+            "surprise": 1.8835,
+            "catharsis": 0.132,
+            "unease": 0.9828,
+            "wit": -0.774
+          }
+        },
+        {
+          "scene_id": "S08",
+          "z_l2_error": 3.5242,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 2.2869,
+          "signed_z_diff": {
+            "tension": -1.9855,
+            "curiosity": -0.3176,
+            "surprise": -0.3719,
+            "catharsis": 2.2869,
+            "unease": -1.6636,
+            "wit": -0.4909
+          }
+        },
+        {
+          "scene_id": "S09",
+          "z_l2_error": 3.5156,
+          "worst_axis": "tension",
+          "worst_signed_z_diff": 2.415,
+          "signed_z_diff": {
+            "tension": 2.415,
+            "curiosity": -0.444,
+            "surprise": 1.1141,
+            "catharsis": -0.3963,
+            "unease": 2.2208,
+            "wit": 0.0051
+          }
+        },
+        {
+          "scene_id": "S10",
+          "z_l2_error": 3.4157,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 2.1091,
+          "signed_z_diff": {
+            "tension": -1.8216,
+            "curiosity": -0.7731,
+            "surprise": 0.2764,
+            "catharsis": 2.1091,
+            "unease": -0.8907,
+            "wit": 1.5599
+          }
+        },
+        {
+          "scene_id": "S11",
+          "z_l2_error": 2.858,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -2.0206,
+          "signed_z_diff": {
+            "tension": 1.2472,
+            "curiosity": -0.4933,
+            "surprise": -2.0206,
+            "catharsis": -0.9627,
+            "unease": 0.5209,
+            "wit": -1.0434
+          }
+        },
+        {
+          "scene_id": "S12",
+          "z_l2_error": 3.0329,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": -2.021,
+          "signed_z_diff": {
+            "tension": 1.4464,
+            "curiosity": 0.236,
+            "surprise": 0.513,
+            "catharsis": -2.021,
+            "unease": 0.2744,
+            "wit": -1.6211
+          }
+        }
+      ]
+    },
+    "arm_d3_fidelity": {
+      "axis_ids": [
+        "tension",
+        "curiosity",
+        "surprise",
+        "catharsis",
+        "unease",
+        "wit"
+      ],
+      "cosine_centered_shape": 0.7689,
+      "cosine_z_shape": 0.7345,
+      "rmse_z_shape": 0.7286,
+      "dtw_z_shape": 1.7102,
+      "mean_per_axis_pearson_r": 0.7345,
+      "mean_per_axis_spearman_rho": 0.6606,
+      "min_axis_pearson_r": 0.5456,
+      "per_axis_pearson_r": {
+        "tension": 0.7814,
+        "curiosity": 0.5791,
+        "surprise": 0.5456,
+        "catharsis": 0.7959,
+        "unease": 0.8501,
+        "wit": 0.8551
+      },
+      "per_axis_spearman_rho": {
+        "tension": 0.8558,
+        "curiosity": 0.3999,
+        "surprise": 0.377,
+        "catharsis": 0.5999,
+        "unease": 0.8781,
+        "wit": 0.8529
+      },
+      "per_scene_diagnostics": [
+        {
+          "scene_id": "S01",
+          "z_l2_error": 2.5395,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.9605,
+          "signed_z_diff": {
+            "tension": 0.2696,
+            "curiosity": 1.0817,
+            "surprise": 1.9605,
+            "catharsis": -0.6301,
+            "unease": 0.639,
+            "wit": -0.7466
+          }
+        },
+        {
+          "scene_id": "S02",
+          "z_l2_error": 1.8813,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.3656,
+          "signed_z_diff": {
+            "tension": 0.388,
+            "curiosity": 1.1124,
+            "surprise": 1.3656,
+            "catharsis": -0.2374,
+            "unease": 0.4794,
+            "wit": -0.0079
+          }
+        },
+        {
+          "scene_id": "S03",
+          "z_l2_error": 1.0641,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 0.7091,
+          "signed_z_diff": {
+            "tension": -0.367,
+            "curiosity": -0.1816,
+            "surprise": -0.0756,
+            "catharsis": 0.7091,
+            "unease": 0.0332,
+            "wit": 0.6745
+          }
+        },
+        {
+          "scene_id": "S04",
+          "z_l2_error": 1.1537,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -0.7111,
+          "signed_z_diff": {
+            "tension": -0.3556,
+            "curiosity": -0.2069,
+            "surprise": -0.7111,
+            "catharsis": -0.6563,
+            "unease": -0.4333,
+            "wit": 0.1944
+          }
+        },
+        {
+          "scene_id": "S05",
+          "z_l2_error": 1.0815,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": 0.7437,
+          "signed_z_diff": {
+            "tension": -0.3003,
+            "curiosity": 0.7437,
+            "surprise": 0.3796,
+            "catharsis": -0.384,
+            "unease": -0.4517,
+            "wit": 0.1754
+          }
+        },
+        {
+          "scene_id": "S06",
+          "z_l2_error": 2.3513,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": 1.706,
+          "signed_z_diff": {
+            "tension": 1.2202,
+            "curiosity": 1.706,
+            "surprise": 0.3898,
+            "catharsis": -0.0204,
+            "unease": 0.7627,
+            "wit": 0.6288
+          }
+        },
+        {
+          "scene_id": "S07",
+          "z_l2_error": 1.5123,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": -0.8774,
+          "signed_z_diff": {
+            "tension": 0.0237,
+            "curiosity": -0.7503,
+            "surprise": -0.5961,
+            "catharsis": -0.0281,
+            "unease": -0.773,
+            "wit": -0.8774
+          }
+        },
+        {
+          "scene_id": "S08",
+          "z_l2_error": 2.5857,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -1.4897,
+          "signed_z_diff": {
+            "tension": -1.3804,
+            "curiosity": -1.4897,
+            "surprise": -0.5693,
+            "catharsis": 1.2369,
+            "unease": -0.6474,
+            "wit": 0.5368
+          }
+        },
+        {
+          "scene_id": "S09",
+          "z_l2_error": 1.6809,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -1.0036,
+          "signed_z_diff": {
+            "tension": 0.82,
+            "curiosity": -1.0036,
+            "surprise": -0.1018,
+            "catharsis": -0.6534,
+            "unease": 0.5888,
+            "wit": -0.6015
+          }
+        },
+        {
+          "scene_id": "S10",
+          "z_l2_error": 1.5357,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 0.995,
+          "signed_z_diff": {
+            "tension": -0.7084,
+            "curiosity": -0.4114,
+            "surprise": 0.5571,
+            "catharsis": 0.995,
+            "unease": -0.6106,
+            "wit": -0.1189
+          }
+        },
+        {
+          "scene_id": "S11",
+          "z_l2_error": 1.5551,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.2165,
+          "signed_z_diff": {
+            "tension": 0.3082,
+            "curiosity": -0.2106,
+            "surprise": -1.2165,
+            "catharsis": -0.5903,
+            "unease": 0.4924,
+            "wit": -0.4563
+          }
+        },
+        {
+          "scene_id": "S12",
+          "z_l2_error": 1.5814,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.3822,
+          "signed_z_diff": {
+            "tension": 0.0818,
+            "curiosity": -0.3897,
+            "surprise": -1.3822,
+            "catharsis": 0.2592,
+            "unease": -0.0796,
+            "wit": 0.5986
+          }
+        }
+      ]
+    },
+    "arm_d3_dynamics": {
+      "per_axis": {
+        "tension": {
+          "mean": 0.6462,
+          "std": 0.7204,
+          "min": -0.616,
+          "max": 2.1163,
+          "range": 2.7323,
+          "total_variation": 7.3238,
+          "peak_scene": "S06",
+          "trough_scene": "S05"
+        },
+        "curiosity": {
+          "mean": 1.2339,
+          "std": 0.4847,
+          "min": 0.1495,
+          "max": 2.0997,
+          "range": 1.9502,
+          "total_variation": 6.522,
+          "peak_scene": "S06",
+          "trough_scene": "S12"
+        },
+        "surprise": {
+          "mean": 0.0195,
+          "std": 0.3691,
+          "min": -0.6624,
+          "max": 0.4373,
+          "range": 1.0997,
+          "total_variation": 4.6069,
+          "peak_scene": "S06",
+          "trough_scene": "S05"
+        },
+        "catharsis": {
+          "mean": 1.2497,
+          "std": 0.9266,
+          "min": 0.1791,
+          "max": 3.3613,
+          "range": 3.1822,
+          "total_variation": 6.1365,
+          "peak_scene": "S12",
+          "trough_scene": "S02"
+        },
+        "unease": {
+          "mean": -0.1792,
+          "std": 0.8704,
+          "min": -1.6234,
+          "max": 1.7268,
+          "range": 3.3501,
+          "total_variation": 11.0758,
+          "peak_scene": "S06",
+          "trough_scene": "S05"
+        },
+        "wit": {
+          "mean": 0.1498,
+          "std": 0.8934,
+          "min": -0.9891,
+          "max": 2.0817,
+          "range": 3.0708,
+          "total_variation": 11.6993,
+          "peak_scene": "S05",
+          "trough_scene": "S07"
+        }
+      },
+      "geometry_6d": {
+        "path_length": 22.4754,
+        "net_displacement": 3.5579,
+        "tortuosity": 6.3171,
+        "direction_reversals": 7
+      },
+      "lag1_excitation_top_pos": [
+        {
+          "from": "wit",
+          "to": "curiosity",
+          "r_lag1": 0.6326
+        },
+        {
+          "from": "wit",
+          "to": "unease",
+          "r_lag1": 0.6073
+        },
+        {
+          "from": "wit",
+          "to": "tension",
+          "r_lag1": 0.4923
+        },
+        {
+          "from": "wit",
+          "to": "surprise",
+          "r_lag1": 0.3791
+        },
+        {
+          "from": "tension",
+          "to": "catharsis",
+          "r_lag1": 0.3224
+        },
+        {
+          "from": "catharsis",
+          "to": "wit",
+          "r_lag1": 0.2851
+        }
+      ]
+    },
+    "delta_d3_minus_f_cos_z": 0.4716
+  },
+  "expc_retro_audit_inv03": {
+    "three_layer": {
+      "total_chars": 11084,
+      "dialogue_chars": 5073,
+      "dialogue_ratio": 0.4577,
+      "n_utterances": 186,
+      "mean_utterance_len": 27.27,
+      "median_utterance_len": 28.0,
+      "max_utterance_len": 60,
+      "short_utterance_ratio_lt60": 0.9946,
+      "nested_quote_count": 4,
+      "back_to_back_dialogue_turns": 127,
+      "turn_taking_per_10k_chars": 114.58
+    },
+    "operators_overall": {
+      "op_numeric_spec": {
+        "count": 156,
+        "per_1k": 14.074
+      },
+      "op_contrast_pivot": {
+        "count": 2,
+        "per_1k": 0.18
+      },
+      "op_epistemic_mystery": {
+        "count": 8,
+        "per_1k": 0.722
+      },
+      "op_shock_question": {
+        "count": 74,
+        "per_1k": 6.676
+      },
+      "op_physical_prop": {
+        "count": 49,
+        "per_1k": 4.421
+      },
+      "op_declaration": {
+        "count": 0,
+        "per_1k": 0.0
+      },
+      "op_rumination_loop": {
+        "count": 1,
+        "per_1k": 0.09
+      }
+    },
+    "inv03_style_vitality": {
+      "leading_ellipsis_count": 105,
+      "leading_ellipsis_ratio": 0.5645,
+      "leading_ellipsis_warn": true,
+      "total_ellipsis_in_dialogue": 260,
+      "total_ellipsis_per_1k_dialogue": 51.25,
+      "utterance_opener_diversity": 0.6935,
+      "monotone_filler_count": 0,
+      "exclamation_ratio": 0.0323,
+      "question_ratio": 0.2957
+    },
+    "warnings": [
+      "WARN_ELLIPSIS_DRIFT(56.5%)"
+    ]
+  },
+  "expc_retro_audit_inv04": {
+    "invariant_reports": [
+      {
+        "id": "battery_pct",
+        "label": "予備バッテリー残量(%)",
+        "direction": "non_increasing",
+        "trace": [
+          {
+            "scene_id": "S06",
+            "values": [
+              18.0,
+              17.0,
+              18.0
+            ]
+          },
+          {
+            "scene_id": "S07",
+            "values": [
+              12.0,
+              9.0,
+              9.0,
+              4.0,
+              6.0,
+              4.0
+            ]
+          },
+          {
+            "scene_id": "S08",
+            "values": [
+              4.0,
+              4.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "scene_id": "S09",
+            "values": [
+              1.0
+            ]
+          },
+          {
+            "scene_id": "S10",
+            "values": [
+              4.0,
+              4.0,
+              3.0,
+              4.0
+            ]
+          },
+          {
+            "scene_id": "S11",
+            "values": [
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "scene_id": "S12",
+            "values": [
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "violations": [
+          {
+            "type": "MONOTONICITY_REVERSAL_UP",
+            "prev_scene": "S06",
+            "prev_val": 17.0,
+            "curr_scene": "S06",
+            "curr_val": 18.0,
+            "detail": "予備バッテリー残量(%): S06(17.0) -> S06(18.0) へ逆行増加"
+          },
+          {
+            "type": "MONOTONICITY_REVERSAL_UP",
+            "prev_scene": "S07",
+            "prev_val": 4.0,
+            "curr_scene": "S07",
+            "curr_val": 6.0,
+            "detail": "予備バッテリー残量(%): S07(4.0) -> S07(6.0) へ逆行増加"
+          },
+          {
+            "type": "MONOTONICITY_REVERSAL_UP",
+            "prev_scene": "S09",
+            "prev_val": 1.0,
+            "curr_scene": "S10",
+            "curr_val": 4.0,
+            "detail": "予備バッテリー残量(%): S09(1.0) -> S10(4.0) へ逆行増加"
+          },
+          {
+            "type": "MONOTONICITY_REVERSAL_UP",
+            "prev_scene": "S10",
+            "prev_val": 3.0,
+            "curr_scene": "S10",
+            "curr_val": 4.0,
+            "detail": "予備バッテリー残量(%): S10(3.0) -> S10(4.0) へ逆行増加"
+          }
+        ],
+        "passed": false
+      },
+      {
+        "id": "remaining_min",
+        "label": "残り時間(分)",
+        "direction": "non_increasing",
+        "trace": [
+          {
+            "scene_id": "S07",
+            "values": [
+              40.0,
+              40.0
+            ]
+          },
+          {
+            "scene_id": "S08",
+            "values": [
+              40.0
+            ]
+          },
+          {
+            "scene_id": "S09",
+            "values": [
+              40.0
+            ]
+          },
+          {
+            "scene_id": "S10",
+            "values": [
+              40.0,
+              40.0,
+              40.0
+            ]
+          }
+        ],
+        "violations": [],
+        "passed": true
+      }
+    ],
+    "total_invariant_violations": 4,
+    "voice_violations": [
+      {
+        "scene_id": "S11",
+        "speaker": "律",
+        "forbidden_pattern": "お前",
+        "utterance_excerpt": "……お前な、今日の報告書、こっちで出せるな",
+        "detail": "S11 律: 禁止口調/呼称パターン『お前』を検出（「……お前な、今日の報告書、こっちで出せるな」）"
+      },
+      {
+        "scene_id": "S12",
+        "speaker": "律",
+        "forbidden_pattern": "お前",
+        "utterance_excerpt": "逃さなかった。……お前とやれば、1%のバッテリーでも世界が録れるって、今日の収穫だな",
+        "detail": "S12 律: 禁止口調/呼称パターン『お前』を検出（「逃さなかった。……お前とやれば、1%のバッテリーでも世界が録れるって、今日の収穫」）"
+      }
+    ],
+    "total_voice_violations": 2,
+    "violated_scenes": [
+      "S06",
+      "S07",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "all_passed": false
+  },
+  "telemetry": {
+    "pmi_calls": 204,
+    "pmi_cache_hits": 40,
+    "chat_calls": 0,
+    "prompt_tokens": 129630,
+    "completion_tokens": 204,
+    "cached_tokens": 129630,
+    "errors": 0,
+    "mean_latency_s": 0.4526,
+    "p95_latency_s": 0.5157,
+    "total_wall_s": 92.34
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "summary": {
+    "pmi_calls": 42,
+    "pmi_cache_hits": 0,
+    "chat_calls": 2,
+    "prompt_tokens": 34784,
+    "completion_tokens": 1746,
+    "cached_tokens": 32139,
+    "errors": 0,
+    "mean_latency_s": 1.367,
+    "p95_latency_s": 0.5505,
+    "total_wall_s": 60.149
+  },
+  "calls": [
+    {
+      "kind": "chat",
+      "tag": "d3_fresh_S11",
+      "latency_s": 24.4744,
+      "prompt_tokens": 1329,
+      "completion_tokens": 929,
+      "chars": 1098
+    },
+    {
+      "kind": "chat",
+      "tag": "d3_fresh_S12",
+      "latency_s": 17.593,
+      "prompt_tokens": 1316,
+      "completion_tokens": 775,
+      "chars": 885
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -2.9188,
+      "latency_s": 0.2635,
+      "prompt_tokens": 443,
+      "cached_tokens": 443
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.18333,
+      "latency_s": 0.5344,
+      "prompt_tokens": 876,
+      "cached_tokens": 876
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -3.24791,
+      "latency_s": 0.1951,
+      "prompt_tokens": 444,
+      "cached_tokens": 444
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.41039,
+      "latency_s": 0.5505,
+      "prompt_tokens": 877,
+      "cached_tokens": 877
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -3.61213,
+      "latency_s": 0.1765,
+      "prompt_tokens": 445,
+      "cached_tokens": 445
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": 0.12002,
+      "latency_s": 0.5454,
+      "prompt_tokens": 878,
+      "cached_tokens": 878
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": -2.06906,
+      "latency_s": 0.1772,
+      "prompt_tokens": 443,
+      "cached_tokens": 443
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.56489,
+      "latency_s": 0.4904,
+      "prompt_tokens": 876,
+      "cached_tokens": 876
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -2.60421,
+      "latency_s": 0.1768,
+      "prompt_tokens": 449,
+      "cached_tokens": 449
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.40952,
+      "latency_s": 0.543,
+      "prompt_tokens": 882,
+      "cached_tokens": 882
+    },
+    {
+      "kind": "pmi",
+      "tag": "null_baseline",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -2.83403,
+      "latency_s": 0.1766,
+      "prompt_tokens": 449,
+      "cached_tokens": 449
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S11",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.44187,
+      "latency_s": 0.5184,
+      "prompt_tokens": 882,
+      "cached_tokens": 882
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.3374,
+      "latency_s": 0.5507,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.23817,
+      "latency_s": 0.5096,
+      "prompt_tokens": 855,
+      "cached_tokens": 855
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.47494,
+      "latency_s": 0.508,
+      "prompt_tokens": 856,
+      "cached_tokens": 856
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 1.17895,
+      "latency_s": 0.4889,
+      "prompt_tokens": 854,
+      "cached_tokens": 854
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.8257,
+      "latency_s": 0.5118,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_eval_S12",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.98819,
+      "latency_s": 0.5292,
+      "prompt_tokens": 860,
+      "cached_tokens": 860
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.74807,
+      "latency_s": 0.4544,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.13368,
+      "latency_s": 0.4344,
+      "prompt_tokens": 809,
+      "cached_tokens": 809
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -1.49361,
+      "latency_s": 0.4303,
+      "prompt_tokens": 810,
+      "cached_tokens": 810
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.54239,
+      "latency_s": 0.4307,
+      "prompt_tokens": 808,
+      "cached_tokens": 808
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.93506,
+      "latency_s": 0.4691,
+      "prompt_tokens": 814,
+      "cached_tokens": 814
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.69136,
+      "latency_s": 0.4724,
+      "prompt_tokens": 814,
+      "cached_tokens": 814
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": 0.44299,
+      "latency_s": 0.3847,
+      "prompt_tokens": 730,
+      "cached_tokens": 730
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.33782,
+      "latency_s": 0.3888,
+      "prompt_tokens": 731,
+      "cached_tokens": 731
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.03286,
+      "latency_s": 0.3848,
+      "prompt_tokens": 732,
+      "cached_tokens": 732
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 0.10969,
+      "latency_s": 0.3698,
+      "prompt_tokens": 730,
+      "cached_tokens": 730
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": 0.10862,
+      "latency_s": 0.3958,
+      "prompt_tokens": 736,
+      "cached_tokens": 736
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s11_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": -0.99329,
+      "latency_s": 0.3699,
+      "prompt_tokens": 736,
+      "cached_tokens": 736
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -1.46177,
+      "latency_s": 0.4674,
+      "prompt_tokens": 784,
+      "cached_tokens": 784
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": -0.3904,
+      "latency_s": 0.4316,
+      "prompt_tokens": 785,
+      "cached_tokens": 785
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.53154,
+      "latency_s": 0.4312,
+      "prompt_tokens": 786,
+      "cached_tokens": 786
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 1.57971,
+      "latency_s": 0.4294,
+      "prompt_tokens": 784,
+      "cached_tokens": 784
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.70324,
+      "latency_s": 0.4448,
+      "prompt_tokens": 790,
+      "cached_tokens": 790
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_orig",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 0.95873,
+      "latency_s": 0.4323,
+      "prompt_tokens": 790,
+      "cached_tokens": 790
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "tension",
+      "raw_log_odds": -0.99427,
+      "latency_s": 0.4945,
+      "prompt_tokens": 844,
+      "cached_tokens": 844
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "curiosity",
+      "raw_log_odds": 0.29805,
+      "latency_s": 0.4991,
+      "prompt_tokens": 845,
+      "cached_tokens": 845
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "surprise",
+      "raw_log_odds": -0.11926,
+      "latency_s": 0.4977,
+      "prompt_tokens": 846,
+      "cached_tokens": 846
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "catharsis",
+      "raw_log_odds": 1.41017,
+      "latency_s": 0.4992,
+      "prompt_tokens": 844,
+      "cached_tokens": 844
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "unease",
+      "raw_log_odds": -0.15843,
+      "latency_s": 0.5067,
+      "prompt_tokens": 850,
+      "cached_tokens": 850
+    },
+    {
+      "kind": "pmi",
+      "tag": "d3_cf_s12_cf",
+      "framing": "primary",
+      "axis": "wit",
+      "raw_log_odds": 1.19315,
+      "latency_s": 0.5165,
+      "prompt_tokens": 850,
+      "cached_tokens": 850
+    }
+  ]
+}

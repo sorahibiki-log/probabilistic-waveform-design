@@ -1,0 +1,1529 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T00:37:31+09:00",
+  "tool_version": "0.1.0",
+  "run_config": {
+    "mode": "soft_menu_audit",
+    "server_url": "http://127.0.0.1:8080",
+    "model": "/home/author/models/Muse-Glimmer-1.5-30B-heretic-v2-GGUF/Muse-Glimmer-1.5-30B-heretic-v2-Q4_K_M.gguf",
+    "pmi_method": "mode_2a_log_odds_strong_vs_weak",
+    "candidate_strategy": "hybrid_dynamic_plus_lexicon",
+    "lexicon_per_slot": 8,
+    "dynamic_per_slot": 4,
+    "seed": 4200
+  },
+  "telemetry": {
+    "pmi_calls": 350,
+    "pmi_cache_hits": 115,
+    "chat_calls": 12,
+    "prompt_tokens": 87161,
+    "completion_tokens": 8925,
+    "cached_tokens": 2430,
+    "pmi_latency_mean_sec": 0.2674,
+    "pmi_latency_p95_sec": 0.2929,
+    "chat_latency_mean_sec": 14.569,
+    "error_count": 0,
+    "total_wall_sec": 268.61
+  },
+  "story": {
+    "title": "天文台の古い望遠鏡と旅立ちの夜",
+    "premise": "パン屋の見習い少年・ハルが、閉館後の自然史博物館で祖父の遺した真鍮の天球儀を見つけ、嵐の灯台で決意を固め、始発前の無人駅から新しい町へ旅立つまでの4シーン短編。",
+    "audience_note": "日常の愛らしさから始まり、未知への格式ある憧れ、決意のかっこよさ、そして旅立ちの静かな切なさへと段階的に感情が遷移する構成を狙う。",
+    "scene_count": 4,
+    "emotional_arc": [
+      {
+        "scene_id": "S01",
+        "order": 1,
+        "context": "朝のパン屋の裏庭",
+        "target_emotion": "かわいい",
+        "focal_element": "文鳥",
+        "narrative_role": "導入（日常と親しみ）",
+        "transition_from_prev": "冒頭のため前シーンはない。静かな朝の光から物語を始め、読者に安心感を持たせたうえで、次の高級感のあるシーンへ感情の落差を作る布石とする。",
+        "baseline_empty_score": -1.3455,
+        "focal_score": 2.7245,
+        "draft_pairwise_mean_score": 2.7602,
+        "final_pairwise_mean_score": 2.7602,
+        "pairwise_mean_delta_vs_f": 0.0357,
+        "draft_composite_score": 1.5597,
+        "final_composite_score": 1.5597,
+        "net_amplification": -1.1648,
+        "flagged_attenuators_count": 0,
+        "final_attenuators_count": 0,
+        "repair_accepted": false
+      },
+      {
+        "scene_id": "S02",
+        "order": 2,
+        "context": "閉館後の自然史博物館の展示室",
+        "target_emotion": "高級",
+        "focal_element": "真鍮の天球儀",
+        "narrative_role": "発見（憧れと格式）",
+        "transition_from_prev": "S01の明るく柔らかい『かわいい』から、閉館後の静寂と展示室の深い陰影へ切り替えることで緩急をつけ、感情の温度を落として高みへ引き上げる。",
+        "baseline_empty_score": -1.5236,
+        "focal_score": 2.092,
+        "draft_pairwise_mean_score": 2.6057,
+        "final_pairwise_mean_score": 2.6057,
+        "pairwise_mean_delta_vs_f": 0.5137,
+        "draft_composite_score": 2.5433,
+        "final_composite_score": 2.5433,
+        "net_amplification": 0.4513,
+        "flagged_attenuators_count": 0,
+        "final_attenuators_count": 0,
+        "repair_accepted": false
+      },
+      {
+        "scene_id": "S03",
+        "order": 3,
+        "context": "強風の吹く灯台の展望台",
+        "target_emotion": "かっこいい",
+        "focal_element": "トレンチコート",
+        "narrative_role": "決意（見せ場）",
+        "transition_from_prev": "S02の高級で格式ある静寂から、風と高さという圧力を導入して緩急をつけ、内向的な憧れを外向的な覚悟へと引き上げる。",
+        "baseline_empty_score": -0.1538,
+        "focal_score": 3.696,
+        "draft_pairwise_mean_score": 3.3374,
+        "final_pairwise_mean_score": 3.3374,
+        "pairwise_mean_delta_vs_f": -0.3586,
+        "draft_composite_score": 2.4535,
+        "final_composite_score": 2.4535,
+        "net_amplification": -1.2425,
+        "flagged_attenuators_count": 0,
+        "final_attenuators_count": 0,
+        "repair_accepted": false
+      },
+      {
+        "scene_id": "S04",
+        "order": 4,
+        "context": "始発前の無人駅のホーム",
+        "target_emotion": "切ない",
+        "focal_element": "古びた切符",
+        "narrative_role": "余韻（旅立ちと別れ）",
+        "transition_from_prev": "灯台での風に逆らう鋭い決意の緊張感を一気に解きほぐし、音のない駅の静寂へ落とすことで、決意の裏側にある『寂しさ』を浮かび上がらせる緩急の設計。",
+        "baseline_empty_score": 1.7512,
+        "focal_score": 2.7233,
+        "draft_pairwise_mean_score": 2.5915,
+        "final_pairwise_mean_score": 2.5915,
+        "pairwise_mean_delta_vs_f": -0.1318,
+        "draft_composite_score": 1.7787,
+        "final_composite_score": 1.7787,
+        "net_amplification": -0.9446,
+        "flagged_attenuators_count": 0,
+        "final_attenuators_count": 0,
+        "repair_accepted": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "order": 1,
+      "context": "朝のパン屋の裏庭",
+      "target_emotion": "かわいい",
+      "focal_element": "文鳥",
+      "emotion_validation_status": "step2_4_validated",
+      "scene_purpose": {
+        "narrative_function": "物語の冒頭として、ハルが守ってきた日常の温もりと文鳥との絆を短く印象づけ、次シーンの博物館での未知の格式ある世界との対比を作る導入とする。",
+        "emotional_goal": "日常の何気ない仕草に宿る素朴で柔らかな親しみを感じさせ、物語全体の感情遷移の出発点として穏やかで愛らしい空気を作る。",
+        "transition_from_prev": "冒頭のため前シーンはない。静かな朝の光から物語を始め、読者に安心感を持たせたうえで、次の高級感のあるシーンへ感情の落差を作る布石とする。",
+        "rationale_summary": "場面「朝のパン屋の裏庭」で中心要素「文鳥」単体の行動PMIは +2.72（空場面比 +4.07）。選択要素（赤いエサ入れ, 竹製の止まり木, 丸太の小鳥小屋, 薄ピンクの朝焼け, 手元のクローズアップ）はいずれも減衰せず目標感情「かわいい」を支えている（ペア平均PMI +2.76, F単体比 +0.04）。"
+      },
+      "pmi_evidence": {
+        "baseline_empty_score": -1.3455,
+        "baseline_empty_prob": 0.2066,
+        "focal_score": 2.7245,
+        "focal_prob": 0.9385,
+        "focal_lift": 4.07,
+        "draft_pairwise_mean_score": 2.7602,
+        "final_pairwise_mean_score": 2.7602,
+        "pairwise_mean_delta_vs_f": 0.0357,
+        "draft_composite_score": 1.5597,
+        "final_composite_score": 1.5597,
+        "net_amplification": -1.1648,
+        "candidate_pool_size": 62,
+        "amplifier_menu": [
+          {
+            "slot": "prop",
+            "element": "赤いエサ入れ",
+            "source": "dynamic",
+            "score_with_f": 3.019,
+            "delta_m_vs_f": 0.2945,
+            "delta_m_solo": 2.5111,
+            "delta_m_cond": 0.2945,
+            "synergy": -2.2166,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "竹製の止まり木",
+            "source": "dynamic",
+            "score_with_f": 2.7929,
+            "delta_m_vs_f": 0.0684,
+            "delta_m_solo": 2.2289,
+            "delta_m_cond": 0.0684,
+            "synergy": -2.1605,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "framing",
+            "element": "手元のクローズアップ",
+            "source": "lexicon",
+            "score_with_f": 2.7527,
+            "delta_m_vs_f": 0.0282,
+            "delta_m_solo": 2.7375,
+            "delta_m_cond": -0.842,
+            "synergy": -3.5795,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "丸太の小鳥小屋",
+            "source": "dynamic",
+            "score_with_f": 2.6804,
+            "delta_m_vs_f": -0.044,
+            "delta_m_solo": 3.4917,
+            "delta_m_cond": -1.0518,
+            "synergy": -4.5435,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "木製の給水器",
+            "source": "dynamic",
+            "score_with_f": 2.613,
+            "delta_m_vs_f": -0.1115,
+            "delta_m_solo": 3.0662,
+            "delta_m_cond": -1.0699,
+            "synergy": -4.1361,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "薄ピンクの朝焼け",
+            "source": "dynamic",
+            "score_with_f": 2.5562,
+            "delta_m_vs_f": -0.1683,
+            "delta_m_solo": 3.4589,
+            "delta_m_cond": -1.2625,
+            "synergy": -4.7215,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "柔らかい金色の光",
+            "source": "dynamic",
+            "score_with_f": 2.42,
+            "delta_m_vs_f": -0.3045,
+            "delta_m_solo": 3.8808,
+            "delta_m_cond": -0.9146,
+            "synergy": -4.7954,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "attenuator_guardrails": [
+          {
+            "slot": "lighting",
+            "element": "くすんだ灰色の影",
+            "source": "lexicon",
+            "score_with_f": 1.2453,
+            "delta_m_vs_f": -1.4792,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "錆びた空き缶",
+            "source": "lexicon",
+            "score_with_f": 1.374,
+            "delta_m_vs_f": -1.3505,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "使い捨ての割り箸",
+            "source": "lexicon_probe",
+            "score_with_f": 1.3977,
+            "delta_m_vs_f": -1.3268,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "強い逆光のシルエット",
+            "source": "lexicon",
+            "score_with_f": 1.4644,
+            "delta_m_vs_f": -1.2601,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "dialogue_cue",
+            "element": "言葉を呑み込む長い沈黙",
+            "source": "lexicon",
+            "score_with_f": 1.4698,
+            "delta_m_vs_f": -1.2547,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "しわくちゃのビニール袋",
+            "source": "lexicon",
+            "score_with_f": 1.5169,
+            "delta_m_vs_f": -1.2076,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "audit": {
+          "draft_extracted_elements": [
+            "赤いエサ入れ",
+            "竹製の止まり木",
+            "丸太の小鳥小屋",
+            "薄ピンクの朝焼け",
+            "手元のクローズアップ"
+          ],
+          "draft_element_diagnostics": [
+            {
+              "slot": "prop",
+              "element": "赤いエサ入れ",
+              "score_with_f": 3.019,
+              "delta_m_vs_f": 0.2945,
+              "delta_m_solo": 2.5111,
+              "delta_m_loo": 0.0387,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "prop",
+              "element": "竹製の止まり木",
+              "score_with_f": 2.7929,
+              "delta_m_vs_f": 0.0684,
+              "delta_m_solo": 2.2289,
+              "delta_m_loo": -0.1263,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "environment",
+              "element": "丸太の小鳥小屋",
+              "score_with_f": 2.6804,
+              "delta_m_vs_f": -0.044,
+              "delta_m_solo": 3.4917,
+              "delta_m_loo": -0.1389,
+              "verdict": "supports"
+            },
+            {
+              "slot": "lighting",
+              "element": "薄ピンクの朝焼け",
+              "score_with_f": 2.5562,
+              "delta_m_vs_f": -0.1683,
+              "delta_m_solo": 3.4589,
+              "delta_m_loo": 0.0921,
+              "verdict": "supports"
+            },
+            {
+              "slot": "framing",
+              "element": "手元のクローズアップ",
+              "score_with_f": 2.7527,
+              "delta_m_vs_f": 0.0282,
+              "delta_m_solo": 2.7375,
+              "delta_m_loo": -0.2522,
+              "verdict": "amplifies"
+            }
+          ],
+          "flagged_attenuators": [],
+          "repair_triggered": false,
+          "repair_actions": [],
+          "post_repair_diagnostics": [],
+          "repair_accepted": false,
+          "repair_note": "減衰要素なし（差し替え不要）"
+        }
+      },
+      "selected_elements": [
+        {
+          "slot": "prop",
+          "element": "赤いエサ入れ",
+          "delta_m_vs_f": 0.2945,
+          "delta_m_solo": 2.5111,
+          "delta_m_loo": 0.0387,
+          "status": "amplifies",
+          "role_in_scene": "[小物・アクセント] F併置 ΔM1=+0.294（厳密増幅）、単独リフト ΔM_solo=+2.511 で「かわいい」を増幅。"
+        },
+        {
+          "slot": "prop",
+          "element": "竹製の止まり木",
+          "delta_m_vs_f": 0.0684,
+          "delta_m_solo": 2.2289,
+          "delta_m_loo": -0.1263,
+          "status": "amplifies",
+          "role_in_scene": "[小物・アクセント] F併置 ΔM1=+0.068（厳密増幅）、単独リフト ΔM_solo=+2.229 で「かわいい」を増幅。"
+        },
+        {
+          "slot": "environment",
+          "element": "丸太の小鳥小屋",
+          "delta_m_vs_f": -0.044,
+          "delta_m_solo": 3.4917,
+          "delta_m_loo": -0.1389,
+          "status": "supports",
+          "role_in_scene": "[環境・背景] 天井帯の高水準支持（F併置 ΔM1=-0.044, 単独リフト ΔM_solo=+3.492）。Fの強度を損なわず「かわいい」を維持。"
+        },
+        {
+          "slot": "lighting",
+          "element": "薄ピンクの朝焼け",
+          "delta_m_vs_f": -0.1683,
+          "delta_m_solo": 3.4589,
+          "delta_m_loo": 0.0921,
+          "status": "supports",
+          "role_in_scene": "[光・空気] 天井帯の高水準支持（F併置 ΔM1=-0.168, 単独リフト ΔM_solo=+3.459）。Fの強度を損なわず「かわいい」を維持。"
+        },
+        {
+          "slot": "framing",
+          "element": "手元のクローズアップ",
+          "delta_m_vs_f": 0.0282,
+          "delta_m_solo": 2.7375,
+          "delta_m_loo": -0.2522,
+          "status": "amplifies",
+          "role_in_scene": "[構図・姿勢] F併置 ΔM1=+0.028（厳密増幅）、単独リフト ΔM_solo=+2.737 で「かわいい」を増幅。"
+        }
+      ],
+      "dialogue_design": {
+        "speaker": "ハル",
+        "speech_intent": "文鳥を驚かせないよう、日常の世話を何気ない呼びかけで済ませ、距離を縮めながらもその温もりを説明せずに示す。",
+        "subtext": "言葉にしない愛情と、旅立つ前の日常を大切にしたい気持ちを、短い呼びかけの裏に残す。",
+        "emotional_hook": "短く素直な呼びかけが、ハルと文鳥の深い信頼関係を言葉の余白で感じさせ、受け手に守ってあげたいような「かわいい」を生じさせる。"
+      },
+      "name_storyboard": {
+        "page_beat_summary": "薄ピンクの朝にハルがそっと文鳥の世話をする何気ない仕草が、距離の近さと柔らかな信頼を静かに積み上げていく。",
+        "cuts": [
+          {
+            "cut_no": 1,
+            "shot_size_and_angle": "中景・やや低めアングル",
+            "visual_description": "パン屋の裏庭。丸太の小鳥小屋が朝の庭に置かれ、竹製の止まり木に文鳥がのんびりと止まっている。",
+            "lighting_and_atmosphere": "薄ピンクの朝焼けと柔らかい金色の光が庭を包み、空気がふわりと明るい",
+            "sound_or_sfx": "鳥のさえずり・朝の静かな環境音",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "物語の始まりを穏やかな日常の空気で開く"
+            },
+            "serving_elements": [
+              "丸太の小鳥小屋",
+              "竹製の止まり木",
+              "文鳥",
+              "薄ピンクの朝焼け"
+            ],
+            "cut_purpose": "冒頭の安心感を作り、日常の温もりを提示する"
+          },
+          {
+            "cut_no": 2,
+            "shot_size_and_angle": "手元のクローズアップ・俯瞰寄り",
+            "visual_description": "ハルの手がそっと赤いエサ入れを持ち、文鳥のそばへ静かに差し出す。文鳥は驚かず、少し首を傾げて見つめている。",
+            "lighting_and_atmosphere": "柔らかい金色の光が手元を優しく照らし、影の少ない明るい雰囲気",
+            "sound_or_sfx": "小さな物音・文鳥の囁くような声",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "おはよ。びっくりしないでね",
+              "intent": "驚かせないよう何気なく呼びかけ、距離の近さを示す"
+            },
+            "serving_elements": [
+              "ハル",
+              "文鳥",
+              "赤いエサ入れ",
+              "手元のクローズアップ"
+            ],
+            "cut_purpose": "日常の世話という何気ない仕草で絆の近さを感じさせる"
+          },
+          {
+            "cut_no": 3,
+            "shot_size_and_angle": "文鳥寄りのアップ・目線の高さ",
+            "visual_description": "文鳥が赤いエサ入れに少しだけ近づき、ハルの指先をまんまるな目で見つめる。竹製の止まり木にしっかりと止まっている。",
+            "lighting_and_atmosphere": "薄ピンクの光が文鳥の羽を透かすように柔らかく染める",
+            "sound_or_sfx": "ぷち、と小さな音",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "言葉の余白で信頼関係を感じさせる"
+            },
+            "serving_elements": [
+              "文鳥",
+              "竹製の止まり木",
+              "赤いエサ入れ"
+            ],
+            "cut_purpose": "反応の余白でかわいらしさと信頼を高める"
+          },
+          {
+            "cut_no": 4,
+            "shot_size_and_angle": "中景・横から見上げるアングル",
+            "visual_description": "ハルが小鳥小屋の扉をそっと閉め、文鳥を見上げながら微笑む。朝の光に包まれ、二人だけの静かな時間が続く。",
+            "lighting_and_atmosphere": "柔らかい金色の光が二人を包み、温かく穏やかな空気感",
+            "sound_or_sfx": "扉の小さな音・朝の風",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "今日もよろしくね",
+              "intent": "日常への素直な気持ちを短く残し、次シーンへの移行を穏やかに結ぶ"
+            },
+            "serving_elements": [
+              "ハル",
+              "文鳥",
+              "丸太の小鳥小屋"
+            ],
+            "cut_purpose": "日常の温もりを締め、次の世界への対比へつなぐ"
+          }
+        ],
+        "image_prompt_hints": [
+          "薄ピンクの朝焼け",
+          "丸太の小鳥小屋",
+          "竹製の止まり木",
+          "赤いエサ入れ",
+          "文鳥アップ",
+          "柔らかい金色の光"
+        ]
+      },
+      "owner_feedback": {
+        "overall_rating": null,
+        "element_tags": {},
+        "notes": ""
+      }
+    },
+    {
+      "scene_id": "S02",
+      "order": 2,
+      "context": "閉館後の自然史博物館の展示室",
+      "target_emotion": "高級",
+      "focal_element": "真鍮の天球儀",
+      "emotion_validation_status": "step2_4_validated",
+      "scene_purpose": {
+        "narrative_function": "S01の日常の愛らしさから一歩踏み出し、ハルが初めて『日常では触れられない知性と歴史の重み』に触れることで、パン屋という日常の外側へ向かう動機を視覚的に確立する発見のシーン。",
+        "emotional_goal": "派手な説明ではなく、真鍮の静かな輝きと老学芸員の慎ましい態度を通して、受け手に『近づいてはいけないほど格式高いものに、そっと許されたような高揚感』を感じさせる高級を目指す。",
+        "transition_from_prev": "S01の明るく柔らかい『かわいい』から、閉館後の静寂と展示室の深い陰影へ切り替えることで緩急をつけ、感情の温度を落として高みへ引き上げる。",
+        "rationale_summary": "場面「閉館後の自然史博物館の展示室」で中心要素「真鍮の天球儀」単体の行動PMIは +2.09（空場面比 +3.62）。選択要素（ベルベットのクッション, 天井の金縁モール, 象牙の指針盤, 暗赤の絨毯廊下）はいずれも減衰せず目標感情「高級」を支えている（ペア平均PMI +2.61, F単体比 +0.51）。"
+      },
+      "pmi_evidence": {
+        "baseline_empty_score": -1.5236,
+        "baseline_empty_prob": 0.1789,
+        "focal_score": 2.092,
+        "focal_prob": 0.8901,
+        "focal_lift": 3.6156,
+        "draft_pairwise_mean_score": 2.6057,
+        "final_pairwise_mean_score": 2.6057,
+        "pairwise_mean_delta_vs_f": 0.5137,
+        "draft_composite_score": 2.5433,
+        "final_composite_score": 2.5433,
+        "net_amplification": 0.4513,
+        "candidate_pool_size": 61,
+        "amplifier_menu": [
+          {
+            "slot": "prop",
+            "element": "ベルベットのクッション",
+            "source": "lexicon",
+            "score_with_f": 3.0275,
+            "delta_m_vs_f": 0.9355,
+            "delta_m_solo": 4.0816,
+            "delta_m_cond": 0.9355,
+            "synergy": -3.1461,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "天井の金縁モール",
+            "source": "dynamic",
+            "score_with_f": 2.8797,
+            "delta_m_vs_f": 0.7877,
+            "delta_m_solo": 3.4945,
+            "delta_m_cond": 0.3899,
+            "synergy": -3.1046,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "象牙の指針盤",
+            "source": "dynamic",
+            "score_with_f": 2.3935,
+            "delta_m_vs_f": 0.3015,
+            "delta_m_solo": 3.7543,
+            "delta_m_cond": 0.3015,
+            "synergy": -3.4529,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "暗赤の絨毯廊下",
+            "source": "dynamic",
+            "score_with_f": 2.1221,
+            "delta_m_vs_f": 0.0301,
+            "delta_m_solo": 3.5637,
+            "delta_m_cond": -0.8457,
+            "synergy": -4.4094,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "attenuator_guardrails": [
+          {
+            "slot": "dialogue_cue",
+            "element": "かすかな笑い声",
+            "source": "lexicon",
+            "score_with_f": -0.1735,
+            "delta_m_vs_f": -2.2655,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "剥がれた展示ラベル",
+            "source": "dynamic",
+            "score_with_f": 0.0233,
+            "delta_m_vs_f": -2.0687,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "ガラスケースの埃",
+            "source": "dynamic",
+            "score_with_f": 0.2555,
+            "delta_m_vs_f": -1.8365,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "石畳の路地",
+            "source": "lexicon",
+            "score_with_f": 0.2781,
+            "delta_m_vs_f": -1.8139,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "焼き立てのパン籠",
+            "source": "lexicon",
+            "score_with_f": 0.3155,
+            "delta_m_vs_f": -1.7765,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "dialogue_cue",
+            "element": "甲高い拡声器の売り声",
+            "source": "lexicon",
+            "score_with_f": 0.3264,
+            "delta_m_vs_f": -1.7656,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "audit": {
+          "draft_extracted_elements": [
+            "ベルベットのクッション",
+            "天井の金縁モール",
+            "象牙の指針盤",
+            "暗赤の絨毯廊下"
+          ],
+          "draft_element_diagnostics": [
+            {
+              "slot": "prop",
+              "element": "ベルベットのクッション",
+              "score_with_f": 3.0275,
+              "delta_m_vs_f": 0.9355,
+              "delta_m_solo": 4.0816,
+              "delta_m_loo": 0.3291,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "lighting",
+              "element": "天井の金縁モール",
+              "score_with_f": 2.8797,
+              "delta_m_vs_f": 0.7877,
+              "delta_m_solo": 3.4945,
+              "delta_m_loo": 0.146,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "prop",
+              "element": "象牙の指針盤",
+              "score_with_f": 2.3935,
+              "delta_m_vs_f": 0.3015,
+              "delta_m_solo": 3.7543,
+              "delta_m_loo": -0.0284,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "environment",
+              "element": "暗赤の絨毯廊下",
+              "score_with_f": 2.1221,
+              "delta_m_vs_f": 0.0301,
+              "delta_m_solo": 3.5637,
+              "delta_m_loo": -0.0849,
+              "verdict": "amplifies"
+            }
+          ],
+          "flagged_attenuators": [],
+          "repair_triggered": false,
+          "repair_actions": [],
+          "post_repair_diagnostics": [],
+          "repair_accepted": false,
+          "repair_note": "減衰要素なし（差し替え不要）"
+        }
+      },
+      "selected_elements": [
+        {
+          "slot": "prop",
+          "element": "ベルベットのクッション",
+          "delta_m_vs_f": 0.9355,
+          "delta_m_solo": 4.0816,
+          "delta_m_loo": 0.3291,
+          "status": "amplifies",
+          "role_in_scene": "[小物・アクセント] F併置 ΔM1=+0.935（厳密増幅）、単独リフト ΔM_solo=+4.082 で「高級」を増幅。"
+        },
+        {
+          "slot": "lighting",
+          "element": "天井の金縁モール",
+          "delta_m_vs_f": 0.7877,
+          "delta_m_solo": 3.4945,
+          "delta_m_loo": 0.146,
+          "status": "amplifies",
+          "role_in_scene": "[光・空気] F併置 ΔM1=+0.788（厳密増幅）、単独リフト ΔM_solo=+3.494 で「高級」を増幅。"
+        },
+        {
+          "slot": "prop",
+          "element": "象牙の指針盤",
+          "delta_m_vs_f": 0.3015,
+          "delta_m_solo": 3.7543,
+          "delta_m_loo": -0.0284,
+          "status": "amplifies",
+          "role_in_scene": "[小物・アクセント] F併置 ΔM1=+0.301（厳密増幅）、単独リフト ΔM_solo=+3.754 で「高級」を増幅。"
+        },
+        {
+          "slot": "environment",
+          "element": "暗赤の絨毯廊下",
+          "delta_m_vs_f": 0.0301,
+          "delta_m_solo": 3.5637,
+          "delta_m_loo": -0.0849,
+          "status": "amplifies",
+          "role_in_scene": "[環境・背景] F併置 ΔM1=+0.030（厳密増幅）、単独リフト ΔM_solo=+3.564 で「高級」を増幅。"
+        }
+      ],
+      "dialogue_design": {
+        "speaker": "老学芸員",
+        "speech_intent": "天球儀の知識を語るのではなく、ハルがその重みを自分のものとして受け取る覚悟があるかを見極め、彼を『見るだけの子ども』から『受け継ぐ者』へと格上げするかどうかを問う。",
+        "subtext": "学芸員自身も、祖父の時代の記録を誰かに託したいという切なさと、ハルがまだ小さく頼りないことへのためらいを隠し、答えを急かさない余白を残す。",
+        "emotional_hook": "価値の説明を避け資格を問うことで、セリフ自体が『特別な者だけに許される問い』として響き、受け手もまたハルと同じく選ばれた者であるかのような格式ある没入感を生む。"
+      },
+      "name_storyboard": {
+        "page_beat_summary": "閉館後の静寂な展示室で、暗赤の絨毯廊下を進むハルが真鍮の天球儀の静かな輝きに触れ、老学芸員の慎ましい問いによって、見る者から受け継ぐ者へ踏み出す高みへの一歩を感じさせる流れ。",
+        "cuts": [
+          {
+            "cut_no": 1,
+            "shot_size_and_angle": "遠景・低アングル",
+            "visual_description": "暗赤の絨毯廊下が一点へ伸び、奥に天球儀の金色の輪郭だけが浮かぶ。ハルは廊下の端に小さく立っている。",
+            "lighting_and_atmosphere": "深い影に金縁モールが細く光る、静かな展示室の空気",
+            "sound_or_sfx": "静寂",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "明るい日常から静寂へ切り替え、距離感を作る"
+            },
+            "serving_elements": [
+              "暗赤の絨毯廊下",
+              "天井の金縁モール",
+              "真鍮の天球儀"
+            ],
+            "cut_purpose": "緩急をつけ、静寂の中の格式ある世界へ入る"
+          },
+          {
+            "cut_no": 2,
+            "shot_size_and_angle": "中景・やや低いアングル",
+            "visual_description": "ベルベットのクッションの上に置かれた真鍮の天球儀。象牙の指針盤が静かに並ぶ。ハルは手を伸ばしかけて止まっている。",
+            "lighting_and_atmosphere": "天球儀の表面にだけ柔らかな金色の光が集まり、周囲は深い影",
+            "sound_or_sfx": "間",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "触れてはいけない重みを、動きの止まりで示す"
+            },
+            "serving_elements": [
+              "真鍮の天球儀",
+              "ベルベットのクッション",
+              "象牙の指針盤"
+            ],
+            "cut_purpose": "中心要素の静かな輝きで高級感を立ち上げる"
+          },
+          {
+            "cut_no": 3,
+            "shot_size_and_angle": "中近景・正面",
+            "visual_description": "老学芸員が天球儀の少し離れた場所で、ハルを見つめている。ハルは目を上げ、答えに詰まっている。",
+            "lighting_and_atmosphere": "老学芸員の横顔に金縁モールの光が僅かに差し込む",
+            "sound_or_sfx": "静寂",
+            "dialogue": {
+              "speaker": "老学芸員",
+              "line": "……覚悟は、できてるかね。",
+              "intent": "知識の説明を避け、ハルの覚悟をそっと問う"
+            },
+            "serving_elements": [
+              "老学芸員",
+              "天井の金縁モール"
+            ],
+            "cut_purpose": "選ばれた者にだけ許される問いとして、受け手とハルを同じ高みに置く"
+          },
+          {
+            "cut_no": 4,
+            "shot_size_and_angle": "近景・やや低いアングル",
+            "visual_description": "ハルが一歩だけ天球儀に近づき、指針盤を見つめ直す。天球儀の光が少しだけ強くなる。",
+            "lighting_and_atmosphere": "金色の光がハルの横顔を包み込む",
+            "sound_or_sfx": "間",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "……はい。",
+              "intent": "短い返事で、受け継ぐ者の覚悟を示す"
+            },
+            "serving_elements": [
+              "真鍮の天球儀",
+              "象牙の指針盤"
+            ],
+            "cut_purpose": "見る者から受け継ぐ者へ踏み出す決意でシーンを閉じる"
+          }
+        ],
+        "image_prompt_hints": [
+          "真鍮の天球儀",
+          "ベルベットのクッション",
+          "象牙の指針盤",
+          "暗赤の絨毯廊下",
+          "天井の金縁モール",
+          "閉館後の博物館展示室"
+        ]
+      },
+      "owner_feedback": {
+        "overall_rating": null,
+        "element_tags": {},
+        "notes": ""
+      }
+    },
+    {
+      "scene_id": "S03",
+      "order": 3,
+      "context": "強風の吹く灯台の展望台",
+      "target_emotion": "かっこいい",
+      "focal_element": "トレンチコート",
+      "emotion_validation_status": "step2_4_validated",
+      "scene_purpose": {
+        "narrative_function": "S02で天球儀に触れて芽生えた憧れと迷いを、物語の山場として決意へと変換し、S04の静かな旅立ちへ向かう感情の軸を確定させるシーンである。",
+        "emotional_goal": "派手な宣言ではなく、強風に耐えながら静かに立つ少年の姿勢そのものに、背筋が伸びるような凛とした「かっこよさ」を感じさせる。",
+        "transition_from_prev": "S02の高級で格式ある静寂から、風と高さという圧力を導入して緩急をつけ、内向的な憧れを外向的な覚悟へと引き上げる。",
+        "rationale_summary": "場面「強風の吹く灯台の展望台」で中心要素「トレンチコート」単体の行動PMIは +3.70（空場面比 +3.85）。選択要素（海を見渡す高台, 吹き上げる白波の水平線, 肩越しの振り返り, 強い逆光のシルエット, 真鍮製の方位盤）はいずれも減衰せず目標感情「かっこいい」を支えている（ペア平均PMI +3.34, F単体比 -0.36）。"
+      },
+      "pmi_evidence": {
+        "baseline_empty_score": -0.1538,
+        "baseline_empty_prob": 0.4616,
+        "focal_score": 3.696,
+        "focal_prob": 0.9758,
+        "focal_lift": 3.8498,
+        "draft_pairwise_mean_score": 3.3374,
+        "final_pairwise_mean_score": 3.3374,
+        "pairwise_mean_delta_vs_f": -0.3586,
+        "draft_composite_score": 2.4535,
+        "final_composite_score": 2.4535,
+        "net_amplification": -1.2425,
+        "candidate_pool_size": 62,
+        "amplifier_menu": [
+          {
+            "slot": "environment",
+            "element": "海を見渡す高台",
+            "source": "lexicon",
+            "score_with_f": 3.5303,
+            "delta_m_vs_f": -0.1657,
+            "delta_m_solo": 3.2287,
+            "delta_m_cond": -0.1657,
+            "synergy": -3.3944,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "吹き上げる白波の水平線",
+            "source": "dynamic",
+            "score_with_f": 3.3089,
+            "delta_m_vs_f": -0.387,
+            "delta_m_solo": 2.8222,
+            "delta_m_cond": -0.387,
+            "synergy": -3.2092,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "framing",
+            "element": "肩越しの振り返り",
+            "source": "lexicon",
+            "score_with_f": 3.3027,
+            "delta_m_vs_f": -0.3933,
+            "delta_m_solo": 3.4024,
+            "delta_m_cond": -0.3933,
+            "synergy": -3.7957,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "強い逆光のシルエット",
+            "source": "lexicon",
+            "score_with_f": 3.283,
+            "delta_m_vs_f": -0.413,
+            "delta_m_solo": 4.125,
+            "delta_m_cond": -0.413,
+            "synergy": -4.538,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "真鍮製の方位盤",
+            "source": "dynamic",
+            "score_with_f": 3.262,
+            "delta_m_vs_f": -0.4339,
+            "delta_m_solo": 3.0264,
+            "delta_m_cond": -0.4339,
+            "synergy": -3.4604,
+            "tier": "ceiling_support",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "attenuator_guardrails": [
+          {
+            "slot": "prop",
+            "element": "派手なプラスチックのメガホン",
+            "source": "lexicon",
+            "score_with_f": 0.6139,
+            "delta_m_vs_f": -3.0821,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "古書が積まれた書斎",
+            "source": "lexicon",
+            "score_with_f": 1.1904,
+            "delta_m_vs_f": -2.5056,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "朝の市場の片隅",
+            "source": "lexicon",
+            "score_with_f": 1.2416,
+            "delta_m_vs_f": -2.4544,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "lighting",
+            "element": "ギラつく派手なストロボ光",
+            "source": "lexicon",
+            "score_with_f": 1.3974,
+            "delta_m_vs_f": -2.2986,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "騒がしい工事のドリル音",
+            "source": "lexicon_probe",
+            "score_with_f": 1.4944,
+            "delta_m_vs_f": -2.2016,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "dialogue_cue",
+            "element": "耳障りな雑踏の怒鳴り声",
+            "source": "lexicon",
+            "score_with_f": 1.6339,
+            "delta_m_vs_f": -2.0621,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "audit": {
+          "draft_extracted_elements": [
+            "海を見渡す高台",
+            "吹き上げる白波の水平線",
+            "肩越しの振り返り",
+            "強い逆光のシルエット",
+            "真鍮製の方位盤"
+          ],
+          "draft_element_diagnostics": [
+            {
+              "slot": "environment",
+              "element": "海を見渡す高台",
+              "score_with_f": 3.5303,
+              "delta_m_vs_f": -0.1657,
+              "delta_m_solo": 3.2287,
+              "delta_m_loo": -0.0079,
+              "verdict": "supports"
+            },
+            {
+              "slot": "environment",
+              "element": "吹き上げる白波の水平線",
+              "score_with_f": 3.3089,
+              "delta_m_vs_f": -0.387,
+              "delta_m_solo": 2.8222,
+              "delta_m_loo": 0.3698,
+              "verdict": "supports"
+            },
+            {
+              "slot": "framing",
+              "element": "肩越しの振り返り",
+              "score_with_f": 3.3027,
+              "delta_m_vs_f": -0.3933,
+              "delta_m_solo": 3.4024,
+              "delta_m_loo": 0.5197,
+              "verdict": "supports"
+            },
+            {
+              "slot": "lighting",
+              "element": "強い逆光のシルエット",
+              "score_with_f": 3.283,
+              "delta_m_vs_f": -0.413,
+              "delta_m_solo": 4.125,
+              "delta_m_loo": 0.2972,
+              "verdict": "supports"
+            },
+            {
+              "slot": "prop",
+              "element": "真鍮製の方位盤",
+              "score_with_f": 3.262,
+              "delta_m_vs_f": -0.4339,
+              "delta_m_solo": 3.0264,
+              "delta_m_loo": -0.0663,
+              "verdict": "supports"
+            }
+          ],
+          "flagged_attenuators": [],
+          "repair_triggered": false,
+          "repair_actions": [],
+          "post_repair_diagnostics": [],
+          "repair_accepted": false,
+          "repair_note": "減衰要素なし（差し替え不要）"
+        }
+      },
+      "selected_elements": [
+        {
+          "slot": "environment",
+          "element": "海を見渡す高台",
+          "delta_m_vs_f": -0.1657,
+          "delta_m_solo": 3.2287,
+          "delta_m_loo": -0.0079,
+          "status": "supports",
+          "role_in_scene": "[環境・背景] 天井帯の高水準支持（F併置 ΔM1=-0.166, 単独リフト ΔM_solo=+3.229）。Fの強度を損なわず「かっこいい」を維持。"
+        },
+        {
+          "slot": "environment",
+          "element": "吹き上げる白波の水平線",
+          "delta_m_vs_f": -0.387,
+          "delta_m_solo": 2.8222,
+          "delta_m_loo": 0.3698,
+          "status": "supports",
+          "role_in_scene": "[環境・背景] 天井帯の高水準支持（F併置 ΔM1=-0.387, 単独リフト ΔM_solo=+2.822）。Fの強度を損なわず「かっこいい」を維持。"
+        },
+        {
+          "slot": "framing",
+          "element": "肩越しの振り返り",
+          "delta_m_vs_f": -0.3933,
+          "delta_m_solo": 3.4024,
+          "delta_m_loo": 0.5197,
+          "status": "supports",
+          "role_in_scene": "[構図・姿勢] 天井帯の高水準支持（F併置 ΔM1=-0.393, 単独リフト ΔM_solo=+3.402）。Fの強度を損なわず「かっこいい」を維持。"
+        },
+        {
+          "slot": "lighting",
+          "element": "強い逆光のシルエット",
+          "delta_m_vs_f": -0.413,
+          "delta_m_solo": 4.125,
+          "delta_m_loo": 0.2972,
+          "status": "supports",
+          "role_in_scene": "[光・空気] 天井帯の高水準支持（F併置 ΔM1=-0.413, 単独リフト ΔM_solo=+4.125）。Fの強度を損なわず「かっこいい」を維持。"
+        },
+        {
+          "slot": "prop",
+          "element": "真鍮製の方位盤",
+          "delta_m_vs_f": -0.4339,
+          "delta_m_solo": 3.0264,
+          "delta_m_loo": -0.0663,
+          "status": "supports",
+          "role_in_scene": "[小物・アクセント] 天井帯の高水準支持（F併置 ΔM1=-0.434, 単独リフト ΔM_solo=+3.026）。Fの強度を損なわず「かっこいい」を維持。"
+        }
+      ],
+      "dialogue_design": {
+        "speaker": "ハル",
+        "speech_intent": "誰かに説明するためではなく、自分自身の迷いを断ち切るため、風に負けない低い声で自分の選択を確定させる。",
+        "subtext": "言葉にできない不安や、祖父への未練を隠し、まだ震えそうな手の感覚を誰にも見せないようにしようとする、言い切ることへの強いこだわり。",
+        "emotional_hook": "大げさなセリフを避けることで、トレンチコートの襟をとらえ、風に耐える身体の静けさがそのまま決意の重みとなり、受け手に「かっこいい」と感じさせる。"
+      },
+      "name_storyboard": {
+        "page_beat_summary": "強風の中で揺れながらも立ち止まらない少年の背中を追い、最後は振り返る静けさで決意が姿勢として立ち上がる流れ。",
+        "cuts": [
+          {
+            "cut_no": 1,
+            "shot_size_and_angle": "遠景・やや低めアングル",
+            "visual_description": "展望台の円形の縁に、トレンチコートを着たハルがひとり立つ。背後の海原に白波が立っており、コートの裾と髪が強く横に流れる。",
+            "lighting_and_atmosphere": "夕暮れの冷たい光。逆光で輪郭が少しだけ白く縁どられ、空気は澄んでいても風の圧力が画面いっぱいに伝わる。",
+            "sound_or_sfx": "強風の音",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "セリフを置かず、風圧の中に立つ姿勢そのもので場の緊張を作る"
+            },
+            "serving_elements": [
+              "トレンチコート",
+              "海を見渡す高台",
+              "吹き上げる白波の水平線"
+            ],
+            "cut_purpose": "S02の静寂から風と高さを導入し、決意へ向かう圧力を提示する"
+          },
+          {
+            "cut_no": 2,
+            "shot_size_and_angle": "中景・横から少し低いアングル",
+            "visual_description": "ハルが風に煽られながらも踏ん張り、左手でトレンチコートの襟をしっかりと掴んでいる。右手は方位盤の縁に置かれたまま、指先がわずかに力を込めている。",
+            "lighting_and_atmosphere": "逆光が強く、顔は半分影になる。コートの布目と手の緊張がよく見える。",
+            "sound_or_sfx": "風の音、布擦れる音",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "震えそうな手を見せない工夫を視覚で示し、言葉が出る前の間を作る"
+            },
+            "serving_elements": [
+              "トレンチコート",
+              "真鍮製の方位盤"
+            ],
+            "cut_purpose": "内側の迷いを身体の静けさに変換し、次コマの短い言葉へつなげる"
+          },
+          {
+            "cut_no": 3,
+            "shot_size_and_angle": "アップ寄り・正面やや低めアングル",
+            "visual_description": "風に耐えながらも、ハルは口をわずかに開ける。襟を掴んだ手は緩めず、視線は前方に定まっている。背景の白波が大きく見切れる。",
+            "lighting_and_atmosphere": "逆光が顔の輪郭を際立たせ、声の小ささと背筋の伸びを同時に感じさせる。",
+            "sound_or_sfx": "風の音の中に、かすかに声",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "行く。",
+              "intent": "誰に説明するのでもなく、自分に言い聞かせるように短く言い切り、迷いを断つ"
+            },
+            "serving_elements": [
+              "トレンチコート",
+              "強い逆光のシルエット"
+            ],
+            "cut_purpose": "派手な宣言を避け、低い声と姿勢で決意を確定させる"
+          },
+          {
+            "cut_no": 4,
+            "shot_size_and_angle": "中景・肩越しの振り返り",
+            "visual_description": "ハルが少しだけ振り返り、視線を投げてから再び前を向く。トレンチコートの襟は風で少し跳ね上がるが、身体は一歩も動かずに立っている。",
+            "lighting_and_atmosphere": "逆光が少し弱まり、輪郭が柔らかく残る。静けさが画面に広がる。",
+            "sound_or_sfx": "風の音が少し遠のく間",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "言葉を置かず、振り返って前を向く動作で静かな決意を締める"
+            },
+            "serving_elements": [
+              "トレンチコート",
+              "肩越しの振り返り",
+              "海を見渡す高台"
+            ],
+            "cut_purpose": "かっこよさを説明ではなく姿勢の余韻として残し、次の静かな旅立ちへ接続する"
+          }
+        ],
+        "image_prompt_hints": [
+          "トレンチコートを着た少年",
+          "強風の灯台展望台",
+          "海の白波と水平線",
+          "強い逆光のシルエット",
+          "襟を掴む手のアップ",
+          "肩越しの振り返り"
+        ]
+      },
+      "owner_feedback": {
+        "overall_rating": null,
+        "element_tags": {},
+        "notes": ""
+      }
+    },
+    {
+      "scene_id": "S04",
+      "order": 4,
+      "context": "始発前の無人駅のホーム",
+      "target_emotion": "切ない",
+      "focal_element": "古びた切符",
+      "emotion_validation_status": "newly_tested_unvalidated",
+      "scene_purpose": {
+        "narrative_function": "S03で固めた決意の熱を静寂に置き換え、始発を待つ無人駅で『もう戻れない』時間の不可逆性を噛み締めさせることで、物語全体に静かな余韻を持たせる締めのシーン。",
+        "emotional_goal": "派手な感情ではなく、切符を握る指先の震えやホームの静けさに宿る、去り際の寂しさと『行ってしまった』という喪失感を、穏やかで深い切なさとして受け手に残す。",
+        "transition_from_prev": "灯台での風に逆らう鋭い決意の緊張感を一気に解きほぐし、音のない駅の静寂へ落とすことで、決意の裏側にある『寂しさ』を浮かび上がらせる緩急の設計。",
+        "rationale_summary": "場面「始発前の無人駅のホーム」で中心要素「古びた切符」単体の行動PMIは +2.72（空場面比 +0.97）。選択要素（止まった時計の音, 枯れた駅名標）はいずれも減衰せず目標感情「切ない」を支えている（ペア平均PMI +2.59, F単体比 -0.13）。"
+      },
+      "pmi_evidence": {
+        "baseline_empty_score": 1.7512,
+        "baseline_empty_prob": 0.8521,
+        "focal_score": 2.7233,
+        "focal_prob": 0.9384,
+        "focal_lift": 0.9721,
+        "draft_pairwise_mean_score": 2.5915,
+        "final_pairwise_mean_score": 2.5915,
+        "pairwise_mean_delta_vs_f": -0.1318,
+        "draft_composite_score": 1.7787,
+        "final_composite_score": 1.7787,
+        "net_amplification": -0.9446,
+        "candidate_pool_size": 62,
+        "amplifier_menu": [
+          {
+            "slot": "dialogue_cue",
+            "element": "止まった時計の音",
+            "source": "dynamic",
+            "score_with_f": 2.8101,
+            "delta_m_vs_f": 0.0868,
+            "delta_m_solo": 1.047,
+            "delta_m_cond": 0.0868,
+            "synergy": -0.9601,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "枯れた駅名標",
+            "source": "dynamic",
+            "score_with_f": 2.7463,
+            "delta_m_vs_f": 0.0231,
+            "delta_m_solo": 0.846,
+            "delta_m_cond": -0.4225,
+            "synergy": -1.2684,
+            "tier": "strict_amplifier",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "attenuator_guardrails": [
+          {
+            "slot": "lighting",
+            "element": "ギラつく派手なストロボ光",
+            "source": "lexicon",
+            "score_with_f": 0.819,
+            "delta_m_vs_f": -1.9043,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "使い捨ての割り箸",
+            "source": "lexicon_probe",
+            "score_with_f": 0.9214,
+            "delta_m_vs_f": -1.8019,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "風車の見える丘",
+            "source": "lexicon",
+            "score_with_f": 1.1838,
+            "delta_m_vs_f": -1.5395,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "prop",
+            "element": "汚れた雑巾",
+            "source": "lexicon_probe",
+            "score_with_f": 1.256,
+            "delta_m_vs_f": -1.4673,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "港の灯りが遠い岸壁",
+            "source": "lexicon",
+            "score_with_f": 1.328,
+            "delta_m_vs_f": -1.3952,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          },
+          {
+            "slot": "environment",
+            "element": "星空の広がる屋上",
+            "source": "lexicon",
+            "score_with_f": 1.4036,
+            "delta_m_vs_f": -1.3196,
+            "delta_m_solo": null,
+            "delta_m_cond": null,
+            "synergy": null,
+            "tier": "attenuator",
+            "owner_preference_weight": 0.0
+          }
+        ],
+        "audit": {
+          "draft_extracted_elements": [
+            "止まった時計の音",
+            "枯れた駅名標",
+            "ホームの長い間",
+            "冷たい青白い始発前の一灯"
+          ],
+          "draft_element_diagnostics": [
+            {
+              "slot": "environment",
+              "element": "止まった時計の音",
+              "score_with_f": 2.8101,
+              "delta_m_vs_f": 0.0868,
+              "delta_m_solo": 1.047,
+              "delta_m_loo": -0.261,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "prop",
+              "element": "枯れた駅名標",
+              "score_with_f": 2.7463,
+              "delta_m_vs_f": 0.0231,
+              "delta_m_solo": 0.846,
+              "delta_m_loo": 0.152,
+              "verdict": "amplifies"
+            },
+            {
+              "slot": "framing",
+              "element": "ホームの長い間",
+              "score_with_f": 2.4439,
+              "delta_m_vs_f": -0.2794,
+              "delta_m_solo": 0.6317,
+              "delta_m_loo": -0.0711,
+              "verdict": "neutral"
+            },
+            {
+              "slot": "lighting",
+              "element": "冷たい青白い始発前の一灯",
+              "score_with_f": 2.3656,
+              "delta_m_vs_f": -0.3576,
+              "delta_m_solo": 0.7207,
+              "delta_m_loo": -0.3145,
+              "verdict": "neutral"
+            }
+          ],
+          "flagged_attenuators": [],
+          "repair_triggered": false,
+          "repair_actions": [],
+          "post_repair_diagnostics": [],
+          "repair_accepted": false,
+          "repair_note": "減衰要素なし（差し替え不要）"
+        }
+      },
+      "selected_elements": [
+        {
+          "slot": "environment",
+          "element": "止まった時計の音",
+          "delta_m_vs_f": 0.0868,
+          "delta_m_solo": 1.047,
+          "delta_m_loo": -0.261,
+          "status": "amplifies",
+          "role_in_scene": "[環境・背景] F併置 ΔM1=+0.087（厳密増幅）、単独リフト ΔM_solo=+1.047 で「切ない」を増幅。"
+        },
+        {
+          "slot": "prop",
+          "element": "枯れた駅名標",
+          "delta_m_vs_f": 0.0231,
+          "delta_m_solo": 0.846,
+          "delta_m_loo": 0.152,
+          "status": "amplifies",
+          "role_in_scene": "[小物・アクセント] F併置 ΔM1=+0.023（厳密増幅）、単独リフト ΔM_solo=+0.846 で「切ない」を増幅。"
+        },
+        {
+          "slot": "framing",
+          "element": "ホームの長い間",
+          "delta_m_vs_f": -0.2794,
+          "delta_m_solo": 0.6317,
+          "delta_m_loo": -0.0711,
+          "status": "neutral",
+          "role_in_scene": "[構図・姿勢] 中立補助（F併置 ΔM1=-0.279, 単独リフト=+0.632）。場面の自然さを保ちつつ「切ない」を大きく損なわない補助要素。"
+        },
+        {
+          "slot": "lighting",
+          "element": "冷たい青白い始発前の一灯",
+          "delta_m_vs_f": -0.3576,
+          "delta_m_solo": 0.7207,
+          "delta_m_loo": -0.3145,
+          "status": "neutral",
+          "role_in_scene": "[光・空気] 中立補助（F併置 ΔM1=-0.358, 単独リフト=+0.721）。場面の自然さを保ちつつ「切ない」を大きく損なわない補助要素。"
+        }
+      ],
+      "dialogue_design": {
+        "speaker": "無言／モノローグ",
+        "speech_intent": "振り返ることを許さない自分に言い聞かせるため、誰にも聞かせるつもりのない小さな独り言で、切符の古びた触感に集中し、過去への未練を言葉にせずに済ませる。",
+        "subtext": "言えなかった『祖父さん、ごめんなさい』や『帰りたい』という本音を、切符を握り直す仕草に置き換え、沈黙の中に『もう一度だけ』という未練を残す。",
+        "emotional_hook": "セリフを最小限に抑え、切符を握る手の震えと始発の汽笛の遠さに集中させることで、言葉では言えない別れの切なさを、受け手自身の想像で補完させ、余韻を強める。"
+      },
+      "name_storyboard": {
+        "page_beat_summary": "無人のホームの静寂に立つハルが、握りしめた古びた切符を見つめ直すうち、決意の熱が静けさに溶け、指先の震えと遠い汽笛に切なさが残る流れ。",
+        "cuts": [
+          {
+            "cut_no": 1,
+            "shot_size_and_angle": "遠景・ホームを横に捉えた低めのアングル",
+            "visual_description": "始発前の無人駅ホーム。ハルはベンチにも腰掛けず、ホームの端に小さく立っている。奥に枯れた駅名標と止まった時計が見える。",
+            "lighting_and_atmosphere": "冷たい青白い薄明け。ホームは白に近い灰色に沈み、影は柔らかく伸びている",
+            "sound_or_sfx": "無音。遠くで止まった時計の音だけが、かすかに残る",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "セリフを置かず静寂そのもので、前の緊張を解きほぐす"
+            },
+            "serving_elements": [
+              "枯れた駅名標",
+              "止まった時計の音",
+              "ホームの長い間"
+            ],
+            "cut_purpose": "静寂の世界観を提示し、感情を穏やかに落として場を静かにする"
+          },
+          {
+            "cut_no": 2,
+            "shot_size_and_angle": "中景・ハルの横顔に寄ったやや低いアングル",
+            "visual_description": "ハルはポケットから古びた切符を取り出し、指先で縁をなぞっている。表情は見せず、視線だけ切符に集中している。",
+            "lighting_and_atmosphere": "冷たい一灯の光が頬の端だけをかすかに照らす。影の多い穏やかな空気",
+            "sound_or_sfx": "指先の擦れる小さな音だけ",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "……もう、戻れないんだな。",
+              "intent": "誰にも聞かせるつもりのない小さな独り言で、切符の触感に集中し過去への未練を言葉にせずに済ませる"
+            },
+            "serving_elements": [
+              "古びた切符",
+              "冷たい青白い始発前の一灯"
+            ],
+            "cut_purpose": "切符という中心要素に感情を集め、不可逆性を静かに噛み締めさせる"
+          },
+          {
+            "cut_no": 3,
+            "shot_size_and_angle": "特写・手元に大きく寄った俯瞰気味",
+            "visual_description": "古びた切符を握るハルの手。指先がわずかに震え、切符の角が少しだけめくれている。背景はぼかされたホームの白。",
+            "lighting_and_atmosphere": "淡い光の中で手だけが浮かび上がる。色はくすんだ暖色と冷色の境界に静かに沈む",
+            "sound_or_sfx": "間。震えの音はなく、静けさだけが続く",
+            "dialogue": {
+              "speaker": "",
+              "line": "",
+              "intent": "セリフを置かず、震える仕草で言えなかった気持ちを置き換える"
+            },
+            "serving_elements": [
+              "古びた切符",
+              "ホームの長い間"
+            ],
+            "cut_purpose": "震えという身体の動きで喪失感を可視化し、余韻を強める"
+          },
+          {
+            "cut_no": 4,
+            "shot_size_and_angle": "遠景・ホームの端から線路を見渡す引きの構図",
+            "visual_description": "ハルは切符をもう一度握り直し、遠くの線路を見つめている。始発の汽笛はまだ遠く、駅名標の文字が少しだけ見える。",
+            "lighting_and_atmosphere": "薄明けの光が少しだけ強くなっているが、全体は静かな白に包まれる",
+            "sound_or_sfx": "遠くでかすかに聞こえる汽笛。すぐには届かない",
+            "dialogue": {
+              "speaker": "ハル",
+              "line": "……もう一度だけ、見たかった。",
+              "intent": "未練を言葉にせずに済ませた分、沈黙の中に残る『もう一度だけ』という気持ちを小さく漏らす"
+            },
+            "serving_elements": [
+              "古びた切符",
+              "枯れた駅名標",
+              "止まった時計の音",
+              "ホームの長い間"
+            ],
+            "cut_purpose": "汽笛の遠さと握り直す仕草で、去り際の切なさを静かに締める"
+          }
+        ],
+        "image_prompt_hints": [
+          "無人駅ホーム",
+          "古びた切符を握る手",
+          "冷たい青白い薄明け",
+          "枯れた駅名標",
+          "止まった時計",
+          "指先の震え"
+        ]
+      },
+      "owner_feedback": {
+        "overall_rating": null,
+        "element_tags": {},
+        "notes": ""
+      }
+    }
+  ]
+}

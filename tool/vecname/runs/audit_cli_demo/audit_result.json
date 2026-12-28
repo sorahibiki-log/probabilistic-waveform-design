@@ -1,0 +1,81 @@
+{
+  "context": "強風の吹く灯台の展望台",
+  "target_emotion": "かっこいい",
+  "focal_element": "トレンチコート",
+  "baseline_empty_score": -0.1538,
+  "focal_score": 3.696,
+  "pairwise_mean_score": 2.3639,
+  "pairwise_mean_delta_vs_f": -1.3321,
+  "composite_score": 1.4314,
+  "net_amplification": -2.2646,
+  "diagnostics": [
+    {
+      "slot": "lighting",
+      "element": "強い逆光のシルエット",
+      "score_with_f": 3.283,
+      "delta_m_vs_f": -0.413,
+      "delta_m_solo": 4.125,
+      "delta_m_loo": 0.2224,
+      "verdict": "supports"
+    },
+    {
+      "slot": "prop",
+      "element": "派手なパーティーハット",
+      "score_with_f": 0.131,
+      "delta_m_vs_f": -3.565,
+      "delta_m_solo": 0.4974,
+      "delta_m_loo": -1.7678,
+      "verdict": "attenuates"
+    },
+    {
+      "slot": "prop",
+      "element": "黒革の手袋",
+      "score_with_f": 3.6776,
+      "delta_m_vs_f": -0.0184,
+      "delta_m_solo": 3.1901,
+      "delta_m_loo": 0.2209,
+      "verdict": "supports"
+    }
+  ],
+  "flagged_attenuators": [
+    "派手なパーティーハット"
+  ],
+  "suggested_replacements": [
+    {
+      "slot": "lighting",
+      "element": "金色の夕日の差し込み",
+      "source": "lexicon",
+      "score_with_f": 3.5481,
+      "delta_m_vs_f": -0.1478,
+      "delta_m_solo": 3.4057,
+      "delta_m_cond": -0.1478,
+      "synergy": -3.5535,
+      "tier": "ceiling_support",
+      "owner_preference_weight": 0.0
+    },
+    {
+      "slot": "framing",
+      "element": "肩越しの振り返り",
+      "source": "lexicon",
+      "score_with_f": 3.3027,
+      "delta_m_vs_f": -0.3933,
+      "delta_m_solo": 3.4024,
+      "delta_m_cond": -0.3933,
+      "synergy": -3.7957,
+      "tier": "ceiling_support",
+      "owner_preference_weight": 0.0
+    }
+  ],
+  "telemetry": {
+    "pmi_calls": 62,
+    "pmi_cache_hits": 14,
+    "chat_calls": 0,
+    "prompt_tokens": 13601,
+    "completion_tokens": 62,
+    "cached_tokens": 0,
+    "pmi_latency_mean_sec": 0.2687,
+    "pmi_latency_p95_sec": 0.2873,
+    "chat_latency_mean_sec": 0.0,
+    "error_count": 0
+  }
+}

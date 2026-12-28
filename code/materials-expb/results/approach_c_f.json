@@ -1,0 +1,1053 @@
+{
+  "axes": [
+    {
+      "id": "tension",
+      "label": "緊張感",
+      "desc": "危機感・ハラハラする緊迫感・切迫した緊張"
+    },
+    {
+      "id": "curiosity",
+      "label": "知的好奇心",
+      "desc": "謎への興味・仕組みや真相を知りたくなる知的興奮"
+    },
+    {
+      "id": "surprise",
+      "label": "意外性",
+      "desc": "予想を裏切る展開・どんでん返し・意表を突く驚き"
+    },
+    {
+      "id": "catharsis",
+      "label": "爽快感",
+      "desc": "鮮やかな決着・知的な痛快さ・スカッとする達成感"
+    },
+    {
+      "id": "unease",
+      "label": "不穏さ",
+      "desc": "気味の悪さ・不気味な予感・じわじわとした不安や狂気"
+    },
+    {
+      "id": "wit",
+      "label": "軽妙さ",
+      "desc": "ユーモア・皮肉な可笑しみ・軽快な掛け合いや遊び心"
+    }
+  ],
+  "calibration": {
+    "wins": 6,
+    "total": 6,
+    "framing_spearman_rho": 0.7413,
+    "pairs": [
+      {
+        "axis": "tension",
+        "label": "緊張感",
+        "pos_pmi": 5.43635,
+        "neg_pmi": -0.58106,
+        "margin": 6.0174,
+        "win": true,
+        "alt_pos_pmi": -5.57587,
+        "alt_neg_pmi": -9.38403,
+        "alt_margin": 3.8082
+      },
+      {
+        "axis": "curiosity",
+        "label": "知的好奇心",
+        "pos_pmi": 6.01643,
+        "neg_pmi": -0.84624,
+        "margin": 6.8627,
+        "win": true,
+        "alt_pos_pmi": 4.48007,
+        "alt_neg_pmi": -0.32411,
+        "alt_margin": 4.8042
+      },
+      {
+        "axis": "surprise",
+        "label": "意外性",
+        "pos_pmi": 6.40185,
+        "neg_pmi": -2.59217,
+        "margin": 8.994,
+        "win": true,
+        "alt_pos_pmi": 2.93804,
+        "alt_neg_pmi": -1.04207,
+        "alt_margin": 3.9801
+      },
+      {
+        "axis": "catharsis",
+        "label": "爽快感",
+        "pos_pmi": 6.91469,
+        "neg_pmi": 3.48719,
+        "margin": 3.4275,
+        "win": true,
+        "alt_pos_pmi": 3.1559,
+        "alt_neg_pmi": 1.1639,
+        "alt_margin": 1.992
+      },
+      {
+        "axis": "unease",
+        "label": "不穏さ",
+        "pos_pmi": 6.40824,
+        "neg_pmi": 2.68755,
+        "margin": 3.7207,
+        "win": true,
+        "alt_pos_pmi": 4.68723,
+        "alt_neg_pmi": 0.72263,
+        "alt_margin": 3.9646
+      },
+      {
+        "axis": "wit",
+        "label": "軽妙さ",
+        "pos_pmi": 7.90138,
+        "neg_pmi": 1.61858,
+        "margin": 6.2828,
+        "win": true,
+        "alt_pos_pmi": 2.44834,
+        "alt_neg_pmi": -0.55303,
+        "alt_margin": 3.0014
+      }
+    ]
+  },
+  "masterpiece": {
+    "trajectory": [
+      {
+        "scene_id": "S01",
+        "t_norm": 0.0,
+        "char_len": 1581,
+        "excerpt_len": 546,
+        "excerpt_head": "【上】 「あの泥坊が羨しい」二人の間にこんな言葉が交される程、其頃は窮迫していた。 場末の貧弱な下駄屋の二階の、ただ一間しかない六畳に、一閑張りの破れ机を二つ並",
+        "pmi": {
+          "tension": 2.98689,
+          "curiosity": 3.82653,
+          "surprise": 3.57129,
+          "catharsis": 2.72919,
+          "unease": 3.44242,
+          "wit": 3.42169
+        }
+      },
+      {
+        "scene_id": "S02",
+        "t_norm": 0.0909,
+        "char_len": 1315,
+        "excerpt_len": 546,
+        "excerpt_head": "色々調べて見たが、結局、どうも先程の新聞記者が怪しいということになった。新聞社へ電話をかけて見ると、案の定、そういう男は本社員の中にはないという返事だ。そこで、",
+        "pmi": {
+          "tension": 2.32004,
+          "curiosity": 4.03237,
+          "surprise": 2.97016,
+          "catharsis": 2.37057,
+          "unease": 3.02184,
+          "wit": 2.02166
+        }
+      },
+      {
+        "scene_id": "S03",
+        "t_norm": 0.1818,
+        "char_len": 1384,
+        "excerpt_len": 546,
+        "excerpt_head": "さて、この一つの煙草の吸殻から足がついて、さしもの紳士盗賊も遂に獄裡の人となったのであるが、その煙草の吸殻から盗賊逮捕までの径路に一寸探偵小説じみた興味があるの",
+        "pmi": {
+          "tension": 2.14394,
+          "curiosity": 3.58534,
+          "surprise": 2.90101,
+          "catharsis": 2.63719,
+          "unease": 1.51888,
+          "wit": 2.4906
+        }
+      },
+      {
+        "scene_id": "S04",
+        "t_norm": 0.2727,
+        "char_len": 1520,
+        "excerpt_len": 546,
+        "excerpt_head": "其筋としては、探偵の力によって、その金のありかを探し出す外はなかった。そして、随分探したらしいのであるが、一向見つからなかった。そこで、その紳士泥坊は、五万円隠",
+        "pmi": {
+          "tension": 1.90945,
+          "curiosity": 2.89905,
+          "surprise": 2.46586,
+          "catharsis": 1.68457,
+          "unease": 2.70098,
+          "wit": 3.2388
+        }
+      },
+      {
+        "scene_id": "S05",
+        "t_norm": 0.3636,
+        "char_len": 1311,
+        "excerpt_len": 546,
+        "excerpt_head": "こう、私が煙草屋に関する知識について話し始めた時に、驚いたことには、それを話して呉れと頼んで置きながら、もう聞き度くないと云わぬばかりに、松村武が立上ったのであ",
+        "pmi": {
+          "tension": 1.22323,
+          "curiosity": 2.99019,
+          "surprise": 2.23048,
+          "catharsis": 1.7469,
+          "unease": 1.88741,
+          "wit": 2.97657
+        }
+      },
+      {
+        "scene_id": "S06",
+        "t_norm": 0.4545,
+        "char_len": 1547,
+        "excerpt_len": 546,
+        "excerpt_head": "「ウン、そうだな」 彼は直ぐに立上って、ギシギシいう梯子段を下へ降りて行ったが、軈て、一枚の折目から破れ相になった東京地図を借りて来た。そして、又机の前に坐ると",
+        "pmi": {
+          "tension": 3.11346,
+          "curiosity": 4.29443,
+          "surprise": 3.2977,
+          "catharsis": 2.58512,
+          "unease": 2.96128,
+          "wit": 2.82764
+        }
+      },
+      {
+        "scene_id": "S07",
+        "t_norm": 0.5455,
+        "char_len": 1340,
+        "excerpt_len": 546,
+        "excerpt_head": "「だが少くとも現在に於ては、俺は彼奴に打勝ったのだ。エヽ君、あの天才泥坊に打勝ったのだ。この際、五万円も無論有難いが、それよりも、俺はこの勝利の快感でたまらない",
+        "pmi": {
+          "tension": 1.97935,
+          "curiosity": 4.48045,
+          "surprise": 2.78548,
+          "catharsis": 3.92609,
+          "unease": 2.44505,
+          "wit": 4.2142
+        }
+      },
+      {
+        "scene_id": "S08",
+        "t_norm": 0.6364,
+        "char_len": 1345,
+        "excerpt_len": 546,
+        "excerpt_head": "それは、昨夜松村が一生懸命に研究していた、あの薄い小さな紙切であった。その二寸四方程の薄葉らしい日本紙には、細い字で次の様に、訳の分らぬものが書きつけてあった。",
+        "pmi": {
+          "tension": 2.74126,
+          "curiosity": 4.77368,
+          "surprise": 3.90186,
+          "catharsis": 3.67453,
+          "unease": 3.43832,
+          "wit": 2.20638
+        }
+      },
+      {
+        "scene_id": "S09",
+        "t_norm": 0.7273,
+        "char_len": 1561,
+        "excerpt_len": 546,
+        "excerpt_head": "で、俺は、俺の知っている限りの暗号記法を、一つ一つ頭に浮べて見た。そして、この紙片れの奴に似ているのを探した。随分手間取った。確か、その時君が飯屋へ行くことを勧",
+        "pmi": {
+          "tension": 1.7473,
+          "curiosity": 4.72455,
+          "surprise": 3.42243,
+          "catharsis": 3.87759,
+          "unease": 1.9035,
+          "wit": 4.58911
+        }
+      },
+      {
+        "scene_id": "S10",
+        "t_norm": 0.8182,
+        "char_len": 1372,
+        "excerpt_len": 546,
+        "excerpt_head": "俺はこう想像したんだ。そして、それが幸にも悉く適中した訳だがね。紳士泥坊は、万一を慮って、盗んだ金の最も安全な隠し場所を、予め用意して置いたに相違ないんだ。さて",
+        "pmi": {
+          "tension": 2.61004,
+          "curiosity": 4.00532,
+          "surprise": 3.46454,
+          "catharsis": 3.7296,
+          "unease": 2.62246,
+          "wit": 3.89761
+        }
+      },
+      {
+        "scene_id": "S11",
+        "t_norm": 0.9091,
+        "char_len": 1297,
+        "excerpt_len": 546,
+        "excerpt_head": "松村が、これ程興奮して、これ程雄弁に喋ったことは珍しい。私はつくづく五万円という金の偉力に驚嘆した。私は其都度形容する煩を避けたが、松村がこの苦心談をしている間",
+        "pmi": {
+          "tension": 3.77792,
+          "curiosity": 3.4235,
+          "surprise": 4.19737,
+          "catharsis": 2.95122,
+          "unease": 2.8357,
+          "wit": 3.26649
+        }
+      },
+      {
+        "scene_id": "S12",
+        "t_norm": 1.0,
+        "char_len": 1415,
+        "excerpt_len": 546,
+        "excerpt_head": "松村は、丁度暗の中で物を探る様な、一種異様の手附で――それを見て、私は益々気の毒になった――長い間かかって風呂敷包を解いた。そこには、新聞紙で丁寧に包んだ、二つ",
+        "pmi": {
+          "tension": 2.09455,
+          "curiosity": 3.82329,
+          "surprise": 3.35336,
+          "catharsis": 2.78438,
+          "unease": 2.0574,
+          "wit": 2.73052
+        }
+      }
+    ],
+    "dynamics": {
+      "per_axis": {
+        "tension": {
+          "mean": 2.3873,
+          "std": 0.6649,
+          "min": 1.2232,
+          "max": 3.7779,
+          "range": 2.5547,
+          "total_variation": 10.2579,
+          "mean_step_delta": 0.9325,
+          "peak_scene": "S11",
+          "peak_t": 0.9091,
+          "trough_scene": "S05",
+          "trough_t": 0.3636
+        },
+        "curiosity": {
+          "mean": 3.9049,
+          "std": 0.5867,
+          "min": 2.899,
+          "max": 4.7737,
+          "range": 1.8746,
+          "total_variation": 4.9638,
+          "mean_step_delta": 0.4513,
+          "peak_scene": "S08",
+          "peak_t": 0.6364,
+          "trough_scene": "S04",
+          "trough_t": 0.2727
+        },
+        "surprise": {
+          "mean": 3.2135,
+          "std": 0.5453,
+          "min": 2.2305,
+          "max": 4.1974,
+          "range": 1.9669,
+          "total_variation": 6.135,
+          "mean_step_delta": 0.5577,
+          "peak_scene": "S11",
+          "peak_t": 0.9091,
+          "trough_scene": "S05",
+          "trough_t": 0.3636
+        },
+        "catharsis": {
+          "mean": 2.8914,
+          "std": 0.7414,
+          "min": 1.6846,
+          "max": 3.9261,
+          "range": 2.2415,
+          "total_variation": 5.3672,
+          "mean_step_delta": 0.4879,
+          "peak_scene": "S07",
+          "peak_t": 0.5455,
+          "trough_scene": "S04",
+          "trough_t": 0.2727
+        },
+        "unease": {
+          "mean": 2.5696,
+          "std": 0.5956,
+          "min": 1.5189,
+          "max": 3.4424,
+          "range": 1.9235,
+          "total_variation": 9.7479,
+          "mean_step_delta": 0.8862,
+          "peak_scene": "S01",
+          "peak_t": 0.0,
+          "trough_scene": "S03",
+          "trough_t": 0.1818
+        },
+        "wit": {
+          "mean": 3.1568,
+          "std": 0.7509,
+          "min": 2.0217,
+          "max": 4.5891,
+          "range": 2.5675,
+          "total_variation": 10.664,
+          "mean_step_delta": 0.9695,
+          "peak_scene": "S09",
+          "peak_t": 0.7273,
+          "trough_scene": "S02",
+          "trough_t": 0.0909
+        }
+      },
+      "geometry_6d": {
+        "n_scenes": 12,
+        "path_length_6d": 22.8599,
+        "mean_step_norm_6d": 2.0782,
+        "max_step_norm_6d": 3.0487,
+        "max_jump_transition": "S08->S09",
+        "max_jump_t": 0.7273,
+        "net_displacement_6d": 1.8008,
+        "tortuosity": 12.6944,
+        "reversal_count_cos_lt_neg02": 8,
+        "mean_turn_cosine": -0.4292
+      },
+      "simultaneous_corr": {
+        "tension": {
+          "tension": 1.0,
+          "curiosity": 0.1657,
+          "surprise": 0.813,
+          "catharsis": 0.2048,
+          "unease": 0.6484,
+          "wit": -0.1524
+        },
+        "curiosity": {
+          "tension": 0.1657,
+          "curiosity": 1.0,
+          "surprise": 0.4657,
+          "catharsis": 0.8271,
+          "unease": 0.2446,
+          "wit": 0.192
+        },
+        "surprise": {
+          "tension": 0.813,
+          "curiosity": 0.4657,
+          "surprise": 1.0,
+          "catharsis": 0.5578,
+          "unease": 0.4751,
+          "wit": 0.0191
+        },
+        "catharsis": {
+          "tension": 0.2048,
+          "curiosity": 0.8271,
+          "surprise": 0.5578,
+          "catharsis": 1.0,
+          "unease": 0.0758,
+          "wit": 0.5031
+        },
+        "unease": {
+          "tension": 0.6484,
+          "curiosity": 0.2446,
+          "surprise": 0.4751,
+          "catharsis": 0.0758,
+          "unease": 1.0,
+          "wit": -0.224
+        },
+        "wit": {
+          "tension": -0.1524,
+          "curiosity": 0.192,
+          "surprise": 0.0191,
+          "catharsis": 0.5031,
+          "unease": -0.224,
+          "wit": 1.0
+        }
+      },
+      "lag1_excitation_top_pos": [
+        {
+          "from_t": "curiosity",
+          "to_t1": "catharsis",
+          "r_lag1": 0.8223
+        },
+        {
+          "from_t": "catharsis",
+          "to_t1": "surprise",
+          "r_lag1": 0.7521
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "unease",
+          "r_lag1": 0.6202
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "surprise",
+          "r_lag1": 0.5227
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "tension",
+          "r_lag1": 0.4943
+        },
+        {
+          "from_t": "curiosity",
+          "to_t1": "surprise",
+          "r_lag1": 0.4736
+        },
+        {
+          "from_t": "curiosity",
+          "to_t1": "wit",
+          "r_lag1": 0.456
+        },
+        {
+          "from_t": "catharsis",
+          "to_t1": "curiosity",
+          "r_lag1": 0.4057
+        }
+      ],
+      "lag1_excitation_top_neg": [
+        {
+          "from_t": "tension",
+          "to_t1": "unease",
+          "r_lag1": -0.2756
+        },
+        {
+          "from_t": "unease",
+          "to_t1": "tension",
+          "r_lag1": -0.2717
+        },
+        {
+          "from_t": "surprise",
+          "to_t1": "unease",
+          "r_lag1": -0.2228
+        },
+        {
+          "from_t": "surprise",
+          "to_t1": "tension",
+          "r_lag1": -0.0444
+        },
+        {
+          "from_t": "unease",
+          "to_t1": "wit",
+          "r_lag1": 0.0021
+        },
+        {
+          "from_t": "unease",
+          "to_t1": "surprise",
+          "r_lag1": 0.0304
+        }
+      ]
+    }
+  },
+  "control": {
+    "trajectory": [
+      {
+        "scene_id": "S01",
+        "t_norm": 0.0,
+        "char_len": 1945,
+        "excerpt_len": 546,
+        "excerpt_head": "「勝ったぞ、勝ったぞ、勝ったぞ……」 北川氏の頭の中には、勝ったという意識だけが、風車の様に旋転していた。他のことは何も思わなかった。 彼は今、どこを歩いている",
+        "pmi": {
+          "tension": 4.33351,
+          "curiosity": 3.65399,
+          "surprise": 3.13703,
+          "catharsis": 2.37257,
+          "unease": 3.54985,
+          "wit": 1.75314
+        }
+      },
+      {
+        "scene_id": "S02",
+        "t_norm": 0.0909,
+        "char_len": 1957,
+        "excerpt_len": 546,
+        "excerpt_head": "「君が何故あの事件に触れようとしないのか、僕はよく知っている。君はあれ以来始めて逢った僕に、悔みの言葉一つ述べられない程、あの事件に触れることを怖れているんだ」",
+        "pmi": {
+          "tension": 3.32078,
+          "curiosity": 3.60389,
+          "surprise": 3.20266,
+          "catharsis": 2.85297,
+          "unease": 3.69388,
+          "wit": 2.71082
+        }
+      },
+      {
+        "scene_id": "S03",
+        "t_norm": 0.1818,
+        "char_len": 1949,
+        "excerpt_len": 546,
+        "excerpt_head": "が、ふと気がつくと、妙子の姿が見えない。 たしかに一度は彼女の走っているのを見かけたのだが、そして、彼女は、北川氏がこの友人の家へ避難したことは当然知っている筈",
+        "pmi": {
+          "tension": 3.50149,
+          "curiosity": 3.40973,
+          "surprise": 3.6899,
+          "catharsis": 2.13119,
+          "unease": 3.69909,
+          "wit": 0.33509
+        }
+      },
+      {
+        "scene_id": "S04",
+        "t_norm": 0.2727,
+        "char_len": 1773,
+        "excerpt_len": 546,
+        "excerpt_head": "それに、妙子の外には、その夜行方不明になったものは、一人もなかったことも後になって分ったのだ。 だが、こんな死にざまも世間にないことではない。それは随分ひどいこ",
+        "pmi": {
+          "tension": 4.00923,
+          "curiosity": 3.88169,
+          "surprise": 3.14993,
+          "catharsis": 1.44331,
+          "unease": 3.74157,
+          "wit": 2.03028
+        }
+      },
+      {
+        "scene_id": "S05",
+        "t_norm": 0.3636,
+        "char_len": 1967,
+        "excerpt_len": 546,
+        "excerpt_head": "「ある日、越野が訪ねて呉れた。越野は近所に住んでいたばかりに、火事の手伝いから避難所まで引受けて、随分面倒を見て呉れたんだが、その日はその日で妙子の死因について",
+        "pmi": {
+          "tension": 1.55369,
+          "curiosity": 3.30628,
+          "surprise": 2.74203,
+          "catharsis": 2.54028,
+          "unease": 2.93996,
+          "wit": 2.73
+        }
+      },
+      {
+        "scene_id": "S06",
+        "t_norm": 0.4545,
+        "char_len": 1888,
+        "excerpt_len": 546,
+        "excerpt_head": "君、これはきっと、浮ばれぬ妙子の魂が、どっかから、僕の胸へ囁いたんだね。『坊や、坊や』という妙子の声を想像すると、突然僕は烈しいショックに打たれた。そうだ。それ",
+        "pmi": {
+          "tension": 2.68797,
+          "curiosity": 3.07804,
+          "surprise": 4.00751,
+          "catharsis": 2.71975,
+          "unease": 3.18569,
+          "wit": 2.26714
+        }
+      },
+      {
+        "scene_id": "S07",
+        "t_norm": 0.5455,
+        "char_len": 1858,
+        "excerpt_len": 546,
+        "excerpt_head": "では、そのグループの中心となった幸福な女性はというと、それが即ち後の北川氏夫人妙子だったのである。 妙子は山の手のある旧御家人の娘だった。何々小町と呼ばれた程の",
+        "pmi": {
+          "tension": 0.85195,
+          "curiosity": 2.60709,
+          "surprise": 1.77712,
+          "catharsis": 2.09976,
+          "unease": 1.15396,
+          "wit": 2.42352
+        }
+      },
+      {
+        "scene_id": "S08",
+        "t_norm": 0.6364,
+        "char_len": 2266,
+        "excerpt_len": 546,
+        "excerpt_head": "彼は二つの事を同時に念頭に置くことの出来ないたちだった。 妙子を得るまでは妙子の事の外は何も考えなかった。妙子を得て了うと、今度は学問に熱中した。あれ程執心だっ",
+        "pmi": {
+          "tension": 1.80545,
+          "curiosity": 2.56884,
+          "surprise": 2.46558,
+          "catharsis": 2.06202,
+          "unease": 2.44841,
+          "wit": 0.82863
+        }
+      },
+      {
+        "scene_id": "S09",
+        "t_norm": 0.7273,
+        "char_len": 1606,
+        "excerpt_len": 546,
+        "excerpt_head": "だが、誰れでも持っている様に、僕とても、人並の、いや恐らく人並以上の自惚れを持っていた。意外にもすらすらと結婚の話が進捗して、さて一緒になって見ると、いつとはな",
+        "pmi": {
+          "tension": 2.40991,
+          "curiosity": 3.24637,
+          "surprise": 3.9548,
+          "catharsis": 2.17923,
+          "unease": 3.00569,
+          "wit": 1.68538
+        }
+      },
+      {
+        "scene_id": "S10",
+        "t_norm": 0.8182,
+        "char_len": 1994,
+        "excerpt_len": 546,
+        "excerpt_head": "野本氏は、あまりにひどい心の痛手に、最早や永久に起上ることの出来ない人の様に、俯伏したまま動かなかった。 北川氏は、もうこれでいいと思った。 勝利の快感で喉が塞",
+        "pmi": {
+          "tension": 3.64654,
+          "curiosity": 2.81785,
+          "surprise": 3.58293,
+          "catharsis": 3.36478,
+          "unease": 3.09742,
+          "wit": 1.04273
+        }
+      },
+      {
+        "scene_id": "S11",
+        "t_norm": 0.9091,
+        "char_len": 1825,
+        "excerpt_len": 546,
+        "excerpt_head": "真の犯罪者には此の上もない苦痛を与えるけれども、他の者は何等の痛痒も感じない方法だった。 妙子が残して行った金メダルと、学生時代に、同じクラスの者が集って写した",
+        "pmi": {
+          "tension": 2.58131,
+          "curiosity": 3.5472,
+          "surprise": 3.49368,
+          "catharsis": 3.17379,
+          "unease": 3.39603,
+          "wit": 1.98546
+        }
+      },
+      {
+        "scene_id": "S12",
+        "t_norm": 1.0,
+        "char_len": 1834,
+        "excerpt_len": 546,
+        "excerpt_head": "「野本の奴、こんなトリックがあろうとは、まるで想像も出来ないだろう。ヘヘヘ、どうです。何とうまい手品でしょうがな。ところで一つ種明しを致しましょうか。さあ御覧な",
+        "pmi": {
+          "tension": 2.17175,
+          "curiosity": 3.68103,
+          "surprise": 4.44379,
+          "catharsis": 3.02573,
+          "unease": 3.22788,
+          "wit": 4.45258
+        }
+      }
+    ],
+    "dynamics": {
+      "per_axis": {
+        "tension": {
+          "mean": 2.7395,
+          "std": 1.0081,
+          "min": 0.8519,
+          "max": 4.3335,
+          "range": 3.4816,
+          "total_variation": 11.3964,
+          "mean_step_delta": 1.036,
+          "peak_scene": "S01",
+          "peak_t": 0.0,
+          "trough_scene": "S07",
+          "trough_t": 0.5455
+        },
+        "curiosity": {
+          "mean": 3.2835,
+          "std": 0.4154,
+          "min": 2.5688,
+          "max": 3.8817,
+          "range": 1.3129,
+          "total_variation": 3.9983,
+          "mean_step_delta": 0.3635,
+          "peak_scene": "S04",
+          "peak_t": 0.2727,
+          "trough_scene": "S08",
+          "trough_t": 0.6364
+        },
+        "surprise": {
+          "mean": 3.3039,
+          "std": 0.7007,
+          "min": 1.7771,
+          "max": 4.4438,
+          "range": 2.6667,
+          "total_variation": 8.5855,
+          "mean_step_delta": 0.7805,
+          "peak_scene": "S12",
+          "peak_t": 1.0,
+          "trough_scene": "S07",
+          "trough_t": 0.5455
+        },
+        "catharsis": {
+          "mean": 2.4971,
+          "std": 0.5304,
+          "min": 1.4433,
+          "max": 3.3648,
+          "range": 1.9215,
+          "total_variation": 5.466,
+          "mean_step_delta": 0.4969,
+          "peak_scene": "S10",
+          "peak_t": 0.8182,
+          "trough_scene": "S04",
+          "trough_t": 0.2727
+        },
+        "unease": {
+          "mean": 3.095,
+          "std": 0.6882,
+          "min": 1.154,
+          "max": 3.7416,
+          "range": 2.5876,
+          "total_variation": 5.681,
+          "mean_step_delta": 0.5165,
+          "peak_scene": "S04",
+          "peak_t": 0.2727,
+          "trough_scene": "S07",
+          "trough_t": 0.5455
+        },
+        "wit": {
+          "mean": 2.0204,
+          "std": 1.0215,
+          "min": 0.3351,
+          "max": 4.4526,
+          "range": 4.1175,
+          "total_variation": 12.8517,
+          "mean_step_delta": 1.1683,
+          "peak_scene": "S12",
+          "peak_t": 1.0,
+          "trough_scene": "S03",
+          "trough_t": 0.1818
+        }
+      },
+      "geometry_6d": {
+        "n_scenes": 12,
+        "path_length_6d": 25.0949,
+        "mean_step_norm_6d": 2.2814,
+        "max_step_norm_6d": 3.62,
+        "max_jump_transition": "S06->S07",
+        "max_jump_t": 0.5455,
+        "net_displacement_6d": 3.7681,
+        "tortuosity": 6.6598,
+        "reversal_count_cos_lt_neg02": 6,
+        "mean_turn_cosine": -0.3885
+      },
+      "simultaneous_corr": {
+        "tension": {
+          "tension": 1.0,
+          "curiosity": 0.5737,
+          "surprise": 0.4047,
+          "catharsis": -0.0047,
+          "unease": 0.806,
+          "wit": -0.3197
+        },
+        "curiosity": {
+          "tension": 0.5737,
+          "curiosity": 1.0,
+          "surprise": 0.4827,
+          "catharsis": -0.0293,
+          "unease": 0.7903,
+          "wit": 0.3703
+        },
+        "surprise": {
+          "tension": 0.4047,
+          "curiosity": 0.4827,
+          "surprise": 1.0,
+          "catharsis": 0.4205,
+          "unease": 0.6575,
+          "wit": 0.2045
+        },
+        "catharsis": {
+          "tension": -0.0047,
+          "curiosity": -0.0293,
+          "surprise": 0.4205,
+          "catharsis": 1.0,
+          "unease": 0.1426,
+          "wit": 0.2844
+        },
+        "unease": {
+          "tension": 0.806,
+          "curiosity": 0.7903,
+          "surprise": 0.6575,
+          "catharsis": 0.1426,
+          "unease": 1.0,
+          "wit": -0.0568
+        },
+        "wit": {
+          "tension": -0.3197,
+          "curiosity": 0.3703,
+          "surprise": 0.2045,
+          "catharsis": 0.2844,
+          "unease": -0.0568,
+          "wit": 1.0
+        }
+      },
+      "lag1_excitation_top_pos": [
+        {
+          "from_t": "unease",
+          "to_t1": "curiosity",
+          "r_lag1": 0.6478
+        },
+        {
+          "from_t": "tension",
+          "to_t1": "curiosity",
+          "r_lag1": 0.6458
+        },
+        {
+          "from_t": "tension",
+          "to_t1": "unease",
+          "r_lag1": 0.3947
+        },
+        {
+          "from_t": "curiosity",
+          "to_t1": "wit",
+          "r_lag1": 0.3732
+        },
+        {
+          "from_t": "unease",
+          "to_t1": "wit",
+          "r_lag1": 0.3717
+        },
+        {
+          "from_t": "curiosity",
+          "to_t1": "unease",
+          "r_lag1": 0.3681
+        },
+        {
+          "from_t": "catharsis",
+          "to_t1": "surprise",
+          "r_lag1": 0.3285
+        },
+        {
+          "from_t": "unease",
+          "to_t1": "tension",
+          "r_lag1": 0.3165
+        }
+      ],
+      "lag1_excitation_top_neg": [
+        {
+          "from_t": "wit",
+          "to_t1": "curiosity",
+          "r_lag1": -0.5157
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "tension",
+          "r_lag1": -0.3636
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "unease",
+          "r_lag1": -0.3134
+        },
+        {
+          "from_t": "wit",
+          "to_t1": "surprise",
+          "r_lag1": -0.1217
+        },
+        {
+          "from_t": "tension",
+          "to_t1": "surprise",
+          "r_lag1": -0.0789
+        },
+        {
+          "from_t": "surprise",
+          "to_t1": "unease",
+          "r_lag1": -0.0362
+        }
+      ]
+    }
+  },
+  "comparison_m_vs_c": {
+    "dtw_6d": 2.5555,
+    "flat_pearson_r": 0.1137,
+    "per_axis_diff": {
+      "tension": {
+        "master_mean": 2.3873,
+        "control_mean": 2.7395,
+        "diff_mean": -0.3522,
+        "master_range": 2.5547,
+        "control_range": 3.4816,
+        "diff_range": -0.9269,
+        "master_tv": 10.2579,
+        "control_tv": 11.3964,
+        "diff_tv": -1.1385,
+        "pearson_r_m_vs_c": 0.2818
+      },
+      "curiosity": {
+        "master_mean": 3.9049,
+        "control_mean": 3.2835,
+        "diff_mean": 0.6214,
+        "master_range": 1.8746,
+        "control_range": 1.3129,
+        "diff_range": 0.5617,
+        "master_tv": 4.9638,
+        "control_tv": 3.9983,
+        "diff_tv": 0.9655,
+        "pearson_r_m_vs_c": -0.6763
+      },
+      "surprise": {
+        "master_mean": 3.2135,
+        "control_mean": 3.3039,
+        "diff_mean": -0.0904,
+        "master_range": 1.9669,
+        "control_range": 2.6667,
+        "diff_range": -0.6998,
+        "master_tv": 6.135,
+        "control_tv": 8.5855,
+        "diff_tv": -2.4505,
+        "pearson_r_m_vs_c": 0.2616
+      },
+      "catharsis": {
+        "master_mean": 2.8914,
+        "control_mean": 2.4971,
+        "diff_mean": 0.3943,
+        "master_range": 2.2415,
+        "control_range": 1.9215,
+        "diff_range": 0.32,
+        "master_tv": 5.3672,
+        "control_tv": 5.466,
+        "diff_tv": -0.0988,
+        "pearson_r_m_vs_c": 0.1542
+      },
+      "unease": {
+        "master_mean": 2.5696,
+        "control_mean": 3.095,
+        "diff_mean": -0.5254,
+        "master_range": 1.9235,
+        "control_range": 2.5876,
+        "diff_range": -0.6641,
+        "master_tv": 9.7479,
+        "control_tv": 5.681,
+        "diff_tv": 4.0669,
+        "pearson_r_m_vs_c": 0.0022
+      },
+      "wit": {
+        "master_mean": 3.1568,
+        "control_mean": 2.0204,
+        "diff_mean": 1.1364,
+        "master_range": 2.5675,
+        "control_range": 4.1175,
+        "diff_range": -1.55,
+        "master_tv": 10.664,
+        "control_tv": 12.8517,
+        "diff_tv": -2.1877,
+        "pearson_r_m_vs_c": -0.068
+      }
+    },
+    "geometry_diff": {
+      "n_scenes": {
+        "masterpiece": 12,
+        "control": 12,
+        "diff_m_minus_c": 0
+      },
+      "path_length_6d": {
+        "masterpiece": 22.8599,
+        "control": 25.0949,
+        "diff_m_minus_c": -2.235
+      },
+      "mean_step_norm_6d": {
+        "masterpiece": 2.0782,
+        "control": 2.2814,
+        "diff_m_minus_c": -0.2032
+      },
+      "max_step_norm_6d": {
+        "masterpiece": 3.0487,
+        "control": 3.62,
+        "diff_m_minus_c": -0.5713
+      },
+      "max_jump_transition": {
+        "masterpiece": "S08->S09",
+        "control": "S06->S07",
+        "diff_m_minus_c": null
+      },
+      "max_jump_t": {
+        "masterpiece": 0.7273,
+        "control": 0.5455,
+        "diff_m_minus_c": 0.1818
+      },
+      "net_displacement_6d": {
+        "masterpiece": 1.8008,
+        "control": 3.7681,
+        "diff_m_minus_c": -1.9673
+      },
+      "tortuosity": {
+        "masterpiece": 12.6944,
+        "control": 6.6598,
+        "diff_m_minus_c": 6.0346
+      },
+      "reversal_count_cos_lt_neg02": {
+        "masterpiece": 8,
+        "control": 6,
+        "diff_m_minus_c": 2
+      },
+      "mean_turn_cosine": {
+        "masterpiece": -0.4292,
+        "control": -0.3885,
+        "diff_m_minus_c": -0.0407
+      }
+    }
+  },
+  "telemetry": {
+    "pmi_calls": 180,
+    "pmi_cache_hits": 0,
+    "chat_calls": 0,
+    "prompt_tokens": 133340,
+    "completion_tokens": 180,
+    "cached_tokens": 133340,
+    "errors": 0,
+    "mean_latency_s": 0.4861,
+    "p95_latency_s": 0.5349,
+    "total_wall_s": 87.5
+  }
+}

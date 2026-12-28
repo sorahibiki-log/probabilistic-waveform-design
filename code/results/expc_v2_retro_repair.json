@@ -1,0 +1,887 @@
+{
+  "before_expc_d3": {
+    "fidelity": {
+      "axis_ids": [
+        "tension",
+        "curiosity",
+        "surprise",
+        "catharsis",
+        "unease",
+        "wit"
+      ],
+      "cosine_centered_shape": 0.7626,
+      "cosine_z_shape": 0.7302,
+      "rmse_z_shape": 0.7345,
+      "dtw_z_shape": 1.7348,
+      "mean_per_axis_pearson_r": 0.7302,
+      "mean_per_axis_spearman_rho": 0.6708,
+      "min_axis_pearson_r": 0.5547,
+      "per_axis_pearson_r": {
+        "tension": 0.7829,
+        "curiosity": 0.5689,
+        "surprise": 0.5547,
+        "catharsis": 0.7931,
+        "unease": 0.8394,
+        "wit": 0.8423
+      },
+      "per_axis_spearman_rho": {
+        "tension": 0.838,
+        "curiosity": 0.4888,
+        "surprise": 0.4176,
+        "catharsis": 0.5999,
+        "unease": 0.8781,
+        "wit": 0.8025
+      },
+      "per_scene_diagnostics": [
+        {
+          "scene_id": "S01",
+          "z_l2_error": 2.4492,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.8978,
+          "signed_z_diff": {
+            "tension": 0.2916,
+            "curiosity": 0.9026,
+            "surprise": 1.8978,
+            "catharsis": -0.6936,
+            "unease": 0.6515,
+            "wit": -0.7691
+          }
+        },
+        {
+          "scene_id": "S02",
+          "z_l2_error": 1.9831,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.3843,
+          "signed_z_diff": {
+            "tension": 0.4223,
+            "curiosity": 1.2065,
+            "surprise": 1.3843,
+            "catharsis": -0.1425,
+            "unease": 0.5877,
+            "wit": -0.1297
+          }
+        },
+        {
+          "scene_id": "S03",
+          "z_l2_error": 1.1905,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 0.8158,
+          "signed_z_diff": {
+            "tension": -0.4359,
+            "curiosity": -0.2682,
+            "surprise": -0.0078,
+            "catharsis": 0.8158,
+            "unease": -0.1275,
+            "wit": 0.6881
+          }
+        },
+        {
+          "scene_id": "S04",
+          "z_l2_error": 1.2382,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -0.7856,
+          "signed_z_diff": {
+            "tension": -0.3306,
+            "curiosity": -0.2831,
+            "surprise": -0.7856,
+            "catharsis": -0.6829,
+            "unease": -0.4292,
+            "wit": 0.2757
+          }
+        },
+        {
+          "scene_id": "S05",
+          "z_l2_error": 1.1804,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": 0.9693,
+          "signed_z_diff": {
+            "tension": -0.2282,
+            "curiosity": 0.9693,
+            "surprise": 0.3125,
+            "catharsis": -0.3098,
+            "unease": -0.4081,
+            "wit": 0.2037
+          }
+        },
+        {
+          "scene_id": "S06",
+          "z_l2_error": 2.4875,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": 1.7766,
+          "signed_z_diff": {
+            "tension": 1.3105,
+            "curiosity": 1.7766,
+            "surprise": 0.3964,
+            "catharsis": -0.2017,
+            "unease": 0.8098,
+            "wit": 0.6784
+          }
+        },
+        {
+          "scene_id": "S07",
+          "z_l2_error": 1.5251,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": -0.9242,
+          "signed_z_diff": {
+            "tension": 0.0569,
+            "curiosity": -0.748,
+            "surprise": -0.6097,
+            "catharsis": 0.0649,
+            "unease": -0.7302,
+            "wit": -0.9242
+          }
+        },
+        {
+          "scene_id": "S08",
+          "z_l2_error": 2.485,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -1.3887,
+          "signed_z_diff": {
+            "tension": -1.2279,
+            "curiosity": -1.3887,
+            "surprise": -0.671,
+            "catharsis": 1.1964,
+            "unease": -0.6953,
+            "wit": 0.6113
+          }
+        },
+        {
+          "scene_id": "S09",
+          "z_l2_error": 1.5594,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -0.8912,
+          "signed_z_diff": {
+            "tension": 0.7069,
+            "curiosity": -0.8912,
+            "surprise": -0.2655,
+            "catharsis": -0.6086,
+            "unease": 0.616,
+            "wit": -0.5635
+          }
+        },
+        {
+          "scene_id": "S10",
+          "z_l2_error": 1.6819,
+          "worst_axis": "catharsis",
+          "worst_signed_z_diff": 0.9298,
+          "signed_z_diff": {
+            "tension": -0.8813,
+            "curiosity": -0.4239,
+            "surprise": 0.739,
+            "catharsis": 0.9298,
+            "unease": -0.6575,
+            "wit": -0.1724
+          }
+        },
+        {
+          "scene_id": "S11",
+          "z_l2_error": 1.5943,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.1642,
+          "signed_z_diff": {
+            "tension": 0.3007,
+            "curiosity": -0.4592,
+            "surprise": -1.1642,
+            "catharsis": -0.6617,
+            "unease": 0.4746,
+            "wit": -0.4714
+          }
+        },
+        {
+          "scene_id": "S12",
+          "z_l2_error": 1.4427,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.2262,
+          "signed_z_diff": {
+            "tension": 0.015,
+            "curiosity": -0.3928,
+            "surprise": -1.2262,
+            "catharsis": 0.2939,
+            "unease": -0.0917,
+            "wit": 0.5731
+          }
+        }
+      ]
+    },
+    "inv03": {
+      "leading_ellipsis_count": 105,
+      "leading_ellipsis_ratio": 0.5645,
+      "leading_ellipsis_warn": true,
+      "total_ellipsis_in_dialogue": 260,
+      "total_ellipsis_per_1k_dialogue": 51.25,
+      "utterance_opener_diversity": 0.6935,
+      "monotone_filler_count": 0,
+      "exclamation_ratio": 0.0323,
+      "question_ratio": 0.2957
+    },
+    "inv04": {
+      "invariant_reports": [
+        {
+          "id": "battery_pct",
+          "label": "予備バッテリー残量(%)",
+          "direction": "non_increasing",
+          "trace": [
+            {
+              "scene_id": "S06",
+              "values": [
+                18.0,
+                17.0,
+                18.0
+              ]
+            },
+            {
+              "scene_id": "S07",
+              "values": [
+                12.0,
+                9.0,
+                9.0,
+                4.0,
+                6.0,
+                4.0
+              ]
+            },
+            {
+              "scene_id": "S08",
+              "values": [
+                4.0,
+                4.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "scene_id": "S09",
+              "values": [
+                1.0
+              ]
+            },
+            {
+              "scene_id": "S10",
+              "values": [
+                4.0,
+                4.0,
+                3.0,
+                4.0
+              ]
+            },
+            {
+              "scene_id": "S11",
+              "values": [
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "scene_id": "S12",
+              "values": [
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "violations": [
+            {
+              "type": "MONOTONICITY_REVERSAL_UP",
+              "prev_scene": "S06",
+              "prev_val": 17.0,
+              "curr_scene": "S06",
+              "curr_val": 18.0,
+              "detail": "予備バッテリー残量(%): S06(17.0) -> S06(18.0) へ逆行増加"
+            },
+            {
+              "type": "MONOTONICITY_REVERSAL_UP",
+              "prev_scene": "S07",
+              "prev_val": 4.0,
+              "curr_scene": "S07",
+              "curr_val": 6.0,
+              "detail": "予備バッテリー残量(%): S07(4.0) -> S07(6.0) へ逆行増加"
+            },
+            {
+              "type": "MONOTONICITY_REVERSAL_UP",
+              "prev_scene": "S09",
+              "prev_val": 1.0,
+              "curr_scene": "S10",
+              "curr_val": 4.0,
+              "detail": "予備バッテリー残量(%): S09(1.0) -> S10(4.0) へ逆行増加"
+            },
+            {
+              "type": "MONOTONICITY_REVERSAL_UP",
+              "prev_scene": "S10",
+              "prev_val": 3.0,
+              "curr_scene": "S10",
+              "curr_val": 4.0,
+              "detail": "予備バッテリー残量(%): S10(3.0) -> S10(4.0) へ逆行増加"
+            }
+          ],
+          "passed": false
+        },
+        {
+          "id": "remaining_min",
+          "label": "残り時間(分)",
+          "direction": "non_increasing",
+          "trace": [
+            {
+              "scene_id": "S07",
+              "values": [
+                40.0,
+                40.0
+              ]
+            },
+            {
+              "scene_id": "S08",
+              "values": [
+                40.0
+              ]
+            },
+            {
+              "scene_id": "S09",
+              "values": [
+                40.0
+              ]
+            },
+            {
+              "scene_id": "S10",
+              "values": [
+                40.0,
+                40.0,
+                40.0
+              ]
+            }
+          ],
+          "violations": [],
+          "passed": true
+        }
+      ],
+      "total_invariant_violations": 4,
+      "voice_violations": [
+        {
+          "scene_id": "S11",
+          "speaker": "律",
+          "forbidden_pattern": "お前",
+          "utterance_excerpt": "……お前な、今日の報告書、こっちで出せるな",
+          "detail": "S11 律: 禁止口調/呼称パターン『お前』を検出（「……お前な、今日の報告書、こっちで出せるな」）"
+        },
+        {
+          "scene_id": "S12",
+          "speaker": "律",
+          "forbidden_pattern": "お前",
+          "utterance_excerpt": "逃さなかった。……お前とやれば、1%のバッテリーでも世界が録れるって、今日の収穫だな",
+          "detail": "S12 律: 禁止口調/呼称パターン『お前』を検出（「逃さなかった。……お前とやれば、1%のバッテリーでも世界が録れるって、今日の収穫」）"
+        }
+      ],
+      "total_voice_violations": 2,
+      "panel_violations": [],
+      "total_panel_violations": 0,
+      "violated_scenes": [
+        "S06",
+        "S07",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "all_passed": false
+    }
+  },
+  "after_v2_repair_d4": {
+    "fidelity": {
+      "axis_ids": [
+        "tension",
+        "curiosity",
+        "surprise",
+        "catharsis",
+        "unease",
+        "wit"
+      ],
+      "cosine_centered_shape": 0.7731,
+      "cosine_z_shape": 0.7521,
+      "rmse_z_shape": 0.7041,
+      "dtw_z_shape": 1.6278,
+      "mean_per_axis_pearson_r": 0.7521,
+      "mean_per_axis_spearman_rho": 0.6701,
+      "min_axis_pearson_r": 0.5125,
+      "per_axis_pearson_r": {
+        "tension": 0.9237,
+        "curiosity": 0.741,
+        "surprise": 0.5125,
+        "catharsis": 0.8809,
+        "unease": 0.8503,
+        "wit": 0.6042
+      },
+      "per_axis_spearman_rho": {
+        "tension": 0.9164,
+        "curiosity": 0.5888,
+        "surprise": 0.4509,
+        "catharsis": 0.7221,
+        "unease": 0.8097,
+        "wit": 0.5326
+      },
+      "per_scene_diagnostics": [
+        {
+          "scene_id": "S01",
+          "z_l2_error": 1.9825,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.6451,
+          "signed_z_diff": {
+            "tension": 0.0427,
+            "curiosity": 0.3969,
+            "surprise": 1.6451,
+            "catharsis": -0.6207,
+            "unease": 0.4248,
+            "wit": -0.7062
+          }
+        },
+        {
+          "scene_id": "S02",
+          "z_l2_error": 1.5237,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.0643,
+          "signed_z_diff": {
+            "tension": 0.1529,
+            "curiosity": 1.0642,
+            "surprise": 1.0643,
+            "catharsis": -0.0315,
+            "unease": 0.1747,
+            "wit": -0.0393
+          }
+        },
+        {
+          "scene_id": "S03",
+          "z_l2_error": 1.6202,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -0.8333,
+          "signed_z_diff": {
+            "tension": -0.6895,
+            "curiosity": -0.8333,
+            "surprise": -0.2709,
+            "catharsis": 0.7272,
+            "unease": -0.5322,
+            "wit": 0.7549
+          }
+        },
+        {
+          "scene_id": "S04",
+          "z_l2_error": 1.5719,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -0.7988,
+          "signed_z_diff": {
+            "tension": -0.6007,
+            "curiosity": -0.5762,
+            "surprise": -0.7988,
+            "catharsis": -0.6123,
+            "unease": -0.789,
+            "wit": 0.3773
+          }
+        },
+        {
+          "scene_id": "S05",
+          "z_l2_error": 0.8206,
+          "worst_axis": "unease",
+          "worst_signed_z_diff": -0.4773,
+          "signed_z_diff": {
+            "tension": -0.2762,
+            "curiosity": 0.2064,
+            "surprise": 0.4239,
+            "catharsis": -0.3169,
+            "unease": -0.4773,
+            "wit": 0.2158
+          }
+        },
+        {
+          "scene_id": "S06",
+          "z_l2_error": 0.7478,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": 0.5739,
+          "signed_z_diff": {
+            "tension": -0.2315,
+            "curiosity": -0.0364,
+            "surprise": -0.0517,
+            "catharsis": 0.3639,
+            "unease": 0.1995,
+            "wit": 0.5739
+          }
+        },
+        {
+          "scene_id": "S07",
+          "z_l2_error": 1.1201,
+          "worst_axis": "unease",
+          "worst_signed_z_diff": -0.761,
+          "signed_z_diff": {
+            "tension": -0.009,
+            "curiosity": 0.2481,
+            "surprise": -0.5556,
+            "catharsis": -0.0313,
+            "unease": -0.761,
+            "wit": -0.5516
+          }
+        },
+        {
+          "scene_id": "S08",
+          "z_l2_error": 1.5819,
+          "worst_axis": "curiosity",
+          "worst_signed_z_diff": -1.1773,
+          "signed_z_diff": {
+            "tension": 0.2733,
+            "curiosity": -1.1773,
+            "surprise": -0.8953,
+            "catharsis": -0.1383,
+            "unease": 0.4652,
+            "wit": 0.0685
+          }
+        },
+        {
+          "scene_id": "S09",
+          "z_l2_error": 1.7124,
+          "worst_axis": "unease",
+          "worst_signed_z_diff": 1.0649,
+          "signed_z_diff": {
+            "tension": 0.477,
+            "curiosity": -0.9031,
+            "surprise": 0.2205,
+            "catharsis": -0.1713,
+            "unease": 1.0649,
+            "wit": 0.8228
+          }
+        },
+        {
+          "scene_id": "S10",
+          "z_l2_error": 2.7038,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": 1.6724,
+          "signed_z_diff": {
+            "tension": -0.1357,
+            "curiosity": 1.1921,
+            "surprise": 1.6724,
+            "catharsis": 1.1159,
+            "unease": -0.2769,
+            "wit": 1.3238
+          }
+        },
+        {
+          "scene_id": "S11",
+          "z_l2_error": 1.5681,
+          "worst_axis": "surprise",
+          "worst_signed_z_diff": -1.2103,
+          "signed_z_diff": {
+            "tension": 0.3932,
+            "curiosity": 0.4151,
+            "surprise": -1.2103,
+            "catharsis": -0.1663,
+            "unease": 0.4447,
+            "wit": -0.6646
+          }
+        },
+        {
+          "scene_id": "S12",
+          "z_l2_error": 2.5808,
+          "worst_axis": "wit",
+          "worst_signed_z_diff": -2.1752,
+          "signed_z_diff": {
+            "tension": 0.6036,
+            "curiosity": 0.0034,
+            "surprise": -1.2436,
+            "catharsis": -0.1184,
+            "unease": 0.0625,
+            "wit": -2.1752
+          }
+        }
+      ]
+    },
+    "dynamics": {
+      "per_axis": {
+        "tension": {
+          "mean": 0.8878,
+          "std": 0.8296,
+          "min": -0.5458,
+          "max": 2.4237,
+          "range": 2.9695,
+          "total_variation": 7.9291,
+          "peak_scene": "S08",
+          "trough_scene": "S05"
+        },
+        "curiosity": {
+          "mean": 1.2979,
+          "std": 0.3818,
+          "min": 0.594,
+          "max": 1.7913,
+          "range": 1.1973,
+          "total_variation": 6.0086,
+          "peak_scene": "S07",
+          "trough_scene": "S12"
+        },
+        "surprise": {
+          "mean": 0.148,
+          "std": 0.436,
+          "min": -0.6382,
+          "max": 0.7693,
+          "range": 1.4075,
+          "total_variation": 5.3023,
+          "peak_scene": "S10",
+          "trough_scene": "S05"
+        },
+        "catharsis": {
+          "mean": 1.4991,
+          "std": 1.1813,
+          "min": 0.2514,
+          "max": 3.7449,
+          "range": 3.4936,
+          "total_variation": 7.0825,
+          "peak_scene": "S12",
+          "trough_scene": "S08"
+        },
+        "unease": {
+          "mean": 0.0853,
+          "std": 1.0179,
+          "min": -1.6295,
+          "max": 2.0113,
+          "range": 3.6408,
+          "total_variation": 13.1187,
+          "peak_scene": "S08",
+          "trough_scene": "S05"
+        },
+        "wit": {
+          "mean": 0.112,
+          "std": 0.9113,
+          "min": -0.9119,
+          "max": 2.1191,
+          "range": 3.031,
+          "total_variation": 12.5571,
+          "peak_scene": "S05",
+          "trough_scene": "S08"
+        }
+      },
+      "geometry_6d": {
+        "path_length": 25.5032,
+        "net_displacement": 3.6226,
+        "tortuosity": 7.0401,
+        "direction_reversals": 7
+      },
+      "lag1_excitation_top_pos": [
+        {
+          "from": "surprise",
+          "to": "catharsis",
+          "r_lag1": 0.545
+        },
+        {
+          "from": "wit",
+          "to": "surprise",
+          "r_lag1": 0.4418
+        },
+        {
+          "from": "tension",
+          "to": "catharsis",
+          "r_lag1": 0.4183
+        },
+        {
+          "from": "wit",
+          "to": "curiosity",
+          "r_lag1": 0.3631
+        },
+        {
+          "from": "curiosity",
+          "to": "catharsis",
+          "r_lag1": 0.3503
+        },
+        {
+          "from": "surprise",
+          "to": "curiosity",
+          "r_lag1": 0.3387
+        }
+      ]
+    },
+    "inv03": {
+      "leading_ellipsis_count": 42,
+      "leading_ellipsis_ratio": 0.2763,
+      "leading_ellipsis_warn": true,
+      "total_ellipsis_in_dialogue": 151,
+      "total_ellipsis_per_1k_dialogue": 35.38,
+      "utterance_opener_diversity": 0.6513,
+      "monotone_filler_count": 0,
+      "exclamation_ratio": 0.0263,
+      "question_ratio": 0.2303
+    },
+    "inv04": {
+      "invariant_reports": [
+        {
+          "id": "battery_pct",
+          "label": "予備バッテリー残量(%)",
+          "direction": "non_increasing",
+          "trace": [
+            {
+              "scene_id": "S06",
+              "values": [
+                18.0,
+                18.0
+              ]
+            },
+            {
+              "scene_id": "S07",
+              "values": [
+                12.0,
+                12.0
+              ]
+            },
+            {
+              "scene_id": "S08",
+              "values": [
+                8.0
+              ]
+            },
+            {
+              "scene_id": "S09",
+              "values": [
+                6.0,
+                6.0
+              ]
+            },
+            {
+              "scene_id": "S10",
+              "values": [
+                4.0,
+                4.0
+              ]
+            },
+            {
+              "scene_id": "S11",
+              "values": [
+                2.0
+              ]
+            },
+            {
+              "scene_id": "S12",
+              "values": [
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "violations": [],
+          "passed": true
+        },
+        {
+          "id": "remaining_min",
+          "label": "残り時間(分)",
+          "direction": "non_increasing",
+          "trace": [
+            {
+              "scene_id": "S10",
+              "values": [
+                40.0,
+                40.0
+              ]
+            },
+            {
+              "scene_id": "S11",
+              "values": [
+                20.0,
+                20.0
+              ]
+            },
+            {
+              "scene_id": "S12",
+              "values": [
+                5.0
+              ]
+            }
+          ],
+          "violations": [],
+          "passed": true
+        }
+      ],
+      "total_invariant_violations": 0,
+      "voice_violations": [],
+      "total_voice_violations": 0,
+      "panel_violations": [],
+      "total_panel_violations": 0,
+      "violated_scenes": [],
+      "all_passed": true
+    }
+  },
+  "repaired_scenes": [
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "copy_inertia_checks": [
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1627,
+      "copy_inertia_warn": false,
+      "scene_id": "S06"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1445,
+      "copy_inertia_warn": false,
+      "scene_id": "S07"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1416,
+      "copy_inertia_warn": false,
+      "scene_id": "S08"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1552,
+      "copy_inertia_warn": false,
+      "scene_id": "S09"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1164,
+      "copy_inertia_warn": false,
+      "scene_id": "S10"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1238,
+      "copy_inertia_warn": false,
+      "scene_id": "S11"
+    },
+    {
+      "identical": false,
+      "trigram_jaccard": 0.1374,
+      "copy_inertia_warn": false,
+      "scene_id": "S12"
+    }
+  ],
+  "monotonic_gate_v2": {
+    "passed": true,
+    "checks": {
+      "cos_z_strictly_improved": true,
+      "rmse_z_strictly_improved": true,
+      "spearman_non_worse": true,
+      "min_axis_no_collapse": true,
+      "invariants_non_worse": true,
+      "voice_non_worse": true,
+      "ellipsis_drift_controlled": true,
+      "no_copy_inertia": true
+    },
+    "deltas": {
+      "delta_cos_z": 0.0219,
+      "delta_rmse_z": -0.0304,
+      "delta_spearman_rho": -0.0007,
+      "delta_min_axis_r": -0.0422,
+      "delta_inv_violations": -4,
+      "delta_voice_violations": -2
+    }
+  },
+  "telemetry": {
+    "pmi_calls": 120,
+    "pmi_cache_hits": 30,
+    "chat_calls": 7,
+    "prompt_tokens": 102394,
+    "completion_tokens": 5225,
+    "cached_tokens": 90462,
+    "errors": 0,
+    "mean_latency_s": 1.5449,
+    "p95_latency_s": 11.2163,
+    "total_wall_s": 196.198
+  }
+}

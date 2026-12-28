@@ -1,0 +1,202 @@
+{
+  "modes": {
+    "soft_menu_audit": {
+      "mean_final_pairwise_score": 2.8237,
+      "mean_final_composite_score": 2.0838,
+      "total_initial_flagged_attenuators": 0,
+      "total_final_attenuators": 0,
+      "repairs_accepted": 0,
+      "telemetry": {
+        "pmi_calls": 350,
+        "pmi_cache_hits": 115,
+        "chat_calls": 12,
+        "prompt_tokens": 87161,
+        "completion_tokens": 8925,
+        "cached_tokens": 2430,
+        "pmi_latency_mean_sec": 0.2674,
+        "pmi_latency_p95_sec": 0.2929,
+        "chat_latency_mean_sec": 14.569,
+        "error_count": 0,
+        "total_wall_sec": 268.61
+      }
+    },
+    "audit_only": {
+      "mean_final_pairwise_score": 2.3222,
+      "mean_final_composite_score": 1.4511,
+      "total_initial_flagged_attenuators": 9,
+      "total_final_attenuators": 6,
+      "repairs_accepted": 2,
+      "telemetry": {
+        "pmi_calls": 298,
+        "pmi_cache_hits": 113,
+        "chat_calls": 12,
+        "prompt_tokens": 80722,
+        "completion_tokens": 13299,
+        "cached_tokens": 1386,
+        "pmi_latency_mean_sec": 0.2731,
+        "pmi_latency_p95_sec": 0.3049,
+        "chat_latency_mean_sec": 15.758,
+        "error_count": 0,
+        "total_wall_sec": 270.7
+      }
+    },
+    "free": {
+      "mean_final_pairwise_score": 2.3275,
+      "mean_final_composite_score": 1.5376,
+      "total_initial_flagged_attenuators": 9,
+      "total_final_attenuators": 9,
+      "repairs_accepted": 0,
+      "telemetry": {
+        "pmi_calls": 69,
+        "pmi_cache_hits": 8,
+        "chat_calls": 8,
+        "prompt_tokens": 23613,
+        "completion_tokens": 6947,
+        "cached_tokens": 1386,
+        "pmi_latency_mean_sec": 0.2804,
+        "pmi_latency_p95_sec": 0.369,
+        "chat_latency_mean_sec": 17.784,
+        "error_count": 0,
+        "total_wall_sec": 161.67
+      }
+    }
+  },
+  "per_scene": [
+    {
+      "scene_id": "S01",
+      "context": "朝のパン屋の裏庭",
+      "target_emotion": "かわいい",
+      "focal_element": "文鳥",
+      "focal_score": 2.7245,
+      "soft_menu_audit": {
+        "draft_pairwise": 2.7602,
+        "final_pairwise": 2.7602,
+        "draft_composite": 1.5597,
+        "final_composite": 1.5597,
+        "flagged_initial": 0,
+        "flagged_final": 0,
+        "repair_accepted": false
+      },
+      "audit_only": {
+        "draft_pairwise": 2.0691,
+        "final_pairwise": 2.0691,
+        "draft_composite": 1.2118,
+        "final_composite": 1.2118,
+        "flagged_initial": 3,
+        "flagged_final": 3,
+        "repair_accepted": false
+      },
+      "free": {
+        "draft_pairwise": 2.1233,
+        "final_pairwise": 2.1233,
+        "draft_composite": 1.4038,
+        "final_composite": 1.4038,
+        "flagged_initial": 3,
+        "flagged_final": 3,
+        "repair_accepted": false
+      }
+    },
+    {
+      "scene_id": "S02",
+      "context": "閉館後の自然史博物館の展示室",
+      "target_emotion": "高級",
+      "focal_element": "真鍮の天球儀",
+      "focal_score": 2.092,
+      "soft_menu_audit": {
+        "draft_pairwise": 2.6057,
+        "final_pairwise": 2.6057,
+        "draft_composite": 2.5433,
+        "final_composite": 2.5433,
+        "flagged_initial": 0,
+        "flagged_final": 0,
+        "repair_accepted": false
+      },
+      "audit_only": {
+        "draft_pairwise": 1.3993,
+        "final_pairwise": 1.5098,
+        "draft_composite": 0.0419,
+        "final_composite": 0.4204,
+        "flagged_initial": 2,
+        "flagged_final": 1,
+        "repair_accepted": true
+      },
+      "free": {
+        "draft_pairwise": 1.9154,
+        "final_pairwise": 1.9154,
+        "draft_composite": 0.919,
+        "final_composite": 0.919,
+        "flagged_initial": 1,
+        "flagged_final": 1,
+        "repair_accepted": false
+      }
+    },
+    {
+      "scene_id": "S03",
+      "context": "強風の吹く灯台の展望台",
+      "target_emotion": "かっこいい",
+      "focal_element": "トレンチコート",
+      "focal_score": 3.696,
+      "soft_menu_audit": {
+        "draft_pairwise": 3.3374,
+        "final_pairwise": 3.3374,
+        "draft_composite": 2.4535,
+        "final_composite": 2.4535,
+        "flagged_initial": 0,
+        "flagged_final": 0,
+        "repair_accepted": false
+      },
+      "audit_only": {
+        "draft_pairwise": 3.1081,
+        "final_pairwise": 3.4937,
+        "draft_composite": 1.4947,
+        "final_composite": 2.5408,
+        "flagged_initial": 3,
+        "flagged_final": 1,
+        "repair_accepted": true
+      },
+      "free": {
+        "draft_pairwise": 2.9581,
+        "final_pairwise": 2.9581,
+        "draft_composite": 1.8504,
+        "final_composite": 1.8504,
+        "flagged_initial": 4,
+        "flagged_final": 4,
+        "repair_accepted": false
+      }
+    },
+    {
+      "scene_id": "S04",
+      "context": "始発前の無人駅のホーム",
+      "target_emotion": "切ない",
+      "focal_element": "古びた切符",
+      "focal_score": 2.7233,
+      "soft_menu_audit": {
+        "draft_pairwise": 2.5915,
+        "final_pairwise": 2.5915,
+        "draft_composite": 1.7787,
+        "final_composite": 1.7787,
+        "flagged_initial": 0,
+        "flagged_final": 0,
+        "repair_accepted": false
+      },
+      "audit_only": {
+        "draft_pairwise": 2.2163,
+        "final_pairwise": 2.2163,
+        "draft_composite": 1.6315,
+        "final_composite": 1.6315,
+        "flagged_initial": 1,
+        "flagged_final": 1,
+        "repair_accepted": false
+      },
+      "free": {
+        "draft_pairwise": 2.3133,
+        "final_pairwise": 2.3133,
+        "draft_composite": 1.9772,
+        "final_composite": 1.9772,
+        "flagged_initial": 1,
+        "flagged_final": 1,
+        "repair_accepted": false
+      }
+    }
+  ]
+}
