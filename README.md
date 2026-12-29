@@ -1,8 +1,10 @@
 Japanese version: [README.ja.md](README.ja.md)
 
-# Vector Amplification Method（ベクトル増幅法）
+# Probabilistic Waveform Design（確率波形設計法）
 
 **Status:** Research note / work in progress — by そらひびき (sorahibiki)
+
+**Name note:** Formerly published as the Vector Amplification Method （ベクトル増幅法）; renamed on 2026-12-29 because the measured mechanism is probability-distribution readout, not embedding vectors.
 
 **Abstract (EN):** This repository documents an engineering integration for AI-assisted narrative design (storyboards / "name"). Known components — calibrated log-probability measurement of text, emotional-arc targets, and iterative refinement with external verification — are combined into a single protocol that runs against a local LLM treated as a black box. Design decisions (which elements to place in a scene, which scenes to revise) are grounded in a measurable criterion: the target emotion waveform of each scene, measured by behavioral PMI (log-probability differences). The writer model is never modified — no fine-tuning, no LoRA, no activation steering. Measured evidence, including negative results and known limitations, is documented below.
 
@@ -145,4 +147,4 @@ Advantages over existing alternatives are listed only within the range backed by
 ## Status / License
 
 - Status: Research note (work in progress). Author: そらひびき (sorahibiki).
-- Code is provided under the MIT License ([LICENSE](LICENSE)). Documentation is provided under CC BY 4.0 ([LICENSE-docs.txt](LICENSE-docs.txt)).
+- All content in this repository (code and documentation) is provided under a single license: MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).

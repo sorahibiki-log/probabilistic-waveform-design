@@ -1,8 +1,10 @@
 English version: [README.md](README.md)
 
-# Vector Amplification Method（ベクトル増幅法）
+# 確率波形設計法（Probabilistic Waveform Design）
 
 **Status:** Research note / work in progress — by そらひびき (sorahibiki)
+
+**名称について：** 旧名はベクトル増幅法（Vector Amplification Method）。実測された機構が埋め込みベクトルではなく確率分布の読み出しであるため、2026-12-29 に改名した。
 
 **Abstract (EN):** This repository documents an engineering integration for AI-assisted narrative design (storyboards / "name"). Known components — calibrated log-probability measurement of text, emotional-arc targets, and iterative refinement with external verification — are combined into a single protocol that runs against a local LLM treated as a black box. Design decisions (which elements to place in a scene, which scenes to revise) are grounded in a measurable criterion: the target emotion waveform of each scene, measured by behavioral PMI (log-probability differences). The writer model is never modified — no fine-tuning, no LoRA, no activation steering. Measured evidence, including negative results and known limitations, is documented below.
 
@@ -145,4 +147,4 @@ python -m unittest discover -s tests -v
 ## Status / License
 
 - Status：研究ノート（work in progress）。著者：そらひびき。
-- コードは MIT License（[LICENSE](LICENSE)）で提供する。ドキュメント類は CC BY 4.0（[LICENSE-docs.txt](LICENSE-docs.txt)）で提供する。
+- 本リポジトリの全内容（コードとドキュメント）は単一のライセンスで提供する：MITNC-1.0（MIT + NO CLAUDE）― [LICENSE](LICENSE) を参照。
