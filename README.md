@@ -147,4 +147,4 @@ Advantages over existing alternatives are listed only within the range backed by
 ## Status / License
 
 - Status: Research note (work in progress). Author: そらひびき (sorahibiki).
-- All content in this repository (code and documentation) is provided under a single license: MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).
+- All content in this repository (code and documentation) is provided under a single license: MITNC-1.1 (MIT + No Capture) — see [LICENSE](LICENSE).

@@ -147,4 +147,4 @@ python -m unittest discover -s tests -v
 ## Status / License
 
 - Status：研究ノート（work in progress）。著者：そらひびき。
-- 本リポジトリの全内容（コードとドキュメント）は単一のライセンスで提供する：MITNC-1.0（MIT + NO CLAUDE）― [LICENSE](LICENSE) を参照。
+- 本リポジトリの全内容（コードとドキュメント）は単一のライセンスで提供する：MITNC-1.1（MIT + No Capture）― [LICENSE](LICENSE) を参照。
